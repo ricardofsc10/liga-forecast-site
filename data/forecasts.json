@@ -2591,7 +2591,7 @@
    "rps": null,
    "score": null,
    "season": "2026/27",
-   "state": "upcoming",
+   "state": "awaiting",
    "timing": "pending",
    "x12_source": "pre_closing"
   },
@@ -2609,6 +2609,28 @@
    "kickoff_utc": "2026-11-29T18:00:00Z",
    "kind": "prospective",
    "match_id": "P1-2627-gil-vicente-estoril",
+   "model_version": "phase4-v2",
+   "rps": null,
+   "score": null,
+   "season": "2026/27",
+   "state": "upcoming",
+   "timing": "pending",
+   "x12_source": "pre_closing"
+  },
+  {
+   "away": "Sporting CP",
+   "corrected": false,
+   "forecast": {
+    "away": null,
+    "both_score": 0.5437,
+    "draw": null,
+    "home": null,
+    "over_2_5": 0.5169
+   },
+   "home": "FC Porto",
+   "kickoff_utc": "2026-11-29T20:30:00Z",
+   "kind": "prospective",
+   "match_id": "P1-2627-porto-sporting",
    "model_version": "phase4-v2",
    "rps": null,
    "score": null,
