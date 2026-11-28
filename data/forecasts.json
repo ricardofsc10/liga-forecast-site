@@ -2513,11 +2513,14 @@
    "kind": "prospective",
    "match_id": "P1-2627-arouca-rio-ave",
    "model_version": "phase4-v2",
-   "rps": null,
-   "score": null,
+   "rps": 0.1756,
+   "score": [
+    0,
+    0
+   ],
    "season": "2026/27",
-   "state": "awaiting",
-   "timing": "pending",
+   "state": "played",
+   "timing": "valid",
    "x12_source": "odds_ratings"
   },
   {
@@ -2535,11 +2538,14 @@
    "kind": "prospective",
    "match_id": "P1-2627-moreirense-santa-clara",
    "model_version": "phase4-v2",
-   "rps": null,
-   "score": null,
+   "rps": 0.1771,
+   "score": [
+    0,
+    2
+   ],
    "season": "2026/27",
-   "state": "awaiting",
-   "timing": "pending",
+   "state": "played",
+   "timing": "valid",
    "x12_source": "odds_ratings"
   },
   {
@@ -2560,7 +2566,7 @@
    "rps": null,
    "score": null,
    "season": "2026/27",
-   "state": "upcoming",
+   "state": "awaiting",
    "timing": "pending",
    "x12_source": "odds_ratings"
   },
@@ -2578,6 +2584,28 @@
    "kickoff_utc": "2026-11-28T20:30:00Z",
    "kind": "prospective",
    "match_id": "P1-2627-guimaraes-estrela-amadora",
+   "model_version": "phase4-v2",
+   "rps": null,
+   "score": null,
+   "season": "2026/27",
+   "state": "upcoming",
+   "timing": "pending",
+   "x12_source": "pre_closing"
+  },
+  {
+   "away": "Estoril Praia",
+   "corrected": false,
+   "forecast": {
+    "away": null,
+    "both_score": 0.4712,
+    "draw": null,
+    "home": null,
+    "over_2_5": 0.4943
+   },
+   "home": "Gil Vicente FC",
+   "kickoff_utc": "2026-11-29T18:00:00Z",
+   "kind": "prospective",
+   "match_id": "P1-2627-gil-vicente-estoril",
    "model_version": "phase4-v2",
    "rps": null,
    "score": null,
