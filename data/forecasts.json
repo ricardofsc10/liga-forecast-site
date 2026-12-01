@@ -2647,6 +2647,56 @@
    "state": "played",
    "timing": "valid",
    "x12_source": "pre_closing"
+  },
+  {
+   "away": "FC Famalicão",
+   "corrected": false,
+   "forecast": {
+    "away": 0.0556,
+    "both_score": 0.4913,
+    "draw": 0.1095,
+    "home": 0.8348,
+    "over_2_5": 0.5426
+   },
+   "home": "SL Benfica",
+   "kickoff_utc": "2026-11-30T20:15:00Z",
+   "kind": "retrospective",
+   "match_id": "P1-2627-benfica-famalicao",
+   "model_version": "phase4-v2",
+   "rps": 0.0152,
+   "score": [
+    4,
+    0
+   ],
+   "season": "2026/27",
+   "state": "played",
+   "timing": "retrospective",
+   "x12_source": "odds_ratings"
+  },
+  {
+   "away": "SC Braga",
+   "corrected": false,
+   "forecast": {
+    "away": 0.6317,
+    "both_score": 0.4735,
+    "draw": 0.2204,
+    "home": 0.1479,
+    "over_2_5": 0.4617
+   },
+   "home": "Casa Pia AC",
+   "kickoff_utc": "2026-11-30T20:15:00Z",
+   "kind": "retrospective",
+   "match_id": "P1-2627-casa-pia-sp-braga",
+   "model_version": "phase4-v2",
+   "rps": 0.2105,
+   "score": [
+    1,
+    1
+   ],
+   "season": "2026/27",
+   "state": "played",
+   "timing": "retrospective",
+   "x12_source": "odds_ratings"
   }
  ]
 }

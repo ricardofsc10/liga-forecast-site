@@ -4447,6 +4447,90 @@
    "match_id": "P1-2627-porto-sporting",
    "model_version": "e13-bsd-xg",
    "sha256": "90900cb178c8d9b41439d1f441674db2a2b1c696bef339384db78051fdc8c244"
+  },
+  {
+   "created_at": "2026-12-01T01:23:41Z",
+   "line": 636,
+   "match_id": "P1-2627-benfica-famalicao",
+   "model_version": "phase2-v1",
+   "sha256": "2bb51ff6a8ae69a83aa9332b8c9cf467df390c2b412696f866649175df60107b"
+  },
+  {
+   "created_at": "2026-12-01T01:23:41Z",
+   "line": 637,
+   "match_id": "P1-2627-casa-pia-sp-braga",
+   "model_version": "phase2-v1",
+   "sha256": "e655dd459a97c2b6a76f07c8f197ade2f602cca7c8b48ce2bac23f7ddde53604"
+  },
+  {
+   "created_at": "2026-12-01T01:23:41Z",
+   "line": 638,
+   "match_id": "P1-2627-benfica-famalicao",
+   "model_version": "phase4-v1",
+   "sha256": "dca5d9c4581858f6b5a49f10a8c0a4d3d6ec51c803119277281dda2430bcaa52"
+  },
+  {
+   "created_at": "2026-12-01T01:23:41Z",
+   "line": 639,
+   "match_id": "P1-2627-casa-pia-sp-braga",
+   "model_version": "phase4-v1",
+   "sha256": "0fa9167df316e8bc3618984d48f9ef189064405523f85a6771de2861f61e0f10"
+  },
+  {
+   "created_at": "2026-12-01T01:23:41Z",
+   "line": 640,
+   "match_id": "P1-2627-benfica-famalicao",
+   "model_version": "phase4-v2",
+   "sha256": "cc2230d420d417441ede243a5c1ce1d7594d27e215019b1697cc4b849e2d6bfe"
+  },
+  {
+   "created_at": "2026-12-01T01:23:41Z",
+   "line": 641,
+   "match_id": "P1-2627-casa-pia-sp-braga",
+   "model_version": "phase4-v2",
+   "sha256": "0db7c84238755d52807ba06f61a7714c521b8d16616fa96480c56bdbce507deb"
+  },
+  {
+   "created_at": "2026-12-01T01:23:41Z",
+   "line": 642,
+   "match_id": "P1-2627-benfica-famalicao",
+   "model_version": "e7-xg",
+   "sha256": "c6387a44038f1abde7dc923b9fbf8d48f0664c7fbd400624c1b3f296ed67380c"
+  },
+  {
+   "created_at": "2026-12-01T01:23:41Z",
+   "line": 643,
+   "match_id": "P1-2627-casa-pia-sp-braga",
+   "model_version": "e7-xg",
+   "sha256": "72966e39f8c516c7eaf56ac3d38506dbef5c6d6de33114eb83893f40c42a581a"
+  },
+  {
+   "created_at": "2026-12-01T01:23:41Z",
+   "line": 644,
+   "match_id": "P1-2627-benfica-famalicao",
+   "model_version": "e10-dynamic",
+   "sha256": "c5b37cb3e463e3a7e5029f6841f2fd695af89eddf6d67c1b6479fa080e814ff4"
+  },
+  {
+   "created_at": "2026-12-01T01:23:41Z",
+   "line": 645,
+   "match_id": "P1-2627-casa-pia-sp-braga",
+   "model_version": "e10-dynamic",
+   "sha256": "851b8bd196024a293d7ba4ed4ea6cb191437572b1b3db598f8f9b4c483b585ac"
+  },
+  {
+   "created_at": "2026-12-01T01:23:41Z",
+   "line": 646,
+   "match_id": "P1-2627-benfica-famalicao",
+   "model_version": "e13-bsd-xg",
+   "sha256": "63b8cf09681b08efef1d4bbeb0e5c2561913992b178ad7f87328fb63458d44ca"
+  },
+  {
+   "created_at": "2026-12-01T01:23:41Z",
+   "line": 647,
+   "match_id": "P1-2627-casa-pia-sp-braga",
+   "model_version": "e13-bsd-xg",
+   "sha256": "caf8ec254575c5ba9085ab1a6a3774eb03b1847d7a20fd03bd0a2a66bb8aba75"
   }
  ]
 }
