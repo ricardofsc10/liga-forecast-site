@@ -2614,10 +2614,13 @@
    "match_id": "P1-2627-gil-vicente-estoril",
    "model_version": "phase4-v2",
    "rps": null,
-   "score": null,
+   "score": [
+    4,
+    1
+   ],
    "season": "2026/27",
-   "state": "upcoming",
-   "timing": "pending",
+   "state": "played",
+   "timing": "valid",
    "x12_source": "pre_closing"
   },
   {
@@ -2636,10 +2639,13 @@
    "match_id": "P1-2627-porto-sporting",
    "model_version": "phase4-v2",
    "rps": null,
-   "score": null,
+   "score": [
+    2,
+    0
+   ],
    "season": "2026/27",
-   "state": "upcoming",
-   "timing": "pending",
+   "state": "played",
+   "timing": "valid",
    "x12_source": "pre_closing"
   }
  ]
