@@ -2,10 +2,10 @@
 <html lang="pt">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-3vdyc2CxPGEy2SSY4JLukQvK7+26E+Mhnmz/MZtsOIY=' 'sha256-DauqsCEAzBj2z8X4AF2qnNPO23Swf+4V+Sq4cCUMpoo=' 'sha256-LbmejC2PcPr1WTjyIs0YsenlKiZLMHCMDGJirL/4t1Y=' 'sha256-G4IwUQT//KSvHadzYuJ/NYX+Vwi0D7pngAG3qpwEGF4=' 'sha256-khfggXDV82tnkOJMERF2NzEjw09WIMaPJcZhHXYLhNQ=' 'sha256-j1MOu6OkNT8kvAgSRZ+OTgGSc+WZUgMFGRknL7gSBWY=' 'sha256-FbKgeAEWOiW8jsKqQBRlwb4wy2dF6DwB8yoqrqD3i7g=' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://contasdabola.goatcounter.com; font-src 'self'; connect-src 'self' https://jcsusyrgqhhdqrjqtinf.supabase.co; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-3vdyc2CxPGEy2SSY4JLukQvK7+26E+Mhnmz/MZtsOIY=' 'sha256-DauqsCEAzBj2z8X4AF2qnNPO23Swf+4V+Sq4cCUMpoo=' 'sha256-LbmejC2PcPr1WTjyIs0YsenlKiZLMHCMDGJirL/4t1Y=' 'sha256-Mdz5qQIJPB3iR5lbYE2F4E5KJXmjvOtbWgz4L1dCJPw=' 'sha256-khfggXDV82tnkOJMERF2NzEjw09WIMaPJcZhHXYLhNQ=' 'sha256-ckTfg/wk7qNM8CZhLhAWNHcMu6yI0XIY5C/Kd35Zqt8=' 'sha256-FbKgeAEWOiW8jsKqQBRlwb4wy2dF6DwB8yoqrqD3i7g=' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://contasdabola.goatcounter.com; font-src 'self'; connect-src 'self' https://jcsusyrgqhhdqrjqtinf.supabase.co; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Época 2026/27 · Contas da Bola</title>
+<title>Primeira Liga 2026/27: a tabela provável e o simulador · Contas da Bola</title>
 <meta name="description" content="A tabela provável da Primeira Liga, onde pode acabar cada clube e um simulador em que escolhes tu os resultados.">
 <meta name="color-scheme" content="dark light">
 <meta name="google-site-verification" content="FNL0J3pjsVLhlkGUh-aRbb5yhrt7pO-6M1AO6vy2qWo">
@@ -434,6 +434,8 @@ a.club:hover { color: var(--amber-text); }
 .hello .club-box .club-now { font-size: 17px; }
 .hello .play-line { font-size: 16px; line-height: 1.45; color: var(--ink-2); }
 .hello .play-line a { color: var(--ink); font-weight: 700; }
+.hello.first { padding-top: 12px; }  /* a returning fan's club, above the match (D-222) */
+.hello.first .club-say { display: none; }  /* the club is already picked */
 .club-now strong { color: var(--accent); }
 .club-now a { color: var(--ink); font-weight: 700; white-space: nowrap; }
 .mosaic, .strip { display: grid; gap: 3px; }
@@ -774,6 +776,10 @@ tr.mine td, tr.mine th, tr:has(+ tr.mine) td, tr:has(+ tr.mine) th { border-bott
 
 /* Season page (D-095, D-098) */
 .scn-fx { display: none; }
+.scn-share-box { margin: 12px 0 0; display: grid; gap: 6px; justify-items: start; }  /* D-223 */
+.scn-share-box .meta { margin: 0; min-height: 1.4em; }
+.scn-share { font: inherit; font-size: 16px; font-weight: 800; padding: 10px 16px; border: 0; border-radius: 2px; background: var(--amber); color: var(--amber-ink); cursor: pointer; }
+.scn-share:hover { background: color-mix(in srgb, var(--amber) 88%, var(--ink)); }
 .scn-sample { margin: 14px 0 0; }
 th.zone { white-space: normal; min-width: 62px; max-width: 86px; line-height: 1.15; vertical-align: bottom; }
 th.zone small { display: block; font-weight: 500; margin-top: 2px; }
@@ -1211,7 +1217,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Contas da Bola">
 <meta property="og:locale" content="pt_PT">
-<meta property="og:title" content="Época 2026/27 · Contas da Bola">
+<meta property="og:title" content="Primeira Liga 2026/27: a tabela provável e o simulador · Contas da Bola">
 <meta property="og:description" content="A tabela provável da Primeira Liga, onde pode acabar cada clube e um simulador em que escolhes tu os resultados.">
 <meta property="og:url" content="https://contasdabola.pt/epoca">
 <meta property="og:image" content="https://contasdabola.pt/og/pt-geral-5731387262.png">
@@ -1235,7 +1241,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
   <a class="lang" href="en/epoca" hreflang="en" lang="en">EN<span class="visually-hidden"> · Read this page in English</span></a>
 </div></header>
 <main id="top" class="wrap">
-<p class="stale" role="status" hidden data-after="2026-12-04T02:24:00Z">Estes números podem estar desatualizados. O site não é atualizado desde qua 02/12/2026 14:24.</p><section class="page-head">
+<p class="stale" role="status" hidden data-after="2026-12-04T04:24:00Z">Estes números podem estar desatualizados. O site não é atualizado desde qua 02/12/2026 16:24.</p><section class="page-head">
   <h1>Época 2026/27</h1>
   <p class="lede">Já há 107 resultados e faltam 199 jogos. Simulámos o resto da época 50 000 vezes para ver onde pode acabar cada clube.</p>
   <div class="story">
@@ -1348,7 +1354,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 </section>
 
 <section class="list-block scn-block" aria-labelledby="scenario-title" hidden>
-  <div class="sim" id="scenario" data-src="scenarios" data-lang="pt" data-order="[&#34;porto&#34;, &#34;benfica&#34;, &#34;sporting&#34;, &#34;sp-braga&#34;, &#34;santa-clara&#34;, &#34;gil-vicente&#34;, &#34;arouca&#34;, &#34;academico-viseu&#34;, &#34;famalicao&#34;, &#34;guimaraes&#34;, &#34;alverca&#34;, &#34;estrela-amadora&#34;, &#34;moreirense&#34;, &#34;nacional&#34;, &#34;maritimo&#34;, &#34;casa-pia&#34;, &#34;rio-ave&#34;, &#34;estoril&#34;]" data-points="[87.4, 85.36, 71.45, 56.46, 50.55, 49.77, 49.17, 44.98, 43.66, 43.15, 43.0, 37.68, 36.86, 32.19, 31.23, 30.54, 28.77, 26.4]" data-text="{&#34;all&#34;: &#34;Simul\u00e1mos o resto da \u00e9poca {total} vezes para este simulador. Um resultado que escolhes fica fixo em todas elas, e os outros jogos continuam em aberto, como o modelo os prev\u00ea.&#34;, &#34;away&#34;: &#34;vit\u00f3ria fora&#34;, &#34;chosen&#34;: &#34;Resultados escolhidos: {n}. Ficam fixos nas {total} \u00e9pocas, e os outros jogos continuam em aberto, como o modelo os prev\u00ea.&#34;, &#34;club&#34;: &#34;Clube&#34;, &#34;draw&#34;: &#34;empate&#34;, &#34;failed&#34;: &#34;N\u00e3o foi poss\u00edvel carregar as simula\u00e7\u00f5es. O construtor funciona na p\u00e1gina publicada, n\u00e3o num ficheiro aberto do disco.&#34;, &#34;finished&#34;: &#34;Terminou {home} \u2013 {away}&#34;, &#34;fx_same&#34;: &#34;As contas quase n\u00e3o mexem&#34;, &#34;fx_what&#34;: {&#34;europe&#34;: &#34;{club} na Europa&#34;, &#34;relegation&#34;: &#34;{club} desce&#34;, &#34;title&#34;: &#34;{club} campe\u00e3o&#34;}, &#34;go_bars&#34;: &#34;Ver as barras \u2193&#34;, &#34;go_games&#34;: &#34;\u2191 Voltar aos jogos&#34;, &#34;home&#34;: &#34;vit\u00f3ria da casa&#34;, &#34;in_100&#34;: &#34;em 100&#34;, &#34;loading&#34;: &#34;A carregar as simula\u00e7\u00f5es\u2026&#34;, &#34;meanings&#34;: {&#34;europe&#34;: &#34;Europa&#34;, &#34;relegation&#34;: &#34;Descida&#34;, &#34;title&#34;: &#34;T\u00edtulo&#34;}, &#34;moved_down&#34;: &#34;desce {n}&#34;, &#34;moved_up&#34;: &#34;sobe {n}&#34;, &#34;mover_relegation&#34;: &#34;{club} desce: {low} a {high} em 100&#34;, &#34;mover_title&#34;: &#34;{club} campe\u00e3o: {low} a {high} em 100&#34;, &#34;round&#34;: &#34;Jornada {n}&#34;, &#34;round_last&#34;: &#34;a \u00faltima&#34;, &#34;round_next&#34;: &#34;a pr\u00f3xima&#34;, &#34;round_next_label&#34;: &#34;Jornada seguinte&#34;, &#34;round_now&#34;: &#34;a decorrer&#34;, &#34;round_of&#34;: &#34;Jornada {n} de {total}&#34;, &#34;round_picks&#34;: &#34;tem resultados escolhidos&#34;, &#34;round_prev_label&#34;: &#34;Jornada anterior&#34;, &#34;rounds_left&#34;: &#34;faltam {n} jornadas&#34;, &#34;see_club&#34;: &#34;Ver o clube&#34;, &#34;zones&#34;: {&#34;champions_playoff&#34;: [&#34;Pr\u00e9-eliminat\u00f3rias da Champions&#34;, &#34;3.\u00ba&#34;], &#34;conference&#34;: [&#34;Liga Confer\u00eancia&#34;, &#34;5.\u00ba&#34;], &#34;europa&#34;: [&#34;Liga Europa&#34;, &#34;4.\u00ba&#34;], &#34;middle&#34;: [&#34;A meio da tabela&#34;, &#34;6.\u00ba\u201315.\u00ba&#34;], &#34;playoff&#34;: [&#34;Play-off de descida&#34;, &#34;16.\u00ba&#34;], &#34;relegation&#34;: [&#34;Descida&#34;, &#34;17.\u00ba\u201318.\u00ba&#34;], &#34;second&#34;: [&#34;Vice-campe\u00e3o&#34;, &#34;2.\u00ba&#34;], &#34;title&#34;: [&#34;Campe\u00e3o&#34;, &#34;1.\u00ba&#34;]}}" data-plan="{&#34;movers&#34;: [{&#34;club&#34;: 13, &#34;event&#34;: &#34;title&#34;, &#34;high&#34;: 84, &#34;low&#34;: 48, &#34;match&#34;: 102}, {&#34;club&#34;: 13, &#34;event&#34;: &#34;title&#34;, &#34;high&#34;: 69, &#34;low&#34;: 52, &#34;match&#34;: 44}, {&#34;club&#34;: 14, &#34;event&#34;: &#34;relegation&#34;, &#34;high&#34;: 57, &#34;low&#34;: 31, &#34;match&#34;: 168}, {&#34;club&#34;: 4, &#34;event&#34;: &#34;relegation&#34;, &#34;high&#34;: 45, &#34;low&#34;: 21, &#34;match&#34;: 157}], &#34;rounds&#34;: [{&#34;matches&#34;: [0], &#34;no&#34;: 11, &#34;played&#34;: [{&#34;away&#34;: &#34;FC Arouca&#34;, &#34;day&#34;: &#34;2026-11-06&#34;, &#34;home&#34;: &#34;FC Famalic\u00e3o&#34;, &#34;score&#34;: [1, 0]}, {&#34;away&#34;: &#34;Acad\u00e9mico&#34;, &#34;day&#34;: &#34;2026-11-07&#34;, &#34;home&#34;: &#34;CD Nacional&#34;, &#34;score&#34;: [1, 0]}, {&#34;away&#34;: &#34;Casa Pia AC&#34;, &#34;day&#34;: &#34;2026-11-07&#34;, &#34;home&#34;: &#34;FC Alverca&#34;, &#34;score&#34;: [1, 1]}, {&#34;away&#34;: &#34;Moreirense FC&#34;, &#34;day&#34;: &#34;2026-11-07&#34;, &#34;home&#34;: &#34;Sporting CP&#34;, &#34;score&#34;: [1, 0]}, {&#34;away&#34;: &#34;SL Benfica&#34;, &#34;day&#34;: &#34;2026-11-08&#34;, &#34;home&#34;: &#34;Estrela Amadora&#34;, &#34;score&#34;: [2, 3]}, {&#34;away&#34;: &#34;SC Braga&#34;, &#34;day&#34;: &#34;2026-11-08&#34;, &#34;home&#34;: &#34;Rio Ave FC&#34;, &#34;score&#34;: [0, 1]}, {&#34;away&#34;: &#34;Gil Vicente FC&#34;, &#34;day&#34;: &#34;2026-11-08&#34;, &#34;home&#34;: &#34;Santa Clara&#34;, &#34;score&#34;: [1, 2]}, {&#34;away&#34;: &#34;FC Porto&#34;, &#34;day&#34;: &#34;2026-11-08&#34;, &#34;home&#34;: &#34;Vit\u00f3ria SC&#34;, &#34;score&#34;: [1, 2]}]}, {&#34;matches&#34;: [1, 2, 3, 4, 5, 6, 7, 8, 9], &#34;no&#34;: 13, &#34;played&#34;: []}, {&#34;matches&#34;: [10, 11, 12, 13, 14, 15, 16, 17, 18], &#34;no&#34;: 14, &#34;played&#34;: []}, {&#34;matches&#34;: [19, 20, 21, 22, 23, 24, 25, 26, 27], &#34;no&#34;: 15, &#34;played&#34;: []}, {&#34;matches&#34;: [28, 29, 30, 31, 32, 33, 34, 35, 36], &#34;no&#34;: 16, &#34;played&#34;: []}, {&#34;matches&#34;: [37, 38, 39, 40, 41, 42, 43, 44, 45], &#34;no&#34;: 17, &#34;played&#34;: []}, {&#34;matches&#34;: [46, 47, 48, 49, 50, 51, 52, 53, 54], &#34;no&#34;: 18, &#34;played&#34;: []}, {&#34;matches&#34;: [55, 56, 57, 58, 59, 60, 61, 62, 63], &#34;no&#34;: 19, &#34;played&#34;: []}, {&#34;matches&#34;: [64, 65, 66, 67, 68, 69, 70, 71, 72], &#34;no&#34;: 20, &#34;played&#34;: []}, {&#34;matches&#34;: [73, 74, 75, 76, 77, 78, 79, 80, 81], &#34;no&#34;: 21, &#34;played&#34;: []}, {&#34;matches&#34;: [82, 83, 84, 85, 86, 87, 88, 89, 90], &#34;no&#34;: 22, &#34;played&#34;: []}, {&#34;matches&#34;: [91, 92, 93, 94, 95, 96, 97, 98, 99], &#34;no&#34;: 23, &#34;played&#34;: []}, {&#34;matches&#34;: [100, 101, 102, 103, 104, 105, 106, 107, 108], &#34;no&#34;: 24, &#34;played&#34;: []}, {&#34;matches&#34;: [109, 110, 111, 112, 113, 114, 115, 116, 117], &#34;no&#34;: 25, &#34;played&#34;: []}, {&#34;matches&#34;: [118, 119, 120, 121, 122, 123, 124, 125, 126], &#34;no&#34;: 26, &#34;played&#34;: []}, {&#34;matches&#34;: [127, 128, 129, 130, 131, 132, 133, 134, 135], &#34;no&#34;: 27, &#34;played&#34;: []}, {&#34;matches&#34;: [136, 137, 138, 139, 140, 141, 142, 143, 144], &#34;no&#34;: 28, &#34;played&#34;: []}, {&#34;matches&#34;: [145, 146, 147, 148, 149, 150, 151, 152, 153], &#34;no&#34;: 29, &#34;played&#34;: []}, {&#34;matches&#34;: [154, 155, 156, 157, 158, 159, 160, 161, 162], &#34;no&#34;: 30, &#34;played&#34;: []}, {&#34;matches&#34;: [163, 164, 165, 166, 167, 168, 169, 170, 171], &#34;no&#34;: 31, &#34;played&#34;: []}, {&#34;matches&#34;: [172, 173, 174, 175, 176, 177, 178, 179, 180], &#34;no&#34;: 32, &#34;played&#34;: []}, {&#34;matches&#34;: [181, 182, 183, 184, 185, 186, 187, 188, 189], &#34;no&#34;: 33, &#34;played&#34;: []}, {&#34;matches&#34;: [190, 191, 192, 193, 194, 195, 196, 197, 198], &#34;no&#34;: 34, &#34;played&#34;: []}], &#34;start&#34;: 0, &#34;total&#34;: 34}" data-cards="{&#34;academico-viseu&#34;: {&#34;conference&#34;: 7, &#34;europa&#34;: 3, &#34;middle&#34;: 90}, &#34;alverca&#34;: {&#34;conference&#34;: 4, &#34;europa&#34;: 2, &#34;middle&#34;: 92, &#34;playoff&#34;: 1, &#34;relegation&#34;: 1}, &#34;arouca&#34;: {&#34;conference&#34;: 16, &#34;europa&#34;: 11, &#34;middle&#34;: 73}, &#34;benfica&#34;: {&#34;champions_playoff&#34;: 3, &#34;second&#34;: 60, &#34;title&#34;: 37}, &#34;casa-pia&#34;: {&#34;middle&#34;: 50, &#34;playoff&#34;: 18, &#34;relegation&#34;: 32}, &#34;estoril&#34;: {&#34;middle&#34;: 23, &#34;playoff&#34;: 15, &#34;relegation&#34;: 62}, &#34;estrela-amadora&#34;: {&#34;conference&#34;: 1, &#34;middle&#34;: 88, &#34;playoff&#34;: 6, &#34;relegation&#34;: 5}, &#34;famalicao&#34;: {&#34;conference&#34;: 5, &#34;europa&#34;: 2, &#34;middle&#34;: 92, &#34;playoff&#34;: 1}, &#34;gil-vicente&#34;: {&#34;champions_playoff&#34;: 1, &#34;conference&#34;: 19, &#34;europa&#34;: 12, &#34;middle&#34;: 68}, &#34;guimaraes&#34;: {&#34;conference&#34;: 5, &#34;europa&#34;: 1, &#34;middle&#34;: 92, &#34;playoff&#34;: 1, &#34;relegation&#34;: 1}, &#34;maritimo&#34;: {&#34;middle&#34;: 54, &#34;playoff&#34;: 17, &#34;relegation&#34;: 29}, &#34;moreirense&#34;: {&#34;middle&#34;: 87, &#34;playoff&#34;: 7, &#34;relegation&#34;: 6}, &#34;nacional&#34;: {&#34;middle&#34;: 63, &#34;playoff&#34;: 16, &#34;relegation&#34;: 21}, &#34;porto&#34;: {&#34;champions_playoff&#34;: 1, &#34;second&#34;: 36, &#34;title&#34;: 63}, &#34;rio-ave&#34;: {&#34;middle&#34;: 38, &#34;playoff&#34;: 18, &#34;relegation&#34;: 44}, &#34;santa-clara&#34;: {&#34;conference&#34;: 21, &#34;europa&#34;: 14, &#34;middle&#34;: 65}, &#34;sp-braga&#34;: {&#34;champions_playoff&#34;: 3, &#34;conference&#34;: 22, &#34;europa&#34;: 52, &#34;middle&#34;: 23}, &#34;sporting&#34;: {&#34;champions_playoff&#34;: 92, &#34;europa&#34;: 4, &#34;second&#34;: 4}}">
+  <div class="sim" id="scenario" data-src="scenarios" data-lang="pt" data-order="[&#34;porto&#34;, &#34;benfica&#34;, &#34;sporting&#34;, &#34;sp-braga&#34;, &#34;santa-clara&#34;, &#34;gil-vicente&#34;, &#34;arouca&#34;, &#34;academico-viseu&#34;, &#34;famalicao&#34;, &#34;guimaraes&#34;, &#34;alverca&#34;, &#34;estrela-amadora&#34;, &#34;moreirense&#34;, &#34;nacional&#34;, &#34;maritimo&#34;, &#34;casa-pia&#34;, &#34;rio-ave&#34;, &#34;estoril&#34;]" data-points="[87.4, 85.36, 71.45, 56.46, 50.55, 49.77, 49.17, 44.98, 43.66, 43.15, 43.0, 37.68, 36.86, 32.19, 31.23, 30.54, 28.77, 26.4]" data-text="{&#34;all&#34;: &#34;Simul\u00e1mos o resto da \u00e9poca {total} vezes para este simulador. Um resultado que escolhes fica fixo em todas elas, e os outros jogos continuam em aberto, como o modelo os prev\u00ea.&#34;, &#34;away&#34;: &#34;vit\u00f3ria fora&#34;, &#34;card_address&#34;: &#34;contasdabola.pt/epoca&#34;, &#34;card_cta&#34;: &#34;Simula a tua \u00e9poca em&#34;, &#34;card_more&#34;: &#34;e mais {n} resultados&#34;, &#34;card_seasons&#34;: &#34;em cada 100 \u00e9pocas&#34;, &#34;card_title&#34;: &#34;E se\u2026?&#34;, &#34;chosen&#34;: &#34;Resultados escolhidos: {n}. Ficam fixos nas {total} \u00e9pocas, e os outros jogos continuam em aberto, como o modelo os prev\u00ea.&#34;, &#34;club&#34;: &#34;Clube&#34;, &#34;draw&#34;: &#34;empate&#34;, &#34;failed&#34;: &#34;N\u00e3o foi poss\u00edvel carregar as simula\u00e7\u00f5es. O construtor funciona na p\u00e1gina publicada, n\u00e3o num ficheiro aberto do disco.&#34;, &#34;finished&#34;: &#34;Terminou {home} \u2013 {away}&#34;, &#34;fx_same&#34;: &#34;As contas quase n\u00e3o mexem&#34;, &#34;fx_what&#34;: {&#34;europe&#34;: &#34;{club} na Europa&#34;, &#34;relegation&#34;: &#34;{club} desce&#34;, &#34;title&#34;: &#34;{club} campe\u00e3o&#34;}, &#34;go_bars&#34;: &#34;Ver as barras \u2193&#34;, &#34;go_games&#34;: &#34;\u2191 Voltar aos jogos&#34;, &#34;home&#34;: &#34;vit\u00f3ria da casa&#34;, &#34;in_100&#34;: &#34;em 100&#34;, &#34;loading&#34;: &#34;A carregar as simula\u00e7\u00f5es\u2026&#34;, &#34;meanings&#34;: {&#34;europe&#34;: &#34;Europa&#34;, &#34;relegation&#34;: &#34;Descida&#34;, &#34;title&#34;: &#34;T\u00edtulo&#34;}, &#34;moved_down&#34;: &#34;desce {n}&#34;, &#34;moved_up&#34;: &#34;sobe {n}&#34;, &#34;mover_relegation&#34;: &#34;{club} desce: {low} a {high} em 100&#34;, &#34;mover_title&#34;: &#34;{club} campe\u00e3o: {low} a {high} em 100&#34;, &#34;round&#34;: &#34;Jornada {n}&#34;, &#34;round_last&#34;: &#34;a \u00faltima&#34;, &#34;round_next&#34;: &#34;a pr\u00f3xima&#34;, &#34;round_next_label&#34;: &#34;Jornada seguinte&#34;, &#34;round_now&#34;: &#34;a decorrer&#34;, &#34;round_of&#34;: &#34;Jornada {n} de {total}&#34;, &#34;round_picks&#34;: &#34;tem resultados escolhidos&#34;, &#34;round_prev_label&#34;: &#34;Jornada anterior&#34;, &#34;rounds_left&#34;: &#34;faltam {n} jornadas&#34;, &#34;see_club&#34;: &#34;Ver o clube&#34;, &#34;share_copied&#34;: &#34;Link copiado. Cola-o numa conversa com os amigos.&#34;, &#34;share_same&#34;: &#34;Escolhi {n} resultados no simulador do Contas da Bola.&#34;, &#34;share_text&#34;: &#34;{what}: {from} \u2192 {to} em cada 100 \u00e9pocas, com os resultados que escolhi.&#34;, &#34;zones&#34;: {&#34;champions_playoff&#34;: [&#34;Pr\u00e9-eliminat\u00f3rias da Champions&#34;, &#34;3.\u00ba&#34;], &#34;conference&#34;: [&#34;Liga Confer\u00eancia&#34;, &#34;5.\u00ba&#34;], &#34;europa&#34;: [&#34;Liga Europa&#34;, &#34;4.\u00ba&#34;], &#34;middle&#34;: [&#34;A meio da tabela&#34;, &#34;6.\u00ba\u201315.\u00ba&#34;], &#34;playoff&#34;: [&#34;Play-off de descida&#34;, &#34;16.\u00ba&#34;], &#34;relegation&#34;: [&#34;Descida&#34;, &#34;17.\u00ba\u201318.\u00ba&#34;], &#34;second&#34;: [&#34;Vice-campe\u00e3o&#34;, &#34;2.\u00ba&#34;], &#34;title&#34;: [&#34;Campe\u00e3o&#34;, &#34;1.\u00ba&#34;]}}" data-plan="{&#34;movers&#34;: [{&#34;club&#34;: 13, &#34;event&#34;: &#34;title&#34;, &#34;high&#34;: 84, &#34;low&#34;: 48, &#34;match&#34;: 102}, {&#34;club&#34;: 13, &#34;event&#34;: &#34;title&#34;, &#34;high&#34;: 69, &#34;low&#34;: 52, &#34;match&#34;: 44}, {&#34;club&#34;: 14, &#34;event&#34;: &#34;relegation&#34;, &#34;high&#34;: 57, &#34;low&#34;: 31, &#34;match&#34;: 168}, {&#34;club&#34;: 4, &#34;event&#34;: &#34;relegation&#34;, &#34;high&#34;: 45, &#34;low&#34;: 21, &#34;match&#34;: 157}], &#34;rounds&#34;: [{&#34;matches&#34;: [0], &#34;no&#34;: 11, &#34;played&#34;: [{&#34;away&#34;: &#34;FC Arouca&#34;, &#34;day&#34;: &#34;2026-11-06&#34;, &#34;home&#34;: &#34;FC Famalic\u00e3o&#34;, &#34;score&#34;: [1, 0]}, {&#34;away&#34;: &#34;Acad\u00e9mico&#34;, &#34;day&#34;: &#34;2026-11-07&#34;, &#34;home&#34;: &#34;CD Nacional&#34;, &#34;score&#34;: [1, 0]}, {&#34;away&#34;: &#34;Casa Pia AC&#34;, &#34;day&#34;: &#34;2026-11-07&#34;, &#34;home&#34;: &#34;FC Alverca&#34;, &#34;score&#34;: [1, 1]}, {&#34;away&#34;: &#34;Moreirense FC&#34;, &#34;day&#34;: &#34;2026-11-07&#34;, &#34;home&#34;: &#34;Sporting CP&#34;, &#34;score&#34;: [1, 0]}, {&#34;away&#34;: &#34;SL Benfica&#34;, &#34;day&#34;: &#34;2026-11-08&#34;, &#34;home&#34;: &#34;Estrela Amadora&#34;, &#34;score&#34;: [2, 3]}, {&#34;away&#34;: &#34;SC Braga&#34;, &#34;day&#34;: &#34;2026-11-08&#34;, &#34;home&#34;: &#34;Rio Ave FC&#34;, &#34;score&#34;: [0, 1]}, {&#34;away&#34;: &#34;Gil Vicente FC&#34;, &#34;day&#34;: &#34;2026-11-08&#34;, &#34;home&#34;: &#34;Santa Clara&#34;, &#34;score&#34;: [1, 2]}, {&#34;away&#34;: &#34;FC Porto&#34;, &#34;day&#34;: &#34;2026-11-08&#34;, &#34;home&#34;: &#34;Vit\u00f3ria SC&#34;, &#34;score&#34;: [1, 2]}]}, {&#34;matches&#34;: [1, 2, 3, 4, 5, 6, 7, 8, 9], &#34;no&#34;: 13, &#34;played&#34;: []}, {&#34;matches&#34;: [10, 11, 12, 13, 14, 15, 16, 17, 18], &#34;no&#34;: 14, &#34;played&#34;: []}, {&#34;matches&#34;: [19, 20, 21, 22, 23, 24, 25, 26, 27], &#34;no&#34;: 15, &#34;played&#34;: []}, {&#34;matches&#34;: [28, 29, 30, 31, 32, 33, 34, 35, 36], &#34;no&#34;: 16, &#34;played&#34;: []}, {&#34;matches&#34;: [37, 38, 39, 40, 41, 42, 43, 44, 45], &#34;no&#34;: 17, &#34;played&#34;: []}, {&#34;matches&#34;: [46, 47, 48, 49, 50, 51, 52, 53, 54], &#34;no&#34;: 18, &#34;played&#34;: []}, {&#34;matches&#34;: [55, 56, 57, 58, 59, 60, 61, 62, 63], &#34;no&#34;: 19, &#34;played&#34;: []}, {&#34;matches&#34;: [64, 65, 66, 67, 68, 69, 70, 71, 72], &#34;no&#34;: 20, &#34;played&#34;: []}, {&#34;matches&#34;: [73, 74, 75, 76, 77, 78, 79, 80, 81], &#34;no&#34;: 21, &#34;played&#34;: []}, {&#34;matches&#34;: [82, 83, 84, 85, 86, 87, 88, 89, 90], &#34;no&#34;: 22, &#34;played&#34;: []}, {&#34;matches&#34;: [91, 92, 93, 94, 95, 96, 97, 98, 99], &#34;no&#34;: 23, &#34;played&#34;: []}, {&#34;matches&#34;: [100, 101, 102, 103, 104, 105, 106, 107, 108], &#34;no&#34;: 24, &#34;played&#34;: []}, {&#34;matches&#34;: [109, 110, 111, 112, 113, 114, 115, 116, 117], &#34;no&#34;: 25, &#34;played&#34;: []}, {&#34;matches&#34;: [118, 119, 120, 121, 122, 123, 124, 125, 126], &#34;no&#34;: 26, &#34;played&#34;: []}, {&#34;matches&#34;: [127, 128, 129, 130, 131, 132, 133, 134, 135], &#34;no&#34;: 27, &#34;played&#34;: []}, {&#34;matches&#34;: [136, 137, 138, 139, 140, 141, 142, 143, 144], &#34;no&#34;: 28, &#34;played&#34;: []}, {&#34;matches&#34;: [145, 146, 147, 148, 149, 150, 151, 152, 153], &#34;no&#34;: 29, &#34;played&#34;: []}, {&#34;matches&#34;: [154, 155, 156, 157, 158, 159, 160, 161, 162], &#34;no&#34;: 30, &#34;played&#34;: []}, {&#34;matches&#34;: [163, 164, 165, 166, 167, 168, 169, 170, 171], &#34;no&#34;: 31, &#34;played&#34;: []}, {&#34;matches&#34;: [172, 173, 174, 175, 176, 177, 178, 179, 180], &#34;no&#34;: 32, &#34;played&#34;: []}, {&#34;matches&#34;: [181, 182, 183, 184, 185, 186, 187, 188, 189], &#34;no&#34;: 33, &#34;played&#34;: []}, {&#34;matches&#34;: [190, 191, 192, 193, 194, 195, 196, 197, 198], &#34;no&#34;: 34, &#34;played&#34;: []}], &#34;start&#34;: 0, &#34;total&#34;: 34}" data-cards="{&#34;academico-viseu&#34;: {&#34;conference&#34;: 7, &#34;europa&#34;: 3, &#34;middle&#34;: 90}, &#34;alverca&#34;: {&#34;conference&#34;: 4, &#34;europa&#34;: 2, &#34;middle&#34;: 92, &#34;playoff&#34;: 1, &#34;relegation&#34;: 1}, &#34;arouca&#34;: {&#34;conference&#34;: 16, &#34;europa&#34;: 11, &#34;middle&#34;: 73}, &#34;benfica&#34;: {&#34;champions_playoff&#34;: 3, &#34;second&#34;: 60, &#34;title&#34;: 37}, &#34;casa-pia&#34;: {&#34;middle&#34;: 50, &#34;playoff&#34;: 18, &#34;relegation&#34;: 32}, &#34;estoril&#34;: {&#34;middle&#34;: 23, &#34;playoff&#34;: 15, &#34;relegation&#34;: 62}, &#34;estrela-amadora&#34;: {&#34;conference&#34;: 1, &#34;middle&#34;: 88, &#34;playoff&#34;: 6, &#34;relegation&#34;: 5}, &#34;famalicao&#34;: {&#34;conference&#34;: 5, &#34;europa&#34;: 2, &#34;middle&#34;: 92, &#34;playoff&#34;: 1}, &#34;gil-vicente&#34;: {&#34;champions_playoff&#34;: 1, &#34;conference&#34;: 19, &#34;europa&#34;: 12, &#34;middle&#34;: 68}, &#34;guimaraes&#34;: {&#34;conference&#34;: 5, &#34;europa&#34;: 1, &#34;middle&#34;: 92, &#34;playoff&#34;: 1, &#34;relegation&#34;: 1}, &#34;maritimo&#34;: {&#34;middle&#34;: 54, &#34;playoff&#34;: 17, &#34;relegation&#34;: 29}, &#34;moreirense&#34;: {&#34;middle&#34;: 87, &#34;playoff&#34;: 7, &#34;relegation&#34;: 6}, &#34;nacional&#34;: {&#34;middle&#34;: 63, &#34;playoff&#34;: 16, &#34;relegation&#34;: 21}, &#34;porto&#34;: {&#34;champions_playoff&#34;: 1, &#34;second&#34;: 36, &#34;title&#34;: 63}, &#34;rio-ave&#34;: {&#34;middle&#34;: 38, &#34;playoff&#34;: 18, &#34;relegation&#34;: 44}, &#34;santa-clara&#34;: {&#34;conference&#34;: 21, &#34;europa&#34;: 14, &#34;middle&#34;: 65}, &#34;sp-braga&#34;: {&#34;champions_playoff&#34;: 3, &#34;conference&#34;: 22, &#34;europa&#34;: 52, &#34;middle&#34;: 23}, &#34;sporting&#34;: {&#34;champions_playoff&#34;: 92, &#34;europa&#34;: 4, &#34;second&#34;: 4}}">
     <h2 id="scenario-title">E se…? Escolhe tu os resultados</h2>
     <p class="lede">Escolhe o resultado de um jogo, de uma jornada ou do resto da época e vê o que muda no título, na Europa e na descida.</p>
     <noscript><p class="empty">O simulador precisa de JavaScript. O resto da página funciona sem ele.</p></noscript>
@@ -1360,6 +1366,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
         <div class="scn-rounds"></div>
         <div class="scn-big" hidden><h3>Os jogos que mais mexem nas contas</h3></div>
         <button type="button" class="scn-reset scn-wide">Limpar escolhas</button>
+        <div class="scn-share-box" hidden><button type="button" class="scn-share">Partilhar este cenário</button><p class="meta scn-share-msg" aria-live="polite"></p></div>
         <div class="scn-nav" hidden></div>
       </div>
       <button type="button" class="scn-fx" hidden><span class="line"><span class="what"></span><span class="nums num"></span></span><span class="status-line"><span class="go"></span></span></button>
@@ -1415,8 +1422,9 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 </section>
 </main>
 <footer><div class="wrap">
-<p><b>18+</b> · Projeto pessoal, sem ligação à Liga Portugal, aos clubes nem a casas de apostas. As previsões não são conselhos de aposta e os dados não são oficiais. Os emblemas pertencem aos clubes. O jogo pode causar dependência. <a href="https://www.srij.turismodeportugal.pt/pt/sos-jogadores/servicos-de-apoio-ao-jogador">Linha 1414 (gratuita e anónima)</a></p>
-<p class="links">Atualizado: <time datetime="2026-12-02T14:24:00Z">qua 02/12/2026 14:24</time> · <a href="como-funciona">Como funciona</a> · <a href="termos">Termos</a> · <a href="privacidade">Privacidade</a> · <a href="fontes-e-licencas">Fontes e licenças</a> · <a href="mailto:contasdabola@gmail.com">contasdabola@gmail.com</a></p>
+<p>Projeto pessoal, sem ligação à Liga Portugal, aos clubes nem a casas de apostas. As previsões não são conselhos de aposta e os dados não são oficiais. Os emblemas pertencem aos clubes.</p>
+<p><b>18+</b> · O jogo pode causar dependência. <a href="https://www.srij.turismodeportugal.pt/pt/sos-jogadores/servicos-de-apoio-ao-jogador">Linha 1414 (gratuita e anónima)</a></p>
+<p class="links">Atualizado: <time datetime="2026-12-02T16:24:00Z">qua 02/12/2026 16:24</time> · <a href="como-funciona">Como funciona</a> · <a href="registo">O registo completo</a> · <a href="termos">Termos</a> · <a href="privacidade">Privacidade</a> · <a href="fontes-e-licencas">Fontes e licenças</a> · <a href="mailto:contasdabola@gmail.com">contasdabola@gmail.com</a></p>
 </div></footer>
 <script>
 (function () {
@@ -1471,6 +1479,13 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
     });
   });
   window.markMyClub = apply;  // the simulator redraws its table and marks it again
+  // A fan who came back with a club picked sees it first, above the match of the week (D-222).
+  // Only on load: nothing moves while the fan is choosing (the Still Page Rule).
+  var mineFirst = document.querySelector("[data-mine-first]");
+  if (club && mineFirst && mineFirst.previousElementSibling) {
+    mineFirst.parentNode.insertBefore(mineFirst, mineFirst.parentNode.querySelector("section.lead"));
+    mineFirst.classList.add("first");
+  }
   apply();
 })();
 </script>
@@ -2027,7 +2042,7 @@ if (typeof module !== "undefined") module.exports = scenarioEngine;
     launch.querySelector(".scn-open").addEventListener("click", () => open(true));
   }
   // A link that asks for the simulator (#scenario, from the home page or a club page) opens it.
-  const asksForIt = () => location.hash === "#scenario" || params.has("home") || params.has("club");
+  const asksForIt = () => location.hash === "#scenario" || params.has("home") || params.has("club") || params.has("e");
   if (!block || asksForIt()) open(false);
   addEventListener("hashchange", () => { if (location.hash === "#scenario") open(true); });
 
@@ -2243,7 +2258,76 @@ if (typeof module !== "undefined") module.exports = scenarioEngine;
       if (window.markMyClub) window.markMyClub();
       place(now);
       effect(now);
+      shareBox.hidden = !choice.size;
+      shareMsg.textContent = "";
+      try { history.replaceState(null, "", link()); } catch (e) {}
     }
+    // Sharing a scenario (D-223): the picks live in the address, so the link opens the same
+    // simulator; the image is drawn here, like the games', and nothing leaves the browser.
+    const shareBox = box.querySelector(".scn-share-box");
+    const shareMsg = shareBox.querySelector(".scn-share-msg");
+    const OUTCOME = [T.home, T.draw, T.away];
+    function link() {
+      const u = new URL(location.href);
+      ["home", "away", "result", "e"].forEach((k) => u.searchParams.delete(k));
+      if (choice.size) {
+        u.searchParams.set("e", [...choice].map(([j, k]) => {
+          const m = meta.matches[j];
+          return meta.clubs[m.home].id + "." + meta.clubs[m.away].id + "." + k;
+        }).join("_"));
+      }
+      u.hash = choice.size ? "scenario" : u.hash;
+      return u.toString();
+    }
+    function shareText(top) {
+      if (!top) return fill(T.share_same, { n: choice.size });
+      return fill(T.share_text, { what: fill(T.fx_what[top.key], { club: top.name }), from: top.from, to: top.to });
+    }
+    const CARD = { bg: "#17191c", ink: "#f2efe8", muted: "#a2a5ab", amber: "#ffb000" };
+    function drawCard(top) {
+      const c = document.createElement("canvas"); c.width = 1080; c.height = 1350;
+      const x = c.getContext("2d"), L = 80;
+      const font = (w, px, cond) => { x.font = w + " " + px + 'px Archivo, "Segoe UI", sans-serif'; try { x.fontStretch = cond ? "condensed" : "normal"; } catch (e) {} };
+      x.fillStyle = CARD.bg; x.fillRect(0, 0, 1080, 1350);
+      x.fillStyle = CARD.amber; x.fillRect(0, 0, 1080, 14);
+      font(850, 64, true); x.fillStyle = CARD.ink; x.fillText("CONTAS DA BOLA", L, 140);
+      font(800, 54, false); x.fillStyle = CARD.ink; x.fillText(T.card_title, L, 250);
+      font(600, 38, false);
+      const picks = [...choice];
+      let y = 320;
+      picks.slice(0, 5).forEach(([j, k]) => {
+        const m = meta.matches[j];
+        x.fillStyle = CARD.amber; x.fillRect(L, y - 26, 10, 30);
+        x.fillStyle = CARD.ink; x.fillText(meta.clubs[m.home].name + " – " + meta.clubs[m.away].name, L + 30, y);
+        x.fillStyle = CARD.muted; const o = OUTCOME[k]; x.fillText(o, 1080 - L - x.measureText(o).width, y);
+        y += 58;
+      });
+      if (picks.length > 5) { x.fillStyle = CARD.muted; x.fillText(fill(T.card_more, { n: picks.length - 5 }), L + 30, y); y += 58; }
+      if (top) {
+        y = Math.max(y + 60, 760);
+        font(700, 48, false); x.fillStyle = CARD.ink; x.fillText(fill(T.fx_what[top.key], { club: top.name }), L, y);
+        font(850, 200, true); x.fillStyle = CARD.muted; const from = top.from + " → "; x.fillText(from, L - 6, y + 210);
+        x.fillStyle = CARD.amber; x.fillText(String(top.to), L - 6 + x.measureText(from).width, y + 210);
+        font(600, 40, false); x.fillStyle = CARD.muted; x.fillText(T.card_seasons, L, y + 270);
+      } else {
+        font(700, 48, false); x.fillStyle = CARD.muted; x.fillText(T.fx_same, L, Math.max(y + 60, 760));
+      }
+      font(800, 46, false); x.fillStyle = CARD.ink; x.fillText(T.card_cta, L, 1210);
+      font(700, 38, false); x.fillStyle = CARD.amber; x.fillText(T.card_address, L, 1270);
+      return c;
+    }
+    shareBox.querySelector(".scn-share").addEventListener("click", async () => {
+      const top = headline(count()), url = link(), text = shareText(top);
+      const say = (t) => { shareMsg.textContent = t; };
+      if (document.fonts) { try { await Promise.all(["850 64px Archivo", "800 54px Archivo", "600 38px Archivo"].map((f) => document.fonts.load(f))); } catch (e) {} }
+      const blob = await new Promise((ok) => drawCard(top).toBlob(ok, "image/png"));
+      const file = blob && new File([blob], "cenario.png", { type: "image/png" });
+      try {
+        if (file && navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], text: text + "\n" + url }); return; }
+        if (navigator.share) { await navigator.share({ text: text, url: url }); return; }
+      } catch (e) { if (e && e.name === "AbortError") return; }
+      try { await navigator.clipboard.writeText(text + "\n" + url); say(T.share_copied); } catch (e) { say(text + " " + url); }
+    });
     // A match can be on the page twice (its round and the big matches): every copy shows the choice.
     const pickers = new Map();  // match index -> the rows of buttons that choose it
     function choose(j, k) {
@@ -2433,11 +2517,19 @@ if (typeof module !== "undefined") module.exports = scenarioEngine;
     update();
     // A result the link asks for: chosen, with its round on show. Anything it does not recognise
     // (a match already played, a date changed) is left out, and the simulator opens as usual.
-    const asked = meta.matches.findIndex((m) => meta.clubs[m.home].id === params.get("home") && meta.clubs[m.away].id === params.get("away"));
+    const find = (home, away) => meta.matches.findIndex((m) => meta.clubs[m.home].id === home && meta.clubs[m.away].id === away);
+    const asked = find(params.get("home"), params.get("away"));
     const result = ["0", "1", "2"].indexOf(params.get("result"));
-    if (pickers.has(asked) && result >= 0) {
-      choose(asked, result);
-      const round = plan.rounds.findIndex((r) => r.matches.includes(asked));
+    let first = -1;
+    if (pickers.has(asked) && result >= 0) { choose(asked, result); first = asked; }
+    // A shared scenario (D-223): every pick it names, "home.away.result" joined by "_".
+    (params.get("e") || "").split("_").forEach((pick) => {
+      const [home, away, k] = pick.split(".");
+      const j = find(home, away), r = ["0", "1", "2"].indexOf(k);
+      if (pickers.has(j) && r >= 0 && choice.get(j) !== r) { choose(j, r); if (first < 0) first = j; }
+    });
+    if (first >= 0) {
+      const round = plan.rounds.findIndex((r) => r.matches.includes(first));
       if (round >= 0) show(round);
     }
   }
