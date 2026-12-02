@@ -426,17 +426,14 @@ a.club { color: inherit; text-decoration: none; }
 a.club:hover { color: var(--amber-text); }
 
 /* Front page (D-088, D-092): mosaics of 100 cards */
-.hello { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px 64px; padding: 20px 0 32px; border-bottom: 1px solid var(--ring); }
-.hello p { margin: 0; font-size: clamp(19px, 2.2vw, 24px); line-height: 1.38; max-width: 34ch; }
-.hello p.aside { font-size: 17px; color: var(--muted); max-width: 42ch; }
-.aside-box { align-self: end; display: grid; gap: 4px; }
-.hello-text { display: grid; gap: 12px; align-content: start; }
-.hello h1.value { font-size: clamp(34px, 3.8vw, 52px); line-height: 1; margin: 0; max-width: 20ch; }
-/* The club picker sits beside the title, set off by a rule rather than boxed in (#167). */
-.club-box { display: none; } .js .club-box { align-self: end; display: grid; gap: 12px; padding: 6px 0 6px 24px; border-left: 3px solid var(--amber); }
-.hello .club-box p { max-width: none; font-size: 18px; }
-.hello .club-box .club-now { font-size: 17px; line-height: 1.4; }
-.hello .club-box .play-cta { display: flex; justify-content: space-between; margin-bottom: 8px; }  /* the Daily Three (D-184) */
+/* Your club, under the match that leads the page (D-217): a plain row, no side rule. */
+.hello { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px 64px; align-items: end; padding: 24px 0 28px; border-bottom: 1px solid var(--ring); }
+.hello p { margin: 0; }
+.club-box { display: none; } .js .club-box { display: grid; gap: 10px; }
+.hello .club-box p { font-size: 18px; line-height: 1.4; }
+.hello .club-box .club-now { font-size: 17px; }
+.hello .play-line { font-size: 16px; line-height: 1.45; color: var(--ink-2); }
+.hello .play-line a { color: var(--ink); font-weight: 700; }
 .club-now strong { color: var(--accent); }
 .club-now a { color: var(--ink); font-weight: 700; white-space: nowrap; }
 .mosaic, .strip { display: grid; gap: 3px; }
@@ -499,6 +496,13 @@ button.cta { border: 0; font-family: inherit; cursor: pointer; }  /* the Season 
 .stake-row .parts { display: block; margin-top: 2px; font-size: 14px; color: var(--ink-2); }
 .stake-row .parts b { color: var(--ink); font-weight: 800; }
 .stake-row .strip { margin: 6px 0 0; }
+/* These strips keep the kits (D-214): a card of whole pixels, the same for all 50, so a striped
+   shirt draws the same in each instead of rounding into a different card each time. */
+@supports (width: round(down, 1cqw, 1px)) {
+  .stake-row { container-type: inline-size; }
+  .stake-row .strip { --cw: round(down, (100cqw - 98px) / 50, 1px); grid-template-columns: repeat(50, var(--cw)); }
+  .stake-row .strip i { aspect-ratio: auto; height: round(var(--cw) * 1.5, 1px); }
+}
 .lead .note { margin: -8px 0 22px; }
 .recap .note { margin: 14px 0 0; color: var(--muted); }
 .moves-week { padding: 28px 0; border-top: 1px solid var(--ring); }
@@ -1231,7 +1235,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
   <a class="lang" href="../termos" hreflang="pt" lang="pt">PT<span class="visually-hidden"> · Ler esta página em português</span></a>
 </div></header>
 <main id="top" class="wrap">
-<p class="stale" role="status" hidden data-after="2026-12-03T08:24:00Z">These numbers may be out of date: the site has not been updated since Tue 2026-12-01 20:24.</p><section class="page-head">
+<p class="stale" role="status" hidden data-after="2026-12-03T13:24:00Z">These numbers may be out of date: the site has not been updated since Wed 2026-12-02 01:24.</p><section class="page-head">
   <h1>Terms</h1>
   <p class="note">Last updated: 2026-11-25.</p>
 </section>
@@ -1254,7 +1258,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 </main>
 <footer><div class="wrap">
 <p><b>18+</b> · Personal project, with no link to Liga Portugal, the clubs or any bookmaker. The forecasts are not betting advice, and the data are unofficial. The crests belong to the clubs. Gambling can be addictive. <a href="https://www.srij.turismodeportugal.pt/pt/sos-jogadores/servicos-de-apoio-ao-jogador">Helpline 1414 (free and anonymous)</a></p>
-<p class="links">Updated: <time datetime="2026-12-01T20:24:00Z">Tue 2026-12-01 20:24</time> · <a href="../en/como-funciona">How it works</a> · <a href="../en/termos">Terms</a> · <a href="../en/privacidade">Privacy</a> · <a href="../en/fontes-e-licencas">Sources and licences</a> · <a href="mailto:contasdabola@gmail.com">contasdabola@gmail.com</a></p>
+<p class="links">Updated: <time datetime="2026-12-02T01:24:00Z">Wed 2026-12-02 01:24</time> · <a href="../en/como-funciona">How it works</a> · <a href="../en/termos">Terms</a> · <a href="../en/privacidade">Privacy</a> · <a href="../en/fontes-e-licencas">Sources and licences</a> · <a href="mailto:contasdabola@gmail.com">contasdabola@gmail.com</a></p>
 </div></footer>
 <script>
 (function () {

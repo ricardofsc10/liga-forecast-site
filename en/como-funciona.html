@@ -426,17 +426,14 @@ a.club { color: inherit; text-decoration: none; }
 a.club:hover { color: var(--amber-text); }
 
 /* Front page (D-088, D-092): mosaics of 100 cards */
-.hello { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px 64px; padding: 20px 0 32px; border-bottom: 1px solid var(--ring); }
-.hello p { margin: 0; font-size: clamp(19px, 2.2vw, 24px); line-height: 1.38; max-width: 34ch; }
-.hello p.aside { font-size: 17px; color: var(--muted); max-width: 42ch; }
-.aside-box { align-self: end; display: grid; gap: 4px; }
-.hello-text { display: grid; gap: 12px; align-content: start; }
-.hello h1.value { font-size: clamp(34px, 3.8vw, 52px); line-height: 1; margin: 0; max-width: 20ch; }
-/* The club picker sits beside the title, set off by a rule rather than boxed in (#167). */
-.club-box { display: none; } .js .club-box { align-self: end; display: grid; gap: 12px; padding: 6px 0 6px 24px; border-left: 3px solid var(--amber); }
-.hello .club-box p { max-width: none; font-size: 18px; }
-.hello .club-box .club-now { font-size: 17px; line-height: 1.4; }
-.hello .club-box .play-cta { display: flex; justify-content: space-between; margin-bottom: 8px; }  /* the Daily Three (D-184) */
+/* Your club, under the match that leads the page (D-217): a plain row, no side rule. */
+.hello { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px 64px; align-items: end; padding: 24px 0 28px; border-bottom: 1px solid var(--ring); }
+.hello p { margin: 0; }
+.club-box { display: none; } .js .club-box { display: grid; gap: 10px; }
+.hello .club-box p { font-size: 18px; line-height: 1.4; }
+.hello .club-box .club-now { font-size: 17px; }
+.hello .play-line { font-size: 16px; line-height: 1.45; color: var(--ink-2); }
+.hello .play-line a { color: var(--ink); font-weight: 700; }
 .club-now strong { color: var(--accent); }
 .club-now a { color: var(--ink); font-weight: 700; white-space: nowrap; }
 .mosaic, .strip { display: grid; gap: 3px; }
@@ -499,6 +496,13 @@ button.cta { border: 0; font-family: inherit; cursor: pointer; }  /* the Season 
 .stake-row .parts { display: block; margin-top: 2px; font-size: 14px; color: var(--ink-2); }
 .stake-row .parts b { color: var(--ink); font-weight: 800; }
 .stake-row .strip { margin: 6px 0 0; }
+/* These strips keep the kits (D-214): a card of whole pixels, the same for all 50, so a striped
+   shirt draws the same in each instead of rounding into a different card each time. */
+@supports (width: round(down, 1cqw, 1px)) {
+  .stake-row { container-type: inline-size; }
+  .stake-row .strip { --cw: round(down, (100cqw - 98px) / 50, 1px); grid-template-columns: repeat(50, var(--cw)); }
+  .stake-row .strip i { aspect-ratio: auto; height: round(var(--cw) * 1.5, 1px); }
+}
 .lead .note { margin: -8px 0 22px; }
 .recap .note { margin: 14px 0 0; color: var(--muted); }
 .moves-week { padding: 28px 0; border-top: 1px solid var(--ring); }
@@ -1231,7 +1235,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
   <a class="lang" href="../como-funciona" hreflang="pt" lang="pt">PT<span class="visually-hidden"> · Ler esta página em português</span></a>
 </div></header>
 <main id="top" class="wrap">
-<p class="stale" role="status" hidden data-after="2026-12-03T08:24:00Z">These numbers may be out of date: the site has not been updated since Tue 2026-12-01 20:24.</p><section class="page-head">
+<p class="stale" role="status" hidden data-after="2026-12-03T13:24:00Z">These numbers may be out of date: the site has not been updated since Wed 2026-12-02 01:24.</p><section class="page-head">
   <h1>How it works</h1>
   <p class="lede">What we do, what the numbers mean and how good they really are. The short version comes first; the full detail is further down for anyone who wants it.</p>
 </section>
@@ -1271,7 +1275,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
   <h2 id="howgood">So how good is it?</h2>
 <div class="intro">
   <p class="lede">We measure ourselves two ways: a closed test, run only once, and the live record, which grows every round. Beating the closing odds is very hard, and a model built on public data is not expected to.</p>
-<p class="meta">Status as of 2026-12-01 (UTC).</p></div>
+<p class="meta">Status as of 2026-12-02 (UTC).</p></div>
 
 <h3 id="closed-test">In the closed test · 2024/25 and 2025/26</h3>
 <p class="note">Two seasons kept aside and opened only once, with phase4-v1, the model fixed before they were opened.</p>
@@ -1293,7 +1297,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 <div class="tiles">
   <div class="tile"><div class="value">25</div><div class="label">matches scored with a forecast frozen in time (the evidence)</div></div>
   <div class="tile"><div class="value">+0.0022</div><div class="label">live Δ RPS of phase4-v2 vs the market, 25 matches, too early to call</div></div>
-  <div class="tile"><div class="value">0</div><div class="label">open matches, frozen and waiting</div></div>
+  <div class="tile"><div class="value">1</div><div class="label">open matches, frozen and waiting</div></div>
   <div class="tile"><div class="value">647</div><div class="label">ledger lines, last 2026-12-01</div></div>
 </div>
 </section>
@@ -1316,7 +1320,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
   <h2>What we said and what happened</h2>
 <p>If the probabilities on this page are right, adding them up says how often each thing should happen, and chance alone still moves the real count around that number. The shaded band is where the count lands 9 times out of 10 when the probabilities are right: a result outside it is a warning sign, one inside it is not proof. These are the phase4-v2 forecasts the site shows, one per match; the comparison with every model and the baselines is in the <a href="#ledger">live record</a>.</p>
 </div>
-<h3>Prospective · 25 played match(es)</h3>
+<h3>Prospective · 25 played matches</h3>
 <p class="note">Prospective: frozen before kick-off, with data up to 24 h before it.</p>
 <div class="card">
   <h3>Counts against their 90% band</h3>
@@ -1372,7 +1376,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
   </table></div>
   </details>
 </div>
-<details><summary>Retrospective sample (82 matches): pipeline check, not evidence</summary><h3>Retrospective · 82 played match(es)</h3>
+<details><summary>Retrospective sample (82 matches): pipeline check, not evidence</summary><h3>Retrospective · 82 played matches</h3>
 <p class="note">Retrospective: frozen after the match with the same 24 h cut-off. Useful to check the pipeline, never evidence.</p>
 <div class="card">
   <h3>Counts against their 90% band</h3>
@@ -1450,7 +1454,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
   <div><dt>e7-xg</dt><dd><strong>Experiment.</strong> phase4-v2 with over/under adjusted by the season's expected goals (xG). Decided once, at the end of 2026/27.</dd></div>
   <div><dt>e10-dynamic</dt><dd><strong>Experiment.</strong> phase4-v2 with team strengths that change from match to match, filtered from the odds. Decided once, at the end of 2026/27.</dd></div>
 </dl>
-<h3>Prospective · 124 scored forecast(s) over 26 match(es), 2026-10-25 to 2026-11-29</h3>
+<h3>Prospective · 124 scored forecasts over 26 matches, 2026-10-25 to 2026-11-29</h3>
 <p class="note">Prospective: frozen before kick-off, with data up to 24 h before it.</p>
 <div class="card">
   <h3>1X2 · RPS</h3>
@@ -1520,7 +1524,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
     <svg class="chart square" viewBox="0 0 300 276" role="img" aria-label="Calibration, prospective"><line class="grid" x1="56" x2="282" y1="236.0" y2="236.0"/><line class="grid" x1="56.0" x2="56.0" y1="236" y2="10"/><text class="tick" x="50" y="240.0" text-anchor="end">0%</text><text class="tick" x="56.0" y="252.0" text-anchor="middle">0%</text><line class="grid" x1="56" x2="282" y1="179.5" y2="179.5"/><line class="grid" x1="112.5" x2="112.5" y1="236" y2="10"/><text class="tick" x="50" y="183.5" text-anchor="end">25%</text><text class="tick" x="112.5" y="252.0" text-anchor="middle">25%</text><line class="grid" x1="56" x2="282" y1="123.0" y2="123.0"/><line class="grid" x1="169.0" x2="169.0" y1="236" y2="10"/><text class="tick" x="50" y="127.0" text-anchor="end">50%</text><text class="tick" x="169.0" y="252.0" text-anchor="middle">50%</text><line class="grid" x1="56" x2="282" y1="66.5" y2="66.5"/><line class="grid" x1="225.5" x2="225.5" y1="236" y2="10"/><text class="tick" x="50" y="70.5" text-anchor="end">75%</text><text class="tick" x="225.5" y="252.0" text-anchor="middle">75%</text><line class="grid" x1="56" x2="282" y1="10.0" y2="10.0"/><line class="grid" x1="282.0" x2="282.0" y1="236" y2="10"/><text class="tick" x="50" y="14.0" text-anchor="end">100%</text><text class="tick" x="282.0" y="252.0" text-anchor="middle">100%</text><line class="diagonal" x1="56" y1="236" x2="282" y2="10"/><text class="axis-label" x="169.0" y="272" text-anchor="middle">forecast</text><text class="axis-label" transform="translate(12 123.0) rotate(-90)" text-anchor="middle">observed</text><polyline class="line s9" points="84.6,236.0 117.7,163.7 172.2,133.3 216.5,10.0 248.7,10.0"/><g><title>e10-dynamic: forecast 13%, observed 0%, 11 probabilities</title><circle class="hit" cx="84.6" cy="236.0" r="10"/><circle class="marker s9" cx="84.6" cy="236.0" r="4"/></g><g><title>e10-dynamic: forecast 27%, observed 32%, 25 probabilities</title><circle class="hit" cx="117.7" cy="163.7" r="10"/><circle class="marker s9" cx="117.7" cy="163.7" r="4"/></g><g><title>e10-dynamic: forecast 51%, observed 45%, 11 probabilities</title><circle class="hit" cx="172.2" cy="133.3" r="10"/><circle class="marker s9" cx="172.2" cy="133.3" r="4"/></g><g><title>e10-dynamic: forecast 71%, observed 100%, 2 probabilities</title><circle class="hit" cx="216.5" cy="10.0" r="10"/><circle class="marker s9" cx="216.5" cy="10.0" r="4"/></g><g><title>e10-dynamic: forecast 85%, observed 100%, 2 probabilities</title><circle class="hit" cx="248.7" cy="10.0" r="10"/><circle class="marker s9" cx="248.7" cy="10.0" r="4"/></g><polyline class="line s7" points="96.8,236.0 116.2,166.5 175.7,123.0"/><g><title>e13-bsd-xg: forecast 18%, observed 0%, 2 probabilities</title><circle class="hit" cx="96.8" cy="236.0" r="10"/><circle class="marker s7" cx="96.8" cy="236.0" r="4"/></g><g><title>e13-bsd-xg: forecast 27%, observed 31%, 13 probabilities</title><circle class="hit" cx="116.2" cy="166.5" r="10"/><circle class="marker s7" cx="116.2" cy="166.5" r="4"/></g><g><title>e13-bsd-xg: forecast 53%, observed 50%, 6 probabilities</title><circle class="hit" cx="175.7" cy="123.0" r="10"/><circle class="marker s7" cx="175.7" cy="123.0" r="4"/></g><polyline class="line s9" points="84.5,236.0 119.3,179.5 172.1,90.7 221.9,10.0 245.4,10.0"/><g><title>e7-xg: forecast 13%, observed 0%, 16 probabilities</title><circle class="hit" cx="84.5" cy="236.0" r="10"/><circle class="marker s9" cx="84.5" cy="236.0" r="4"/></g><g><title>e7-xg: forecast 28%, observed 25%, 36 probabilities</title><circle class="hit" cx="119.3" cy="179.5" r="10"/><circle class="marker s9" cx="119.3" cy="179.5" r="4"/></g><g><title>e7-xg: forecast 51%, observed 64%, 14 probabilities</title><circle class="hit" cx="172.1" cy="90.7" r="10"/><circle class="marker s9" cx="172.1" cy="90.7" r="4"/></g><g><title>e7-xg: forecast 73%, observed 100%, 3 probabilities</title><circle class="hit" cx="221.9" cy="10.0" r="10"/><circle class="marker s9" cx="221.9" cy="10.0" r="4"/></g><g><title>e7-xg: forecast 84%, observed 100%, 3 probabilities</title><circle class="hit" cx="245.4" cy="10.0" r="10"/><circle class="marker s9" cx="245.4" cy="10.0" r="4"/></g><polyline class="line s1" points="76.6,223.4 122.8,179.5 162.1,100.4 214.9,10.0 251.5,55.2"/><g><title>phase2-v1: forecast 9%, observed 6%, 18 probabilities</title><circle class="hit" cx="76.6" cy="223.4" r="10"/><circle class="marker s1" cx="76.6" cy="223.4" r="4"/></g><g><title>phase2-v1: forecast 30%, observed 25%, 40 probabilities</title><circle class="hit" cx="122.8" cy="179.5" r="10"/><circle class="marker s1" cx="122.8" cy="179.5" r="4"/></g><g><title>phase2-v1: forecast 47%, observed 60%, 10 probabilities</title><circle class="hit" cx="162.1" cy="100.4" r="10"/><circle class="marker s1" cx="162.1" cy="100.4" r="4"/></g><g><title>phase2-v1: forecast 70%, observed 100%, 5 probabilities</title><circle class="hit" cx="214.9" cy="10.0" r="10"/><circle class="marker s1" cx="214.9" cy="10.0" r="4"/></g><g><title>phase2-v1: forecast 87%, observed 80%, 5 probabilities</title><circle class="hit" cx="251.5" cy="55.2" r="10"/><circle class="marker s1" cx="251.5" cy="55.2" r="4"/></g><polyline class="line s3" points="77.6,236.0 122.8,179.5 162.1,100.4 214.9,10.0 250.0,10.0"/><g><title>phase4-v1: forecast 10%, observed 0%, 16 probabilities</title><circle class="hit" cx="77.6" cy="236.0" r="10"/><circle class="marker s3" cx="77.6" cy="236.0" r="4"/></g><g><title>phase4-v1: forecast 30%, observed 25%, 40 probabilities</title><circle class="hit" cx="122.8" cy="179.5" r="10"/><circle class="marker s3" cx="122.8" cy="179.5" r="4"/></g><g><title>phase4-v1: forecast 47%, observed 60%, 10 probabilities</title><circle class="hit" cx="162.1" cy="100.4" r="10"/><circle class="marker s3" cx="162.1" cy="100.4" r="4"/></g><g><title>phase4-v1: forecast 70%, observed 100%, 5 probabilities</title><circle class="hit" cx="214.9" cy="10.0" r="10"/><circle class="marker s3" cx="214.9" cy="10.0" r="4"/></g><g><title>phase4-v1: forecast 86%, observed 100%, 4 probabilities</title><circle class="hit" cx="250.0" cy="10.0" r="10"/><circle class="marker s3" cx="250.0" cy="10.0" r="4"/></g><polyline class="line s4" points="84.9,236.0 119.3,179.5 172.1,90.7 220.7,10.0 245.4,10.0"/><g><title>phase4-v2: forecast 13%, observed 0%, 18 probabilities</title><circle class="hit" cx="84.9" cy="236.0" r="10"/><circle class="marker s4" cx="84.9" cy="236.0" r="4"/></g><g><title>phase4-v2: forecast 28%, observed 25%, 36 probabilities</title><circle class="hit" cx="119.3" cy="179.5" r="10"/><circle class="marker s4" cx="119.3" cy="179.5" r="4"/></g><g><title>phase4-v2: forecast 51%, observed 64%, 14 probabilities</title><circle class="hit" cx="172.1" cy="90.7" r="10"/><circle class="marker s4" cx="172.1" cy="90.7" r="4"/></g><g><title>phase4-v2: forecast 73%, observed 100%, 4 probabilities</title><circle class="hit" cx="220.7" cy="10.0" r="10"/><circle class="marker s4" cx="220.7" cy="10.0" r="4"/></g><g><title>phase4-v2: forecast 84%, observed 100%, 3 probabilities</title><circle class="hit" cx="245.4" cy="10.0" r="10"/><circle class="marker s4" cx="245.4" cy="10.0" r="4"/></g><polyline class="line s2" points="81.4,224.1 122.0,173.8 173.5,100.4 215.9,55.2 251.0,10.0"/><g><title>closing market: forecast 11%, observed 5%, 19 probabilities</title><circle class="hit" cx="81.4" cy="224.1" r="10"/><circle class="marker s2" cx="81.4" cy="224.1" r="4"/></g><g><title>closing market: forecast 29%, observed 28%, 40 probabilities</title><circle class="hit" cx="122.0" cy="173.8" r="10"/><circle class="marker s2" cx="122.0" cy="173.8" r="4"/></g><g><title>closing market: forecast 52%, observed 60%, 10 probabilities</title><circle class="hit" cx="173.5" cy="100.4" r="10"/><circle class="marker s2" cx="173.5" cy="100.4" r="4"/></g><g><title>closing market: forecast 71%, observed 80%, 5 probabilities</title><circle class="hit" cx="215.9" cy="55.2" r="10"/><circle class="marker s2" cx="215.9" cy="55.2" r="4"/></g><g><title>closing market: forecast 86%, observed 100%, 4 probabilities</title><circle class="hit" cx="251.0" cy="10.0" r="10"/><circle class="marker s2" cx="251.0" cy="10.0" r="4"/></g></svg>
   </div>
 </div>
-<details><summary>Retrospective sample (518 scored): pipeline check, not evidence</summary><h3>Retrospective · 518 scored forecast(s) over 100 match(es), 2026-08-07 to 2026-11-30</h3>
+<details><summary>Retrospective sample (518 scored): pipeline check, not evidence</summary><h3>Retrospective · 518 scored forecasts over 100 matches, 2026-08-07 to 2026-11-30</h3>
 <p class="note">Retrospective: frozen after the match with the same 24 h cut-off. Useful to check the pipeline, never evidence.</p>
 <div class="card">
   <h3>1X2 · RPS</h3>
@@ -1754,7 +1758,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
   </tbody>
 </table></div>
 
-<details><summary>87 older row(s)</summary>
+<details><summary>87 older rows</summary>
 <div class="card scroll" tabindex="0" role="region" aria-label="Table that scrolls sideways"><table aria-label="Played matches">
   <thead><tr><th rowspan="2">Kick-off</th><th class="text" rowspan="2">Match</th><th rowspan="2">Score</th><th rowspan="2">Status</th><th colspan="3" class="group">Model</th><th rowspan="2">RPS</th></tr>
   <tr><th>1</th><th>X</th><th>2</th></tr></thead>
@@ -2064,7 +2068,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 <p class="note">For each match of the next week, the season chances that move most with its result. They are counted again in the simulations that drew each result, so several matches stay consistent with each other; the percentages under the teams are how often the simulations drew each result.</p>
 <div class="matches">
 <article class="match stake" aria-label="Estoril Praia – CS Marítimo">
-  <div class="when"><span>2026-12-01</span></div>
+  <div class="when"><span>2027-01-04</span></div>
   <div class="teams"><span class="t">Estoril Praia</span><span class="vs">vs</span><span class="t away">CS Marítimo</span></div>
   <div class="stack" role="img" aria-label="Home 44%, draw 28%, away 27%"><span class="h" style="width: 44.3%"></span><span class="d" style="width: 28.3%"></span><span class="a" style="width: 27.3%"></span></div>
   <table class="stakes" aria-label="What the next matches put at stake: Estoril Praia – CS Marítimo">
@@ -2076,7 +2080,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
   </table>
 </article>
 <article class="match stake" aria-label="FC Alverca – Moreirense FC">
-  <div class="when"><span>2026-12-06</span></div>
+  <div class="when"><span>2026-12-07</span></div>
   <div class="teams"><span class="t">FC Alverca</span><span class="vs">vs</span><span class="t away">Moreirense FC</span></div>
   <div class="stack" role="img" aria-label="Home 52%, draw 26%, away 21%"><span class="h" style="width: 52.4%"></span><span class="d" style="width: 26.2%"></span><span class="a" style="width: 21.4%"></span></div>
   <table class="stakes" aria-label="What the next matches put at stake: FC Alverca – Moreirense FC">
@@ -2126,7 +2130,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
   </table>
 </article>
 <article class="match stake" aria-label="CD Nacional – SL Benfica">
-  <div class="when"><span>2026-12-06</span></div>
+  <div class="when"><span>2026-12-05</span></div>
   <div class="teams"><span class="t">CD Nacional</span><span class="vs">vs</span><span class="t away">SL Benfica</span></div>
   <div class="stack" role="img" aria-label="Home 5%, draw 9%, away 86%"><span class="h" style="width: 4.6%"></span><span class="d" style="width: 9.0%"></span><span class="a" style="width: 86.4%"></span></div>
   <table class="stakes" aria-label="What the next matches put at stake: CD Nacional – SL Benfica">
@@ -2151,7 +2155,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
   </table>
 </article>
 <article class="match stake" aria-label="Santa Clara – FC Porto">
-  <div class="when"><span>2026-12-06</span></div>
+  <div class="when"><span>2026-12-05</span></div>
   <div class="teams"><span class="t">Santa Clara</span><span class="vs">vs</span><span class="t away">FC Porto</span></div>
   <div class="stack" role="img" aria-label="Home 11%, draw 18%, away 71%"><span class="h" style="width: 10.9%"></span><span class="d" style="width: 17.6%"></span><span class="a" style="width: 71.4%"></span></div>
   <table class="stakes" aria-label="What the next matches put at stake: Santa Clara – FC Porto">
@@ -2164,7 +2168,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
   </table>
 </article>
 <article class="match stake" aria-label="SC Braga – FC Arouca">
-  <div class="when"><span>2026-12-06</span></div>
+  <div class="when"><span>2026-12-05</span></div>
   <div class="teams"><span class="t">SC Braga</span><span class="vs">vs</span><span class="t away">FC Arouca</span></div>
   <div class="stack" role="img" aria-label="Home 61%, draw 23%, away 16%"><span class="h" style="width: 60.7%"></span><span class="d" style="width: 23.1%"></span><span class="a" style="width: 16.2%"></span></div>
   <table class="stakes" aria-label="What the next matches put at stake: SC Braga – FC Arouca">
@@ -2176,7 +2180,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
   </table>
 </article>
 <article class="match stake" aria-label="Sporting CP – CS Marítimo">
-  <div class="when"><span>2026-12-06</span></div>
+  <div class="when"><span>2026-12-04</span></div>
   <div class="teams"><span class="t">Sporting CP</span><span class="vs">vs</span><span class="t away">CS Marítimo</span></div>
   <div class="stack" role="img" aria-label="Home 82%, draw 12%, away 6%"><span class="h" style="width: 82.4%"></span><span class="d" style="width: 11.7%"></span><span class="a" style="width: 5.9%"></span></div>
   <table class="stakes" aria-label="What the next matches put at stake: Sporting CP – CS Marítimo">
@@ -2217,7 +2221,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 </main>
 <footer><div class="wrap">
 <p><b>18+</b> · Personal project, with no link to Liga Portugal, the clubs or any bookmaker. The forecasts are not betting advice, and the data are unofficial. The crests belong to the clubs. Gambling can be addictive. <a href="https://www.srij.turismodeportugal.pt/pt/sos-jogadores/servicos-de-apoio-ao-jogador">Helpline 1414 (free and anonymous)</a></p>
-<p class="links">Updated: <time datetime="2026-12-01T20:24:00Z">Tue 2026-12-01 20:24</time> · <a href="../en/como-funciona">How it works</a> · <a href="../en/termos">Terms</a> · <a href="../en/privacidade">Privacy</a> · <a href="../en/fontes-e-licencas">Sources and licences</a> · <a href="mailto:contasdabola@gmail.com">contasdabola@gmail.com</a></p>
+<p class="links">Updated: <time datetime="2026-12-02T01:24:00Z">Wed 2026-12-02 01:24</time> · <a href="../en/como-funciona">How it works</a> · <a href="../en/termos">Terms</a> · <a href="../en/privacidade">Privacy</a> · <a href="../en/fontes-e-licencas">Sources and licences</a> · <a href="mailto:contasdabola@gmail.com">contasdabola@gmail.com</a></p>
 </div></footer>
 <script>
 (function () {

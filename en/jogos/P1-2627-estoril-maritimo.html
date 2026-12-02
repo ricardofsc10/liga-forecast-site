@@ -426,17 +426,14 @@ a.club { color: inherit; text-decoration: none; }
 a.club:hover { color: var(--amber-text); }
 
 /* Front page (D-088, D-092): mosaics of 100 cards */
-.hello { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px 64px; padding: 20px 0 32px; border-bottom: 1px solid var(--ring); }
-.hello p { margin: 0; font-size: clamp(19px, 2.2vw, 24px); line-height: 1.38; max-width: 34ch; }
-.hello p.aside { font-size: 17px; color: var(--muted); max-width: 42ch; }
-.aside-box { align-self: end; display: grid; gap: 4px; }
-.hello-text { display: grid; gap: 12px; align-content: start; }
-.hello h1.value { font-size: clamp(34px, 3.8vw, 52px); line-height: 1; margin: 0; max-width: 20ch; }
-/* The club picker sits beside the title, set off by a rule rather than boxed in (#167). */
-.club-box { display: none; } .js .club-box { align-self: end; display: grid; gap: 12px; padding: 6px 0 6px 24px; border-left: 3px solid var(--amber); }
-.hello .club-box p { max-width: none; font-size: 18px; }
-.hello .club-box .club-now { font-size: 17px; line-height: 1.4; }
-.hello .club-box .play-cta { display: flex; justify-content: space-between; margin-bottom: 8px; }  /* the Daily Three (D-184) */
+/* Your club, under the match that leads the page (D-217): a plain row, no side rule. */
+.hello { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px 64px; align-items: end; padding: 24px 0 28px; border-bottom: 1px solid var(--ring); }
+.hello p { margin: 0; }
+.club-box { display: none; } .js .club-box { display: grid; gap: 10px; }
+.hello .club-box p { font-size: 18px; line-height: 1.4; }
+.hello .club-box .club-now { font-size: 17px; }
+.hello .play-line { font-size: 16px; line-height: 1.45; color: var(--ink-2); }
+.hello .play-line a { color: var(--ink); font-weight: 700; }
 .club-now strong { color: var(--accent); }
 .club-now a { color: var(--ink); font-weight: 700; white-space: nowrap; }
 .mosaic, .strip { display: grid; gap: 3px; }
@@ -499,6 +496,13 @@ button.cta { border: 0; font-family: inherit; cursor: pointer; }  /* the Season 
 .stake-row .parts { display: block; margin-top: 2px; font-size: 14px; color: var(--ink-2); }
 .stake-row .parts b { color: var(--ink); font-weight: 800; }
 .stake-row .strip { margin: 6px 0 0; }
+/* These strips keep the kits (D-214): a card of whole pixels, the same for all 50, so a striped
+   shirt draws the same in each instead of rounding into a different card each time. */
+@supports (width: round(down, 1cqw, 1px)) {
+  .stake-row { container-type: inline-size; }
+  .stake-row .strip { --cw: round(down, (100cqw - 98px) / 50, 1px); grid-template-columns: repeat(50, var(--cw)); }
+  .stake-row .strip i { aspect-ratio: auto; height: round(var(--cw) * 1.5, 1px); }
+}
 .lead .note { margin: -8px 0 22px; }
 .recap .note { margin: 14px 0 0; color: var(--muted); }
 .moves-week { padding: 28px 0; border-top: 1px solid var(--ring); }
@@ -1210,7 +1214,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 <meta property="og:title" content="Estoril Praia – CS Marítimo · Contas da Bola">
 <meta property="og:description" content="Our forecast for Estoril Praia – CS Marítimo: who is the favourite, how many goals and the most likely scores.">
 <meta property="og:url" content="https://contasdabola.pt/en/jogos/P1-2627-estoril-maritimo">
-<meta property="og:image" content="https://contasdabola.pt/og/en-P1-2627-estoril-maritimo-68449b774e.png">
+<meta property="og:image" content="https://contasdabola.pt/og/en-P1-2627-estoril-maritimo-ce792e37a6.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Estoril Praia 46, draw 27, CS Marítimo 27, out of 100">
@@ -1231,10 +1235,10 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
   <a class="lang" href="../../jogos/P1-2627-estoril-maritimo" hreflang="pt" lang="pt">PT<span class="visually-hidden"> · Ler esta página em português</span></a>
 </div></header>
 <main id="top" class="wrap">
-<p class="stale" role="status" hidden data-after="2026-12-03T08:24:00Z">These numbers may be out of date: the site has not been updated since Tue 2026-12-01 20:24.</p><article class="match-page">
+<p class="stale" role="status" hidden data-after="2026-12-03T13:24:00Z">These numbers may be out of date: the site has not been updated since Wed 2026-12-02 01:24.</p><article class="match-page">
   <header class="match-head">
     <h1><span>Estoril Praia</span> <span class="x" aria-hidden="true">×</span> <span>CS Marítimo</span></h1>
-    <p class="meta">Sun 2026-11-08 15:30</p>
+    <p class="meta">Mon 2027-01-04 20:15</p>
     
   </header>
 
@@ -1267,8 +1271,8 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
   <div class="match-context">
   <section aria-labelledby="form-title">
     <h2 id="form-title">Form</h2>
-    <div class="form-row"><span class="who">Estoril Praia</span><ol class="form-chips num"><li class="rL" title="Defeat 0–4 away to FC Porto, 2026-10-31"><b>L</b><small>0–4<br>FCP</small></li><li class="rL" title="Defeat 1–3 at home to Moreirense FC, 2026-10-25"><b>L</b><small>1–3<br>MOR</small></li><li class="rL" title="Defeat 1–2 away to Académico, 2026-10-10"><b>L</b><small>1–2<br>ACV</small></li><li class="rL" title="Defeat 1–2 at home to Casa Pia AC, 2026-09-20"><b>L</b><small>1–2<br>CPI</small></li><li class="rL" title="Defeat 0–1 away to SC Braga, 2026-09-14"><b>L</b><small>0–1<br>SCB</small></li></ol><span class="pts num">0 pts</span></div>
-    <div class="form-row"><span class="who">CS Marítimo</span><ol class="form-chips num"><li class="rL" title="Defeat 0–2 at home to Santa Clara, 2026-11-01"><b>L</b><small>0–2<br>STC</small></li><li class="rL" title="Defeat 0–5 away to Vitória SC, 2026-10-23"><b>L</b><small>0–5<br>VSC</small></li><li class="rL" title="Defeat 1–2 at home to FC Porto, 2026-10-10"><b>L</b><small>1–2<br>FCP</small></li><li class="rD" title="Draw 1–1 away to Gil Vicente FC, 2026-09-19"><b>D</b><small>1–1<br>GIL</small></li><li class="rL" title="Defeat 1–3 away to Moreirense FC, 2026-09-14"><b>L</b><small>1–3<br>MOR</small></li></ol><span class="pts num">1 pts</span></div>
+    <div class="form-row"><span class="who">Estoril Praia</span><ol class="form-chips num"><li class="rL" title="Defeat 1–4 away to Gil Vicente FC, 2026-11-29"><b>L</b><small>1–4<br>GIL</small></li><li class="rL" title="Defeat 0–4 away to FC Porto, 2026-10-31"><b>L</b><small>0–4<br>FCP</small></li><li class="rL" title="Defeat 1–3 at home to Moreirense FC, 2026-10-25"><b>L</b><small>1–3<br>MOR</small></li><li class="rL" title="Defeat 1–2 away to Académico, 2026-10-10"><b>L</b><small>1–2<br>ACV</small></li><li class="rL" title="Defeat 1–2 at home to Casa Pia AC, 2026-09-20"><b>L</b><small>1–2<br>CPI</small></li></ol><span class="pts num">0 pts</span></div>
+    <div class="form-row"><span class="who">CS Marítimo</span><ol class="form-chips num"><li class="rL" title="Defeat 1–2 at home to CD Nacional, 2026-11-27"><b>L</b><small>1–2<br>NAC</small></li><li class="rL" title="Defeat 0–2 at home to Santa Clara, 2026-11-01"><b>L</b><small>0–2<br>STC</small></li><li class="rL" title="Defeat 0–5 away to Vitória SC, 2026-10-23"><b>L</b><small>0–5<br>VSC</small></li><li class="rL" title="Defeat 1–2 at home to FC Porto, 2026-10-10"><b>L</b><small>1–2<br>FCP</small></li><li class="rD" title="Draw 1–1 away to Gil Vicente FC, 2026-09-19"><b>D</b><small>1–1<br>GIL</small></li></ol><span class="pts num">1 pts</span></div>
     <p class="note">The last 5 league matches, the most recent on the left.</p>
   </section>
   <section aria-labelledby="h2h-title">
@@ -1291,7 +1295,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 </main>
 <footer><div class="wrap">
 <p><b>18+</b> · Personal project, with no link to Liga Portugal, the clubs or any bookmaker. The forecasts are not betting advice, and the data are unofficial. The crests belong to the clubs. Gambling can be addictive. <a href="https://www.srij.turismodeportugal.pt/pt/sos-jogadores/servicos-de-apoio-ao-jogador">Helpline 1414 (free and anonymous)</a></p>
-<p class="links">Updated: <time datetime="2026-12-01T20:24:00Z">Tue 2026-12-01 20:24</time> · <a href="../../en/como-funciona">How it works</a> · <a href="../../en/termos">Terms</a> · <a href="../../en/privacidade">Privacy</a> · <a href="../../en/fontes-e-licencas">Sources and licences</a> · <a href="mailto:contasdabola@gmail.com">contasdabola@gmail.com</a></p>
+<p class="links">Updated: <time datetime="2026-12-02T01:24:00Z">Wed 2026-12-02 01:24</time> · <a href="../../en/como-funciona">How it works</a> · <a href="../../en/termos">Terms</a> · <a href="../../en/privacidade">Privacy</a> · <a href="../../en/fontes-e-licencas">Sources and licences</a> · <a href="mailto:contasdabola@gmail.com">contasdabola@gmail.com</a></p>
 </div></footer>
 <script>
 (function () {
