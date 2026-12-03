@@ -4531,6 +4531,48 @@
    "match_id": "P1-2627-casa-pia-sp-braga",
    "model_version": "e13-bsd-xg",
    "sha256": "caf8ec254575c5ba9085ab1a6a3774eb03b1847d7a20fd03bd0a2a66bb8aba75"
+  },
+  {
+   "created_at": "2026-12-03T20:24:08Z",
+   "line": 648,
+   "match_id": "P1-2627-sporting-maritimo",
+   "model_version": "phase2-v1",
+   "sha256": "ea6d619a7af132c9d3127fca05a2a52e5d015439f50c4d7ce2dae80cd0838233"
+  },
+  {
+   "created_at": "2026-12-03T20:24:08Z",
+   "line": 649,
+   "match_id": "P1-2627-sporting-maritimo",
+   "model_version": "phase4-v1",
+   "sha256": "7e6b1e039c31d967c9359dc69336b0549b66ebc733f3a98d784ad00b7d10701f"
+  },
+  {
+   "created_at": "2026-12-03T20:24:08Z",
+   "line": 650,
+   "match_id": "P1-2627-sporting-maritimo",
+   "model_version": "phase4-v2",
+   "sha256": "d3c6a9bbf81d58f5a33172b6195af188247d4e8cadb9525627838277d73ffbf5"
+  },
+  {
+   "created_at": "2026-12-03T20:24:08Z",
+   "line": 651,
+   "match_id": "P1-2627-sporting-maritimo",
+   "model_version": "e7-xg",
+   "sha256": "64f34b124ae4d28b0100cb1c673fd27d189aecaac14e511dd8b815bff345ee9d"
+  },
+  {
+   "created_at": "2026-12-03T20:24:08Z",
+   "line": 652,
+   "match_id": "P1-2627-sporting-maritimo",
+   "model_version": "e10-dynamic",
+   "sha256": "60aa1f21dc4ee57ccd7b87f7be3a01a1461bcb6d367c8b1f1736ada93c5386aa"
+  },
+  {
+   "created_at": "2026-12-03T20:24:08Z",
+   "line": 653,
+   "match_id": "P1-2627-sporting-maritimo",
+   "model_version": "e13-bsd-xg",
+   "sha256": "59ecf3fa3b454f6395224fb838fe615767d020903f9afef2550b550b4141b681"
   }
  ]
 }

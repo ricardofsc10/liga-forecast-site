@@ -2680,6 +2680,28 @@
    "away": "CS Marítimo",
    "corrected": false,
    "forecast": {
+    "away": 0.06,
+    "both_score": 0.5129,
+    "draw": 0.1162,
+    "home": 0.8238,
+    "over_2_5": 0.8447
+   },
+   "home": "Sporting CP",
+   "kickoff_utc": "2026-12-04T20:15:00Z",
+   "kind": "prospective",
+   "match_id": "P1-2627-sporting-maritimo",
+   "model_version": "phase4-v2",
+   "rps": null,
+   "score": null,
+   "season": "2026/27",
+   "state": "upcoming",
+   "timing": "pending",
+   "x12_source": "odds_ratings"
+  },
+  {
+   "away": "CS Marítimo",
+   "corrected": false,
+   "forecast": {
     "away": null,
     "both_score": 0.5682,
     "draw": null,
