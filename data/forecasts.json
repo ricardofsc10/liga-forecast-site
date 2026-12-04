@@ -2721,6 +2721,28 @@
    "x12_source": "odds_ratings"
   },
   {
+   "away": "FC Porto",
+   "corrected": false,
+   "forecast": {
+    "away": 0.7164,
+    "both_score": 0.4395,
+    "draw": 0.1779,
+    "home": 0.1057,
+    "over_2_5": 0.3263
+   },
+   "home": "Santa Clara",
+   "kickoff_utc": "2026-12-05T18:00:00Z",
+   "kind": "prospective",
+   "match_id": "P1-2627-santa-clara-porto",
+   "model_version": "phase4-v2",
+   "rps": null,
+   "score": null,
+   "season": "2026/27",
+   "state": "upcoming",
+   "timing": "pending",
+   "x12_source": "odds_ratings"
+  },
+  {
    "away": "CS Marítimo",
    "corrected": false,
    "forecast": {
