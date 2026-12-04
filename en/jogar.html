@@ -2,11 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-3vdyc2CxPGEy2SSY4JLukQvK7+26E+Mhnmz/MZtsOIY=' 'sha256-DauqsCEAzBj2z8X4AF2qnNPO23Swf+4V+Sq4cCUMpoo=' 'sha256-LbmejC2PcPr1WTjyIs0YsenlKiZLMHCMDGJirL/4t1Y=' 'sha256-Mdz5qQIJPB3iR5lbYE2F4E5KJXmjvOtbWgz4L1dCJPw=' 'sha256-khfggXDV82tnkOJMERF2NzEjw09WIMaPJcZhHXYLhNQ=' 'sha256-a2gf8OsGQcQPUinEhiOaFfKH4ZeQxO3RCu/ySbjEoc4=' 'sha256-FbKgeAEWOiW8jsKqQBRlwb4wy2dF6DwB8yoqrqD3i7g=' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://contasdabola.goatcounter.com; font-src 'self'; connect-src 'self' https://jcsusyrgqhhdqrjqtinf.supabase.co; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-3vdyc2CxPGEy2SSY4JLukQvK7+26E+Mhnmz/MZtsOIY=' 'sha256-DauqsCEAzBj2z8X4AF2qnNPO23Swf+4V+Sq4cCUMpoo=' 'sha256-LbmejC2PcPr1WTjyIs0YsenlKiZLMHCMDGJirL/4t1Y=' 'sha256-Mdz5qQIJPB3iR5lbYE2F4E5KJXmjvOtbWgz4L1dCJPw=' 'sha256-khfggXDV82tnkOJMERF2NzEjw09WIMaPJcZhHXYLhNQ=' 'sha256-CinPvL2OhjKQs18+HKn3ei9G1i4XtjjmUQQgWxIGBUE=' 'sha256-FbKgeAEWOiW8jsKqQBRlwb4wy2dF6DwB8yoqrqD3i7g=' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://contasdabola.goatcounter.com; font-src 'self'; connect-src 'self' https://jcsusyrgqhhdqrjqtinf.supabase.co; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Play · Contas da Bola</title>
-<meta name="description" content="Games for fans: guess past league scores from the starting elevens, pick the next round against our model, and climb the rankings.">
+<meta name="description" content="Games for fans: guess past league scores from the starting line-ups, pick the next round against our model, and climb the rankings.">
 <meta name="color-scheme" content="dark light">
 <meta name="google-site-verification" content="FNL0J3pjsVLhlkGUh-aRbb5yhrt7pO-6M1AO6vy2qWo">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -108,7 +108,7 @@ a:hover { color: var(--amber-text); }
 .brand svg rect { fill: var(--ink); } .brand svg rect.lit { fill: var(--amber); }
 .bar nav { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; margin-left: auto; }
 .bar nav::-webkit-scrollbar { display: none; }
-.bar nav a { color: var(--ink-2); text-decoration: none; font-size: 15px; font-weight: 600; padding: 6px 10px; white-space: nowrap; }
+.bar nav a { color: var(--ink-2); text-decoration: none; font-size: 16px; font-weight: 600; padding: 6px 10px; white-space: nowrap; }
 .bar nav a:hover, .bar nav a[aria-current] { color: var(--ink); box-shadow: inset 0 -2px var(--amber); }
 .bar nav a:focus-visible { outline-offset: -2px; }  /* the nav scrolls, so it would clip a ring outside */
 .bar a.lang, .bar .theme { flex: none; font: inherit; font-size: 14px; font-weight: 700; color: var(--ink); text-decoration: none;
@@ -203,7 +203,7 @@ html.accounts-off .bar a.acct { display: none; }
 .hero p strong { color: var(--ink); }
 .hero .figure svg { max-width: 460px; }
 .hero .figure { background: var(--raised); border: 1px solid var(--ring); border-radius: 2px; padding: 12px 14px 8px; }
-.hero .figure .figcap { font-size: 13px; color: var(--muted); margin: 0 0 4px; }
+.hero .figure .figcap { font-size: 14px; color: var(--muted); margin: 0 0 4px; }
 .strip { width: 100%; height: auto; display: block; font-size: 12px; }
 .strip .tick { fill: var(--muted); }
 .strip .grid { stroke: var(--grid); stroke-width: 1; }
@@ -213,13 +213,12 @@ html.accounts-off .bar a.acct { display: none; }
 .strip .dot { fill: var(--surface); stroke: var(--ink); stroke-width: 2.5; }
 .strip .dot.solid { fill: var(--ink); }
 .pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
-.chip { font-size: 13px; font-weight: 600; color: var(--ink-2); padding: 3px 8px; border: 1px solid var(--ring); border-radius: 2px; line-height: 1.3; }
-.pill { font-size: 13px; padding: 3px 10px; border-radius: 2px; background: var(--raised); color: var(--ink-2); border: 1px solid var(--ring); }
+.chip { font-size: 14px; font-weight: 600; color: var(--ink-2); padding: 3px 8px; border: 1px solid var(--ring); border-radius: 2px; line-height: 1.3; }
 
 /* Tiles */
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 3px; margin: 0 0 8px; }
 .tile { background: var(--surface); border-radius: 2px; padding: 14px 16px; }
-.tile .value { font-stretch: 72%; font-size: 34px; font-weight: 850; line-height: 1.1; }
+.tile .value { font-stretch: 72%; font-size: 28px; font-weight: 850; line-height: 1.1; }
 .tile .label { color: var(--ink-2); font-size: 14px; }
 
 /* Sections */
@@ -230,13 +229,13 @@ section.block { padding: 52px 0 0; }
 .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
 .grid2 > .card { margin: 0; }
 .grid2 + .card, .card + .grid2, .grid2 + .grid2 { margin-top: 12px; }
-.empty { background: var(--surface); border: 1px dashed var(--axis); border-radius: 2px; padding: 18px; color: var(--ink-2); }
+.empty { color: var(--ink-2); }  /* nothing to show is said in plain text, not drawn as a dashed box (D-226) */
 
 /* Match cards */
 .matches { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 12px; }
 .match { background: var(--surface); border-radius: 2px; padding: 16px; display: flex; flex-direction: column; gap: 12px; }
 .match .when { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 14px; color: var(--muted); }
-.match .when b { color: var(--ink); font-weight: 650; font-size: 15px; }
+.match .when b { color: var(--ink); font-weight: 600; font-size: 16px; }
 .teams { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 8px; }
 .teams .t { font-weight: 700; font-size: 18px; line-height: 1.25; }
 .teams .t.away { text-align: right; }
@@ -249,8 +248,8 @@ section.block { padding: 52px 0 0; }
 .probs div { display: flex; flex-direction: column; }
 .probs div:nth-child(2) { text-align: center; } .probs div:nth-child(3) { text-align: right; }
 .probs .p { font-stretch: 72%; font-size: 28px; font-weight: 850; line-height: 1; font-variant-numeric: tabular-nums; }
-.probs .o { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
-.probs .k { font-size: 13px; color: var(--ink-2); }
+.probs .o { font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.probs .k { font-size: 14px; color: var(--ink-2); }
 .probs .k i.h { background: var(--s1); } .probs .k i.d { background: var(--draw); } .probs .k i.a { background: var(--s2); }
 .probs .k i { display: inline-block; width: 8px; height: 8px; border-radius: 1px; margin-right: 5px; vertical-align: 0; }
 .probs .top .p { color: var(--ink); } .probs div:not(.top) .p { color: var(--ink-2); }
@@ -262,43 +261,43 @@ section.block { padding: 52px 0 0; }
 .scores { padding-top: 12px; border-top: 1px solid var(--grid); }
 /* Expected goals: two bars from the middle on a 4-goal scale (D-134). */
 .xg-duel { width: 100%; margin: 4px 0 18px; }
-.xg-duel .lbl { display: block; font-size: 13px; font-weight: 700; color: var(--muted); margin-bottom: 6px; }
+.xg-duel .lbl { display: block; font-size: 14px; font-weight: 700; color: var(--muted); margin-bottom: 6px; }
 .xg-row { display: grid; grid-template-columns: auto minmax(0, 1fr) minmax(0, 1fr) auto; gap: 8px; align-items: center; }
 .xg-row b { font-stretch: 72%; font-size: 28px; font-weight: 850; line-height: 1; }
 .xg-row .bar { display: flex; height: 12px; border-radius: 1px; background: var(--card-empty); }
 .xg-row .bar.l { justify-content: flex-end; }
 .xg-row .bar i { display: block; height: 100%; background: var(--ink-2); }  /* data, not an action: no amber */
-.xg-names { display: flex; justify-content: space-between; gap: 12px; margin-top: 4px; font-size: 13px; color: var(--muted); }
+.xg-names { display: flex; justify-content: space-between; gap: 12px; margin-top: 4px; font-size: 14px; color: var(--muted); }
 .lead .xg-duel { order: 4; max-width: 520px; }
 .scores .row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 14px; color: var(--ink-2); }
-.scores .hint { font-size: 13px; color: var(--muted); margin: 6px 0 0; }
+.scores .hint { font-size: 14px; color: var(--muted); margin: 6px 0 0; }
 .scores .row .hint { margin: 0; }
 .scores ol { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; }
 .scores li { position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center; padding: 8px 6px 10px; border-radius: 2px; background: var(--raised); }
 .scores li b { font-stretch: 72%; font-size: 22px; font-weight: 850; font-variant-numeric: tabular-nums; }
-.scores li span { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.scores li span { font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .scores li.first span { color: var(--ink-2); font-weight: 600; }
 .scores li i { position: absolute; left: 0; bottom: 0; height: 3px; background: var(--ink-2); }
-.match .foot { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 13px; color: var(--muted); }
+.match .foot { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 14px; color: var(--muted); }
 
 /* Tables */
 .scroll { position: relative; overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .scroll:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
-table { border-collapse: collapse; width: 100%; font-size: 15px; }
+table { border-collapse: collapse; width: 100%; font-size: 16px; }
 caption { text-align: left; padding: 0 0 8px; }
 th, td { padding: 8px 8px; border-bottom: 1px solid var(--grid); text-align: right; white-space: nowrap; }
-thead th { color: var(--muted); font-weight: 600; font-size: 13px; border-bottom-color: var(--axis); }
+thead th { color: var(--muted); font-weight: 600; font-size: 14px; border-bottom-color: var(--axis); }
 /* the run-in grid is coloured cell by cell: a row hover would paint over its levels */
 :where(table:not(.runin)) > tbody tr:hover td { background: var(--raised); }
 th:first-child, td:first-child, td.text, th.text { text-align: left; }
-td .ci { display: block; color: var(--muted); font-size: 13px; font-weight: 400; }
-td.hit { background: var(--wash); font-weight: 650; }
+td .ci { display: block; color: var(--muted); font-size: 14px; font-weight: 400; }
+td.hit { background: var(--wash); font-weight: 600; }
 tbody tr:hover td.hit { background: var(--wash); }
 td.score { font-weight: 700; }
-td.better { color: var(--good); font-weight: 650; }
+td.better { color: var(--good); font-weight: 600; }
 thead th.group { text-align: center; border-bottom: 1px solid var(--grid); }
-.sig { font-weight: 650; }
-.badge { display: inline-block; padding: 1px 8px; border-radius: 2px; border: 1px solid var(--ring); background: var(--raised); color: var(--ink-2); font-size: 13px; font-weight: 500; }
+.sig { font-weight: 600; }
+.badge { display: inline-block; padding: 1px 8px; border-radius: 2px; border: 1px solid var(--ring); background: var(--raised); color: var(--ink-2); font-size: 14px; font-weight: 400; }
 
 /* Charts */
 .legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 14px; color: var(--ink-2); margin: 4px 0 8px; }
@@ -314,7 +313,7 @@ summary { cursor: pointer; color: var(--ink); font-weight: 700; padding: 10px 14
 summary:hover { border-color: var(--amber); }
 details[open] > summary { margin-bottom: 8px; }
 svg.chart .end { font-weight: 700; fill: var(--ink); }
-svg.chart { width: 100%; max-width: 760px; height: auto; display: block; font-size: 13px; min-width: 520px; font-family: "Archivo", sans-serif; }
+svg.chart { width: 100%; max-width: 760px; height: auto; display: block; font-size: 14px; min-width: 520px; font-family: "Archivo", sans-serif; }
 svg.chart.square { max-width: 340px; min-width: 0; }
 svg.chart.cols { min-width: 0; }  /* 18 narrow columns still read at phone width */
 svg .grid { stroke: var(--grid); stroke-width: 1; }
@@ -332,7 +331,7 @@ svg line.band { stroke: var(--wash); stroke-width: 14; stroke-linecap: round; }
 svg rect.band { fill: var(--wash); stroke: var(--s1); stroke-opacity: 0.35; }
 svg .expected { stroke: var(--ink-2); stroke-width: 2; }
 svg .bar.better { fill: var(--good); } svg .bar.worse { fill: var(--axis); }
-td.out { color: var(--s2); font-weight: 650; }
+td.out { color: var(--s2); font-weight: 600; }
 tbody tr:hover td.out { color: color-mix(in srgb, var(--s2) 85%, var(--ink)); }  /* keeps 4.5:1 on the hover row */
 svg .marker { stroke: var(--surface); stroke-width: 2; }
 svg .line.s1 { stroke: var(--s1); } svg .marker.s1 { fill: var(--s1); }
@@ -369,19 +368,19 @@ table.stakes th, table.stakes td { padding: 4px 4px; }
   .scn { grid-template-columns: minmax(0, 1fr); }
 }
 .scn-matches, .scn-side { min-width: 0; }
-.scn-day { font-size: 13px; font-weight: 700; color: var(--muted); margin: 12px 0 4px; }
+.scn-day { font-size: 14px; font-weight: 700; color: var(--muted); margin: 12px 0 4px; }
 .scn-day:first-child { margin-top: 0; }
-.scn-day b { color: var(--ink); font-weight: 750; }
-.scn-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 4px 0; border-bottom: 1px solid var(--grid); font-size: 15px; }
+.scn-day b { color: var(--ink); font-weight: 700; }
+.scn-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 4px 0; border-bottom: 1px solid var(--grid); font-size: 16px; }
 .scn-row span { min-width: 0; overflow-wrap: anywhere; }
-.scn-row small { display: block; margin-top: 1px; font-size: 13px; font-weight: 500; color: var(--muted); }
+.scn-row small { display: block; margin-top: 1px; font-size: 14px; font-weight: 400; color: var(--muted); }
 .scn-row .pick { display: inline-flex; gap: 3px; flex: none; }
 .scn-row button, .scn-reset { font: inherit; font-size: 14px; font-weight: 700; min-width: 34px; padding: 4px 8px; border-radius: 2px; border: 1px solid var(--axis); background: var(--raised); color: var(--ink); cursor: pointer; }
 .scn-row button:hover, .scn-reset:hover { border-color: var(--amber); }
 .scn-row button[aria-pressed="true"] { background: var(--amber); color: var(--amber-ink); border-color: var(--amber); }
 /* The model's chance of each result, under its mark (D-153); every button keeps the same height. */
 .scn-row .pick button { min-height: 42px; line-height: 1.1; }
-.scn-row button small { display: block; margin: 2px 0 0; font-size: 11px; font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; }
+.scn-row button small { display: block; margin: 2px 0 0; font-size: 12px; font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; }
 .scn-row button[aria-pressed="true"] small { color: var(--amber-ink); }
 .scn-reset { margin-bottom: 8px; }
 
@@ -390,7 +389,7 @@ footer p { max-width: none; margin: 0 0 8px; }
 footer .links { margin-top: 12px; }
 .stale { margin: 16px 0 0; padding: 10px 14px; border: 1px solid var(--ink); border-radius: 2px; background: var(--raised); color: var(--ink); font-weight: 600; max-width: none; }
 .prose { max-width: 70ch; padding-bottom: 24px; }
-.prose h2 { font-size: 20px; margin: 28px 0 8px; }
+.prose h2 { font-size: 22px; margin: 28px 0 8px; }
 .prose p, .prose li { color: var(--ink-2); }
 .prose ul { padding-left: 20px; }
 .prose button.chip { font: inherit; font-size: 14px; cursor: pointer; background: none; color: var(--ink); }
@@ -414,9 +413,9 @@ svg .col.z5 { fill: var(--z-playoff); } svg .col.z6 { fill: var(--z-relegation);
 .zones i.z5 { background: var(--z-playoff); } .zones i.z6 { background: var(--z-relegation); }
 .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 3px; margin: 0; }
 .facts div { background: var(--surface); border-radius: 2px; padding: 12px 14px; }
-.facts dt { font-size: 13px; color: var(--muted); font-weight: 600; }
-.facts dd { margin: 2px 0 0; font-stretch: 72%; font-size: 30px; font-weight: 850; font-variant-numeric: tabular-nums; }
-.facts dd small { font-family: "Archivo", sans-serif; font-stretch: 100%; font-size: 14px; font-weight: 500; color: var(--ink-2); }
+.facts dt { font-size: 14px; color: var(--muted); font-weight: 600; }
+.facts dd { margin: 2px 0 0; font-stretch: 72%; font-size: 28px; font-weight: 850; font-variant-numeric: tabular-nums; }
+.facts dd small { font-family: "Archivo", sans-serif; font-stretch: 100%; font-size: 14px; font-weight: 400; color: var(--ink-2); }
 .clubs-nav { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
 .clubs-nav a { display: inline-flex; align-items: center; font-size: 14px; font-weight: 600; padding: 4px 10px; border: 1px solid var(--ring); border-radius: 2px; color: var(--ink-2); text-decoration: none; }
 .clubs-nav a:hover { border-color: var(--amber); color: var(--ink); }
@@ -431,12 +430,12 @@ a.club:hover { color: var(--amber-text); }
 .hello p { margin: 0; }
 .club-box { display: none; } .js .club-box { display: grid; gap: 10px; }
 .hello .club-box p { font-size: 18px; line-height: 1.4; }
-.hello .club-box .club-now { font-size: 17px; }
+.hello .club-box .club-now { font-size: 16px; }
 .hello .play-line { font-size: 16px; line-height: 1.45; color: var(--ink-2); }
 .hello .play-line a { color: var(--ink); font-weight: 700; }
 .hello.first { padding-top: 12px; }  /* a returning fan's club, above the match (D-222) */
 .hello.first .club-say { display: none; }  /* the club is already picked */
-.club-now strong { color: var(--accent); }
+.club-now strong { color: var(--ink); }
 .club-now a { color: var(--ink); font-weight: 700; white-space: nowrap; }
 .mosaic, .strip { display: grid; gap: 3px; }
 .mosaic { grid-template-columns: repeat(10, 1fr); }
@@ -453,16 +452,15 @@ a.club:hover { color: var(--amber-text); }
 .trio-big { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 40px; margin: 28px 0 18px; }
 .trio-big b { display: block; font-stretch: 72%; font-weight: 850; font-size: clamp(56px, 6vw, 84px); line-height: 0.9; }
 .trio-big small { display: block; margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+.trio-big small i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 7px; vertical-align: -1px; box-shadow: inset 0 0 0 1px rgba(0,0,0,0.12); }  /* the colour key of the mosaic (D-226) */
 .say { font-size: clamp(18px, 1.8vw, 22px); line-height: 1.4; max-width: 36ch; margin: 0 0 24px; }
-.say strong { color: var(--amber-text); font-weight: 700; }
+.say strong { font-weight: 700; }  /* bold is enough; amber is for the one action (D-226) */
 .lead-more { margin: -12px 0 20px; font-weight: 700; }
 .lead .lead-more { order: 6; }
 .cta { display: inline-flex; align-items: center; gap: 20px; background: var(--amber); color: var(--amber-ink); text-decoration: none;
-  font-stretch: 80%; font-weight: 800; font-size: 21px; padding: 14px 18px; border-radius: 2px; }
+  font-stretch: 80%; font-weight: 850; font-size: 22px; padding: 14px 18px; border-radius: 2px; }
 .cta:hover { color: var(--amber-ink); background: color-mix(in srgb, var(--amber) 88%, var(--ink)); }
 button.cta { border: 0; font-family: inherit; cursor: pointer; }  /* the Season page opens its simulator with one (D-162) */
-.cta svg { width: 22px; height: 22px; flex: none; transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1); }
-.cta:hover svg { transform: translateX(4px); }
 .key { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 18px; padding: 0; margin: 12px 0 0; font-size: 14px; font-weight: 600; color: var(--ink-2); }
 .key li, .legend-cards li { display: inline-flex; align-items: center; gap: 8px; }
 .key i, .legend-cards i { width: 12px; height: 12px; border-radius: 2px; box-shadow: inset 0 0 0 1px rgba(0,0,0,0.12); }
@@ -471,13 +469,13 @@ button.cta { border: 0; font-family: inherit; cursor: pointer; }  /* the Season 
 .home-cols .lede { font-size: 16px; margin-bottom: 12px; }
 .games, .drop { list-style: none; padding: 0; margin: 0; }
 .games li { min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; padding: 14px 0; border-bottom: 1px solid var(--grid); }
-.teams-line { font-weight: 700; font-size: 17px; }
-.teams-line .vs { color: var(--muted); font-weight: 500; }
+.teams-line { font-weight: 700; font-size: 16px; }
+.teams-line .vs { color: var(--muted); font-weight: 400; }
 .teams-line .team { white-space: nowrap; }  /* a match breaks between its clubs, never inside a name */
 @media (max-width: 400px) { .results .teams-line .team { white-space: normal; } .results li { gap: 8px; } }
 .teams-line .club-card { margin-right: 6px; }
 .teams-line .vs { margin: 0; }
-.games .when { font-size: 13px; color: var(--muted); grid-column: 1 / -1; grid-row: 1; }  /* its own row, above the clubs (D-163) */
+.games .when { font-size: 14px; color: var(--muted); grid-column: 1 / -1; grid-row: 1; }  /* its own row, above the clubs (D-163) */
 .games .teams-line { grid-column: 1 / -1; }
 .games li.off .strip { opacity: 0.4; }  /* postponed or cancelled: on hold */
 .games .strip, .games .trio { grid-column: 1 / -1; }
@@ -488,15 +486,15 @@ button.cta { border: 0; font-family: inherit; cursor: pointer; }  /* the Season 
 .legend-cards b { margin-left: auto; font-stretch: 72%; font-weight: 850; font-size: 22px; }
 .drop li { padding: 12px 0; border-bottom: 1px solid var(--grid); }
 .drop .row { display: flex; justify-content: space-between; align-items: baseline; font-weight: 700; }
-.drop .row b { font-stretch: 72%; font-weight: 850; font-size: 24px; }
+.drop .row b { font-stretch: 72%; font-weight: 850; font-size: 22px; }
 .record { margin-top: 28px; padding: 20px; background: var(--surface); border-radius: 2px; }
-.record p { margin: 0; font-size: 17px; line-height: 1.45; }
-.record p.aside { margin-top: 10px; font-size: 15px; color: var(--muted); }
+.record p { margin: 0; font-size: 16px; line-height: 1.45; }
+.record p.aside { margin-top: 10px; font-size: 16px; color: var(--muted); }
 .stakes-box { display: grid; gap: 14px; }
-.stake-row .lbl { display: block; font-weight: 700; font-size: 17px; }
+.stake-row .lbl { display: block; font-weight: 700; font-size: 16px; }
 .stake-row.today .lbl { color: var(--amber-text); }
 .stake-row .parts { display: block; margin-top: 2px; font-size: 14px; color: var(--ink-2); }
-.stake-row .parts b { color: var(--ink); font-weight: 800; }
+.stake-row .parts b { color: var(--ink); font-weight: 700; }
 .stake-row .strip { margin: 6px 0 0; }
 /* These strips keep the kits (D-214): a card of whole pixels, the same for all 50, so a striped
    shirt draws the same in each instead of rounding into a different card each time. */
@@ -511,15 +509,14 @@ button.cta { border: 0; font-family: inherit; cursor: pointer; }  /* the Season 
 .moves { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); column-gap: 48px; }
 .moves li { display: grid; grid-template-columns: minmax(0, 1fr) auto 4.2em; gap: 14px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--ring); }
 .moves .who { display: flex; align-items: center; gap: 8px; font-weight: 600; min-width: 0; }
-.moves .was-now { font-size: 20px; font-weight: 800; font-stretch: 72%; }
+.moves .was-now { font-size: 22px; font-weight: 850; font-stretch: 72%; }
 .moves .was { color: var(--muted); font-weight: 600; }
-.moves .d { font-weight: 800; font-size: 15px; text-align: right; }
+.moves .d { font-weight: 700; font-size: 16px; text-align: right; }
 .d.good { color: var(--good); } .d.bad { color: var(--bad); }
-.week-line { margin: 8px 0 0; font-size: 17px; }
+.week-line { margin: 8px 0 0; font-size: 16px; }
 .story { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; margin-top: 20px; }
-.story article { display: grid; gap: 10px; align-content: start; padding: 16px 18px; background: var(--surface); border-top: 4px solid var(--z-title); border-radius: 2px; }
-.story .story-down { border-top-color: var(--z-relegation); }
-.story h2 { margin: 0; font-size: 15px; font-stretch: 100%; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.story article { display: grid; gap: 10px; align-content: start; padding: 16px 18px; background: var(--surface); border-radius: 2px; }
+.story h2 { margin: 0; font-size: 22px; }  /* a plain title: no coloured stripe, no caps label (D-226) */
 .story p { margin: 0; font-size: 18px; line-height: 1.42; max-width: none; }
 .story-bar { display: flex; gap: 2px; height: 10px; border-radius: 2px; overflow: hidden; }
 .story-bar i { display: block; min-width: 2px; }
@@ -528,10 +525,10 @@ button.cta { border: 0; font-family: inherit; cursor: pointer; }  /* the Season 
 .results li { display: grid; grid-template-columns: 52px minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--grid); }
 .results .sc { font-stretch: 72%; font-weight: 850; font-size: 28px; }
 .results .txt small { display: block; color: var(--muted); font-size: 14px; }
-.results .tag { font-size: 13px; font-weight: 700; padding: 4px 8px; border-radius: 2px; }
+.results .tag { font-size: 14px; font-weight: 700; padding: 4px 8px; border-radius: 2px; }
 .results .tag.hit { background: var(--amber); color: var(--amber-ink); }
 .results .tag.miss { background: var(--ink); color: var(--surface); }  /* as heavy as Right (D-135) */
-.games li.pending .trio { color: var(--muted); font-size: 13px; }
+.games li.pending .trio { color: var(--muted); font-size: 14px; }
 /* Matches and match pages (D-088) */
 .page-head { padding: 24px 0 8px; }
 .page-head h1 { margin-bottom: 8px; }
@@ -539,7 +536,7 @@ button.cta { border: 0; font-family: inherit; cursor: pointer; }  /* the Season 
 .club-filter { display: none; } .js .club-filter { display: inline-flex; }
 .club-filter select { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--axis); border-radius: 2px; padding: 6px 10px; }
 .list-block { padding-top: 32px; }
-.list-block h3 { margin: 18px 0 2px; font-size: 20px; color: var(--ink-2); }
+.list-block h3 { margin: 18px 0 2px; font-size: 22px; color: var(--ink-2); }
 .list-block .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 0 40px; }
 .list-block .results { margin-bottom: 0; }
 .match-link { display: contents; color: inherit; text-decoration: none; }
@@ -553,7 +550,7 @@ button.cta { border: 0; font-family: inherit; cursor: pointer; }  /* the Season 
 .match-head .meta { margin: 10px 0 0; font-size: 16px; }
 .notice { margin: 16px 0 0; padding: 10px 14px; border: 1px solid var(--axis); border-radius: 2px; color: var(--ink-2); max-width: none; }
 .said { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 18px 0 0; font-size: 18px; max-width: none; }
-.tag { display: inline-block; font-size: 13px; font-weight: 700; padding: 4px 8px; border-radius: 2px; }
+.tag { display: inline-block; font-size: 14px; font-weight: 700; padding: 4px 8px; border-radius: 2px; }
 .tag.hit { background: var(--amber); color: var(--amber-ink); }
 .tag.miss { background: var(--ink); color: var(--surface); }
 .match-x12 { display: grid; grid-template-columns: minmax(0, 460px) minmax(0, 1fr); gap: 48px; align-items: center; padding: 28px 0 36px; border-bottom: 1px solid var(--ring); }
@@ -562,19 +559,22 @@ button.cta { border: 0; font-family: inherit; cursor: pointer; }  /* the Season 
 .match-extras { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 40px 56px; padding: 32px 0; }
 .likely { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; padding: 0; margin: 12px 0; }
 .likely li { display: flex; flex-direction: column; align-items: center; padding: 12px 6px; background: var(--surface); border-radius: 2px; }
-.likely b { font-stretch: 72%; font-weight: 850; font-size: 30px; line-height: 1.05; }
+.likely b { font-stretch: 72%; font-weight: 850; font-size: 28px; line-height: 1.05; }
 .likely span { font-size: 14px; color: var(--muted); }
 .market { max-width: 72ch; }
 @media (max-width: 720px) { .match-x12 { grid-template-columns: 1fr; gap: 20px; } }
 /* How it works (D-097) */
-.idea-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 3px; margin-top: 14px; }
-.idea-grid > div { background: var(--surface); padding: 18px; border-radius: 2px; }
-.idea-grid h3 { margin: 0 0 8px; font-size: 24px; }
-.idea-grid p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--ink-2); }
+/* The four ideas are steps in order: a numbered list in a reading column, not a grid of cards (D-226) */
+.steps { list-style: none; counter-reset: step; max-width: 68ch; padding: 0; margin: 14px 0 0; }
+.steps li { position: relative; counter-increment: step; padding: 18px 0 18px 56px; border-top: 1px solid var(--ring); }
+.steps li:last-child { border-bottom: 1px solid var(--ring); }
+.steps li::before { content: counter(step); position: absolute; left: 0; top: 12px; font-stretch: 72%; font-weight: 850; font-size: 40px; line-height: 1; color: var(--muted); }
+.steps h3 { margin: 0 0 8px; font-size: 22px; }
+.steps p { margin: 0; font-size: 16px; line-height: 1.5; color: var(--ink-2); }
 .glossary { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 0 48px; margin: 12px 0 0; }
 .glossary > div { padding: 14px 0; border-bottom: 1px solid var(--grid); }
-.glossary dt { font-weight: 800; font-size: 17px; }
-.glossary dd { margin: 4px 0 0; color: var(--ink-2); font-size: 15px; max-width: 62ch; }
+.glossary dt { font-weight: 700; font-size: 16px; }
+.glossary dd { margin: 4px 0 0; color: var(--ink-2); font-size: 16px; max-width: 62ch; }
 .fold { margin: 3px 0; }
 .fold > summary { font-stretch: 80%; font-size: 18px; padding: 14px 16px; }
 .fold[open] { padding-bottom: 24px; }
@@ -612,7 +612,7 @@ tr.mine td, tr.mine th, tr:has(+ tr.mine) td, tr:has(+ tr.mine) th { border-bott
 .club-grid a:hover::after { box-shadow: inset 0 0 0 2px var(--amber); }
 .club-grid a:focus-visible { outline: none; }
 .club-grid a:focus-visible::after { outline: 2px solid var(--focus); outline-offset: 2px; }
-.club-grid .name { display: block; font-stretch: 72%; font-weight: 850; font-size: 26px; line-height: 1.1; }
+.club-grid .name { display: block; font-stretch: 72%; font-weight: 850; font-size: 28px; line-height: 1.1; }
 /* Each card (D-154): the club's bar of 100 in the season page's colours, outlined so the
    mid-table slice keeps its edge on any card, and a legend of its three biggest slices (fewer once
    a club's season is settled, and the card is then shorter). The bar is hidden from screen readers: the
@@ -630,7 +630,7 @@ tr.mine td, tr.mine th, tr:has(+ tr.mine) td, tr:has(+ tr.mine) th { border-bott
 .club-head { padding: 24px 0 4px; }
 .club-head h1 { display: flex; align-items: center; gap: 4px; font-size: clamp(48px, 7vw, 88px); text-transform: uppercase; margin: 0 0 14px; }
 .club-head h1 .club-card { width: 0.26em; height: 0.56em; margin-right: 0.2em; }
-.fav { display: none; align-items: center; gap: 8px; font: inherit; font-size: 15px; font-weight: 700; color: var(--ink); padding: 8px 12px; background: none; border: 1px solid var(--axis); border-radius: 2px; cursor: pointer; }
+.fav { display: none; align-items: center; gap: 8px; font: inherit; font-size: 16px; font-weight: 700; color: var(--ink); padding: 8px 12px; background: none; border: 1px solid var(--axis); border-radius: 2px; cursor: pointer; }
 .js .fav { display: inline-flex; }
 .fav svg { width: 16px; height: 16px; fill: none; stroke: var(--amber-text); stroke-width: 2; }
 .fav:hover { border-color: var(--amber); }
@@ -657,13 +657,13 @@ tr.mine td, tr.mine th, tr:has(+ tr.mine) td, tr:has(+ tr.mine) th { border-bott
 .z-playoff, .mosaic i[style*="--z-playoff"], .strip i[style*="--z-playoff"], .legend-cards i[style*="--z-playoff"] { background-image: repeating-linear-gradient(-45deg, rgba(0,0,0,.42) 0 2px, transparent 2px 6px) !important; }
 .z-relegation { text-shadow: 0 0 3px var(--z-relegation), 0 0 3px var(--z-relegation), 0 0 2px var(--z-relegation); }
 .z-playoff { text-shadow: 0 0 3px var(--z-playoff), 0 0 3px var(--z-playoff), 0 0 2px var(--z-playoff); }
-.zone-legend { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 16px; padding: 0; margin: 10px 0 14px; font-size: 13px; font-weight: 600; color: var(--ink-2); }
+.zone-legend { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 16px; padding: 0; margin: 10px 0 14px; font-size: 14px; font-weight: 600; color: var(--ink-2); }
 .zone-legend i { display: inline-block; width: 11px; height: 11px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
-.zone-legend small { font-weight: 500; color: var(--muted); }
+.zone-legend small { font-weight: 400; color: var(--muted); }
 .zone-rows { list-style: none; margin: 0; padding: 0; }
 .zone-rows > li { border-bottom: 1px solid var(--grid); }
 .zone-bar { display: flex; height: 26px; min-width: 0; border-radius: 2px; overflow: hidden; }
-.zone-bar i { display: flex; align-items: center; justify-content: center; flex: 0 0 0; min-width: 0; overflow: hidden; font-style: normal; font-size: 13px; font-weight: 800;
+.zone-bar i { display: flex; align-items: center; justify-content: center; flex: 0 0 0; min-width: 0; overflow: hidden; font-style: normal; font-size: 14px; font-weight: 700;
   box-shadow: inset -2px 0 0 var(--bar-gap, var(--page)); transition: flex-grow 520ms cubic-bezier(0.16, 1, 0.3, 1); }
 .zone-rows summary { display: grid; grid-template-columns: 24px 190px 96px minmax(0, 1fr); align-items: center; gap: 0 10px; padding: 7px 0; border: 0; background: none; border-radius: 0; font-weight: 400; color: inherit; list-style: none; }
 .zone-rows summary::-webkit-details-marker { display: none; }
@@ -671,8 +671,8 @@ tr.mine td, tr.mine th, tr:has(+ tr.mine) td, tr:has(+ tr.mine) th { border-bott
 .zone-rows details { margin: 0; }
 .zone-rows details[open] > summary { margin: 0; }
 .zone-rows .pos { color: var(--muted); font-size: 14px; }
-.zone-rows .who { font-weight: 650; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.zone-rows .pts { font-size: 13px; color: var(--muted); text-align: right; white-space: nowrap; }
+.zone-rows .who { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.zone-rows .pts { font-size: 14px; color: var(--muted); text-align: right; white-space: nowrap; }
 .zone-detail { margin: 0 0 8px; padding-left: 34px; font-size: 14px; color: var(--ink-2); max-width: none; }
 .zone-detail b { color: var(--ink); }
 .scn-table { --bar-gap: var(--surface); }
@@ -687,13 +687,13 @@ tr.mine td, tr.mine th, tr:has(+ tr.mine) td, tr:has(+ tr.mine) th { border-bott
 .scn-page .scn-row { flex: 1 0 auto; }
 .scn-big { margin-top: 20px; }
 .scn-big[hidden], .scn-nav[hidden] { display: none; }
-.scn-big h3 { margin: 0 0 14px; font-size: 15px; font-weight: 750; font-stretch: 100%; font-family: inherit; letter-spacing: 0; }
+.scn-big h3 { margin: 0 0 14px; font-size: 16px; font-weight: 700; font-stretch: 100%; font-family: inherit; letter-spacing: 0; }
 .scn-row.locked button { cursor: default; opacity: 0.32; }
 .scn-row.locked button:hover { border-color: var(--axis); }
 .scn-row.locked button.res { opacity: 1; background: var(--axis); border-color: var(--axis); }
 .scn-nav { margin-top: 10px; }
-.scn-nav-head { display: grid; grid-template-columns: 42px minmax(0, 1fr) 42px; align-items: center; gap: 6px; text-align: center; font-size: 15px; font-weight: 750; }
-.scn-nav-head small { display: block; font-size: 13px; font-weight: 500; color: var(--muted); }
+.scn-nav-head { display: grid; grid-template-columns: 42px minmax(0, 1fr) 42px; align-items: center; gap: 6px; text-align: center; font-size: 16px; font-weight: 700; }
+.scn-nav-head small { display: block; font-size: 14px; font-weight: 400; color: var(--muted); }
 .scn-nav button { font: inherit; font-weight: 700; padding: 0; border: 1px solid var(--axis); border-radius: 2px; background: var(--raised); color: var(--ink); cursor: pointer; }
 .scn-nav button:hover:not(:disabled) { border-color: var(--amber); }
 .scn-nav-head button { display: grid; place-items: center; height: 42px; }
@@ -703,7 +703,7 @@ tr.mine td, tr.mine th, tr:has(+ tr.mine) td, tr:has(+ tr.mine) th { border-bott
 .scn-strip button { height: 26px; font-size: 12px; font-variant-numeric: tabular-nums; }
 /* The fan's matches: stronger, with the same small mark as elsewhere, and no wash over the row. */
 .scn-row.mine { background: none; }
-.scn-row.mine > span:first-child { font-weight: 750; }
+.scn-row.mine > span:first-child { font-weight: 700; }
 .scn-row.mine > span:first-child::after { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 1px; background: var(--amber); margin: 0 0 3px 6px; vertical-align: middle; }
 .scn-strip button.has { background: var(--amber); border-color: var(--amber); color: var(--amber-ink); }
 .scn-strip button[aria-current] { box-shadow: inset 0 0 0 2px var(--ink); }
@@ -713,16 +713,16 @@ tr.mine td, tr.mine th, tr:has(+ tr.mine) td, tr:has(+ tr.mine) th { border-bott
   .scn-nav { margin: 0 0 14px; scroll-margin-top: 110px; }
   .scn-strip { display: flex; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
   .scn-strip::-webkit-scrollbar { display: none; }
-  .scn-strip button { flex: 0 0 44px; height: 44px; font-size: 13px; }
+  .scn-strip button { flex: 0 0 44px; height: 44px; font-size: 14px; }
   /* Every control a finger can hit: 44 px in both directions (D-135). */
-  .scn-row button { min-width: 44px; min-height: 44px; font-size: 15px; }
+  .scn-row button { min-width: 44px; min-height: 44px; font-size: 16px; }
   .scn-nav-head { grid-template-columns: 44px minmax(0, 1fr) 44px; }
   .scn-nav-head button { height: 44px; }
 }
 @media (min-width: 861px) {
   .scn-narrow { display: none; }
   .scn-key { grid-column: 1 / -1; }
-  .scn-key .zone-legend { margin: 0; gap: 6px 14px; font-size: 13px; }
+  .scn-key .zone-legend { margin: 0; gap: 6px 14px; font-size: 14px; }
   .scn-big { margin-bottom: 18px; }
   .scn-matches > .scn-reset { align-self: flex-start; margin: auto 0 0; }
   /* Both columns end together: the club rows share whatever height the matches take. */
@@ -744,9 +744,9 @@ tr.mine td, tr.mine th, tr:has(+ tr.mine) td, tr:has(+ tr.mine) th { border-bott
 .zone-rows.scn-table summary { grid-template-columns: minmax(0, 1fr) auto; gap: 0 10px; padding: 3px 0; }
 .scn-table .who { grid-area: 1 / 1; align-self: end; font-size: 14px; line-height: 1.15; }
 /* The club's place in the table the fan is building, and how far it moved from where it stood. */
-.scn-table .rank { display: inline-block; min-width: 1.5em; color: var(--muted); font-weight: 650; }
+.scn-table .rank { display: inline-block; min-width: 1.5em; color: var(--muted); font-weight: 600; }
 .scn-table .moved { margin-left: 6px; color: var(--muted); font-size: 12px; font-weight: 700; white-space: nowrap; }
-.scn-table .delta { grid-area: 1 / 2; align-self: end; min-height: 16px; font-size: 13px; font-weight: 750; line-height: 1.2; text-align: right; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.scn-table .delta { grid-area: 1 / 2; align-self: end; min-height: 16px; font-size: 14px; font-weight: 700; line-height: 1.2; text-align: right; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 /* The change keeps its place's colour as far as it stays readable: the fan's club has a warmer,
    lighter ground, so its text takes more ink there. Lowest contrast measured: 4.5:1. */
 .scn-table li.mine { --delta-share: var(--delta-share-mine); }
@@ -778,11 +778,11 @@ tr.mine td, tr.mine th, tr:has(+ tr.mine) td, tr:has(+ tr.mine) th { border-bott
 .scn-fx { display: none; }
 .scn-share-box { margin: 12px 0 0; display: grid; gap: 6px; justify-items: start; }  /* D-223 */
 .scn-share-box .meta { margin: 0; min-height: 1.4em; }
-.scn-share { font: inherit; font-size: 16px; font-weight: 800; padding: 10px 16px; border: 0; border-radius: 2px; background: var(--amber); color: var(--amber-ink); cursor: pointer; }
+.scn-share { font: inherit; font-size: 16px; font-weight: 700; padding: 10px 16px; border: 0; border-radius: 2px; background: var(--amber); color: var(--amber-ink); cursor: pointer; }
 .scn-share:hover { background: color-mix(in srgb, var(--amber) 88%, var(--ink)); }
 .scn-sample { margin: 14px 0 0; }
 th.zone { white-space: normal; min-width: 62px; max-width: 86px; line-height: 1.15; vertical-align: bottom; }
-th.zone small { display: block; font-weight: 500; margin-top: 2px; }
+th.zone small { display: block; font-weight: 400; margin-top: 2px; }
 .whatif { grid-column: 1 / -1; max-width: 620px; margin: 20px 0 0; padding: 16px 18px; background: var(--surface); border-radius: 2px; }
 .whatif h2 { margin: 0 0 4px; font-size: 22px; line-height: 1.1; }
 .whatif p { margin: 0 0 12px; color: var(--ink-2); }
@@ -792,11 +792,11 @@ th.zone small { display: block; font-weight: 500; margin-top: 2px; }
 .whatif .opts a[aria-pressed="true"] { background: var(--amber); border-color: var(--amber); color: var(--amber-ink); }
 .whatif-out { margin-top: 14px; }
 .whatif-rows { list-style: none; margin: 0; padding: 0; }
-.whatif-rows li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 5px 0; border-bottom: 1px solid var(--grid); font-size: 15px; color: var(--ink-2); }
-.whatif-rows li.moved { color: var(--ink); font-weight: 650; }
+.whatif-rows li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 5px 0; border-bottom: 1px solid var(--grid); font-size: 16px; color: var(--ink-2); }
+.whatif-rows li.moved { color: var(--ink); font-weight: 600; }
 .whatif-rows i { display: inline-block; width: 11px; height: 11px; border-radius: 2px; margin-right: 8px; vertical-align: -1px; }
 .whatif-rows .value { white-space: nowrap; }
-.whatif-rows b { font-stretch: 72%; font-weight: 850; font-size: 20px; }
+.whatif-rows b { font-stretch: 72%; font-weight: 850; font-size: 22px; }
 .whatif-out .sim-more { margin: 12px 0 0; font-weight: 700; }
 .whatif-tag { margin: 0 0 8px; font-size: 14px; color: var(--ink-2); }
 .whatif-tag b { color: var(--amber-text); }
@@ -812,10 +812,10 @@ th.zone small { display: block; font-weight: 500; margin-top: 2px; }
   /* The effect comes to the fan: at the thumb, only once there is an effect to show (D-122). */
   .scn-fx:not([hidden]) { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 8; width: 100%; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); font: inherit; color: var(--ink); text-align: left; cursor: pointer; background: var(--raised); border: 0; border-top: 2px solid var(--amber); }
   .scn-fx .line { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 12px; }
-  .scn-fx .what { font-size: 15px; font-weight: 650; }
-  .scn-fx .nums { font-stretch: 72%; font-weight: 850; font-size: 26px; line-height: 1.1; white-space: nowrap; }
+  .scn-fx .what { font-size: 16px; font-weight: 600; }
+  .scn-fx .nums { font-stretch: 72%; font-weight: 850; font-size: 28px; line-height: 1.1; white-space: nowrap; }
   .scn-fx .nums b { color: var(--amber-text); font-weight: 850; }
-  .scn-fx .status-line { display: flex; align-items: center; gap: 8px; margin-top: 6px; font-size: 13px; color: var(--ink-2); }
+  .scn-fx .status-line { display: flex; align-items: center; gap: 8px; margin-top: 6px; font-size: 14px; color: var(--ink-2); }
   .scn-fx .go { margin-left: auto; font-weight: 700; color: var(--ink); white-space: nowrap; }
   /* Room for the bar from the start, so the page keeps its height when the bar appears. */
   main:has(.scn-fx) { padding-bottom: 110px; }
@@ -826,8 +826,8 @@ th.zone small { display: block; font-weight: 500; margin-top: 2px; }
 @media (max-width: 640px) { .sim { padding: 16px; margin: 0 -8px; } }
 table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 .heat th, .heat td { border: 0; padding: 0; text-align: center; }
-.heat thead th { font-size: 13px; padding: 0 0 4px; min-width: 34px; }
-.heat th.text { text-align: left; padding-right: 12px; font-size: 15px; font-weight: 700; color: var(--ink); position: sticky; left: 0; background: var(--page); z-index: 1; }
+.heat thead th { font-size: 14px; padding: 0 0 4px; min-width: 34px; }
+.heat th.text { text-align: left; padding-right: 12px; font-size: 16px; font-weight: 700; color: var(--ink); position: sticky; left: 0; background: var(--page); z-index: 1; }
 .heat td { width: 34px; height: 30px; font-size: 12px; font-weight: 700; color: var(--ink); border-radius: 2px;
   background: color-mix(in srgb, var(--amber) min(calc(var(--p) * 100%), 28%), var(--surface)); }
 .heat tbody tr:hover td { background: color-mix(in srgb, var(--amber) min(calc(var(--p) * 100%), 28%), var(--surface)); }
@@ -836,11 +836,11 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
   /* The whole map at once, with no sideways scroll: the name above its 18 cells (D-128). */
   table.heat, .heat thead, .heat tbody { display: block; width: 100%; }
   .heat tr { display: grid; grid-template-columns: repeat(18, minmax(0, 1fr)); gap: 2px; margin-bottom: 7px; }
-  .heat thead th { min-width: 0; padding: 0; font-size: 11px; visibility: hidden; }
+  .heat thead th { min-width: 0; padding: 0; font-size: 12px; visibility: hidden; }
   .heat thead th.text { display: none; }
   .heat thead th:nth-child(2), .heat thead th:nth-child(6), .heat thead th:nth-child(11), .heat thead th:nth-child(16), .heat thead th:last-child { visibility: visible; }
   .heat tbody th.text { grid-column: 1 / -1; position: static; padding: 0 0 2px; font-size: 14px; background: none; }
-  .heat td { width: auto; height: 24px; font-size: 11px; display: flex; align-items: center; justify-content: center; letter-spacing: -0.02em; }
+  .heat td { width: auto; height: 24px; font-size: 12px; display: flex; align-items: center; justify-content: center; letter-spacing: -0.02em; }
   .heat td.low { font-size: 0; }
   .heat tr.mine { padding: 4px; margin-inline: -4px; border-radius: 2px; }
 }
@@ -852,24 +852,23 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 :root[data-theme="dark"] .play { --pitch: #245c3a; --pitch-2: #205334; --pitch-line: rgba(255,255,255,0.4); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .play { --pitch: #245c3a; --pitch-2: #205334; --pitch-line: rgba(255,255,255,0.4); } }
 .play-hub { display: grid; gap: 20px; padding: 20px 0 28px; }
-.play-hub h1 { font-size: clamp(40px, 6vw, 64px); margin: 0 0 10px; }
+.play-hub h1 { margin: 0 0 10px; }
 .play-hub .lede { margin: 0; }
-.hub-head { border-bottom: 1px solid var(--ring); padding-bottom: 20px; }
-.play .cards { display: grid; gap: 16px; }
-@media (min-width: 1000px) { .play .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-.play .mode { display: flex; flex-direction: column; gap: 8px; padding: 16px 18px; background: var(--surface); border: 1px solid var(--ring); border-radius: 2px; }
-.play .mode.today { border: 2px solid var(--amber); }
-.play .mode h2 { font-size: 26px; margin: 0; }
+.hub-head { padding-bottom: 4px; }  /* no rule here: the first mode brings its own (D-226) */
+/* The modes are rows between hairlines, all equal: the name of the game leads its heading (D-226) */
+.play .modes { max-width: 68ch; border-bottom: 1px solid var(--ring); }
+.play .mode { display: flex; flex-direction: column; gap: 8px; padding: 18px 0; border-top: 1px solid var(--ring); }
+.play .mode h2 { font-size: 28px; margin: 0; }
+.play .mode h2 .sub { color: var(--muted); font-weight: 600; }
 .play .mode p { margin: 0; color: var(--ink-2); }
-.play .mode .kicker { margin: 0; color: var(--muted); }
 .play .mode p.meta { color: var(--muted); }
 .play .mode .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .play .mode > .row:last-of-type { margin-top: auto; padding-top: 6px; }
-.play .pal-status { font-size: 15px; }
-.play .mode p.pal-season { font-size: 15px; font-weight: 700; color: var(--ink); }
+.play .pal-status { font-size: 16px; }
+.play .mode p.pal-season { font-size: 16px; font-weight: 700; color: var(--ink); }
 .play .chip { font: inherit; font-size: 14px; font-weight: 700; padding: 6px 12px; border: 1px solid var(--axis); border-radius: 2px; background: none; color: var(--ink); cursor: pointer; line-height: 1.3; }
 .play .chip[aria-pressed="true"] { background: var(--ink); color: var(--page); border-color: var(--ink); }
-.play .btn { font: inherit; font-weight: 800; font-size: 17px; padding: 10px 18px; border: 0; border-radius: 2px; background: var(--amber); color: var(--amber-ink); cursor: pointer; display: inline-flex; gap: 12px; align-items: center; text-decoration: none; }
+.play .btn { font: inherit; font-weight: 700; font-size: 16px; padding: 10px 18px; border: 0; border-radius: 2px; background: var(--amber); color: var(--amber-ink); cursor: pointer; display: inline-flex; gap: 12px; align-items: center; text-decoration: none; }
 .play .btn:hover { background: color-mix(in srgb, var(--amber) 88%, var(--ink)); color: var(--amber-ink); }
 .play .btn.quiet { background: none; border: 1px solid var(--axis); color: var(--ink); font-weight: 700; }
 .play .btn[disabled] { opacity: 0.45; cursor: not-allowed; }
@@ -880,8 +879,8 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 /* Round */
 .play .round { padding: 20px 0 8px; }
 .play .round-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; align-items: baseline; margin-bottom: 12px; }
-.play .round-top .kicker { margin: 0; font-size: 15px; }
-.play .round-top .exit { font-size: 15px; padding: 8px 14px; min-height: 44px; }
+.play .round-top .kicker { margin: 0; font-size: 16px; }
+.play .round-top .exit { font-size: 16px; padding: 8px 14px; min-height: 44px; }
 .play .mode p.meta:empty { display: none; }
 .play .dots { display: flex; gap: 6px; flex-wrap: wrap; }
 .play .dots span { width: 28px; height: 6px; background: var(--grid); border-radius: 1px; }
@@ -893,7 +892,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 .play .tband { display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: var(--surface); border: 1px solid var(--ring); min-width: 0; }
 .play .tband.top { border-bottom: 0; } .play .tband.bottom { border-top: 0; }
 .play .tband .nm { font-stretch: 72%; font-weight: 850; font-size: 22px; line-height: 1; }
-.play .tband .sub { margin-left: auto; text-align: right; font-size: 13px; color: var(--muted); line-height: 1.3; }
+.play .tband .sub { margin-left: auto; text-align: right; font-size: 14px; color: var(--muted); line-height: 1.3; }
 .play .tband .sub strong { color: var(--ink); }
 /* The pitch: vertical, home on top (D-177) */
 .play .pitch { position: relative; width: 100%; aspect-ratio: 68 / 88; overflow: hidden;
@@ -901,13 +900,13 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 .play .pitch svg.lines { position: absolute; inset: 0; width: 100%; height: 100%; }
 .play .pitch svg.lines * { fill: none; stroke: var(--pitch-line); stroke-width: 0.35; }
 .play .p { position: absolute; transform: translate(-50%, -50%); display: grid; justify-items: center; gap: 2px; width: 19%; }
-.play .p i { font-style: normal; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; font-weight: 800;
+.play .p i { font-style: normal; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; font-weight: 700;
   background: var(--k); color: var(--kn, var(--ki)); box-shadow: 0 0 0 2px var(--ki); }
-.play .p b { font-size: 11.5px; font-weight: 700; color: #fff; line-height: 1.1; text-align: center; text-shadow: 0 1px 2px rgba(0,0,0,0.7);
+.play .p b { font-size: 12px; font-weight: 700; color: #fff; line-height: 1.1; text-align: center; text-shadow: 0 1px 2px rgba(0,0,0,0.7);
   max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .play .p.cap b::after { content: " (C)"; font-weight: 600; opacity: 0.85; }
-.play .eleven { margin: 0; padding: 12px 14px 12px 34px; background: var(--surface); border-inline: 1px solid var(--ring); columns: 2; font-size: 15px; }
-.play .pitch-note { font-size: 13px; color: var(--muted); margin: 0; }
+.play .eleven { margin: 0; padding: 12px 14px 12px 34px; background: var(--surface); border-inline: 1px solid var(--ring); columns: 2; font-size: 16px; }
+.play .pitch-note { font-size: 14px; color: var(--muted); margin: 0; }
 /* Guess, hints and reveal beside the pitch */
 .play .clues { display: grid; gap: 18px; }
 .play .box { background: var(--surface); border: 1px solid var(--ring); border-radius: 2px; padding: 16px 18px; display: grid; gap: 10px; }
@@ -915,10 +914,10 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 .play .box .meta { margin: 0; }
 .play .vguess { display: grid; gap: 10px; }
 .play .vrow { display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; gap: 10px; align-items: center; }
-.play .vrow .nm { font-weight: 800; font-size: 18px; line-height: 1.2; }
+.play .vrow .nm { font-weight: 700; font-size: 18px; line-height: 1.2; }
 .play .vrow .club-card { justify-self: center; }
 .play .step { display: grid; grid-template-columns: 44px 56px 44px; align-items: center; }
-.play .step button { font: inherit; font-size: 22px; font-weight: 800; height: 44px; border: 1px solid var(--axis); background: var(--raised); color: var(--ink); cursor: pointer; }
+.play .step button { font: inherit; font-size: 22px; font-weight: 700; height: 44px; border: 1px solid var(--axis); background: var(--raised); color: var(--ink); cursor: pointer; }
 .play .step button:first-child { border-radius: 2px 0 0 2px; } .play .step button:last-child { border-radius: 0 2px 2px 0; }
 .play .step output { height: 44px; display: grid; place-items: center; font-size: 28px; font-weight: 850; font-stretch: 72%; border-block: 1px solid var(--axis); background: var(--raised); font-variant-numeric: tabular-nums; }
 .play .hints { display: grid; gap: 8px; }
@@ -928,32 +927,32 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 .play .hint > button span { color: var(--muted); font-weight: 600; font-size: 14px; white-space: nowrap; }
 .play .hint > button[disabled] { opacity: 0.5; cursor: not-allowed; }
 .play .hint.used > button { border-color: var(--amber); }
-.play .hint-body { padding: 4px 2px 6px; font-size: 15px; }
-.play .tbl { width: 100%; border-collapse: collapse; font-size: 15px; }
+.play .hint-body { padding: 4px 2px 6px; font-size: 16px; }
+.play .tbl { width: 100%; border-collapse: collapse; font-size: 16px; }
 .play .tbl td { padding: 4px 6px; border-bottom: 1px solid var(--grid); }
 .play .tbl td.n { text-align: right; white-space: nowrap; }
 .play .form-row { display: flex; align-items: center; gap: 8px; margin: 4px 0; }
 .play .form-row .who { width: 9em; font-weight: 700; }
-.play .fl { width: 24px; height: 24px; display: grid; place-items: center; font-size: 12px; font-weight: 800; border-radius: 2px; }
+.play .fl { width: 24px; height: 24px; display: grid; place-items: center; font-size: 12px; font-weight: 700; border-radius: 2px; }
 .play .fl.W { background: var(--good); color: var(--good-ink); } .play .fl.D { background: var(--draw); color: #fff; } .play .fl.L { background: var(--bad); color: var(--bad-ink); }
 .play .bars { display: grid; gap: 6px; }
-.play .bar1 { display: grid; grid-template-columns: 9em minmax(0, 1fr) 3em; gap: 8px; align-items: center; font-size: 15px; }
+.play .bar1 { display: grid; grid-template-columns: 9em minmax(0, 1fr) 3em; gap: 8px; align-items: center; font-size: 16px; }
 .play .bar1 .t { height: 12px; background: var(--grid); border-radius: 1px; overflow: hidden; }
 .play .bar1 .t i { display: block; height: 100%; background: var(--ink-2); }
 .play .bar1 .v { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; }
 .play .reveal .score { font-stretch: 72%; font-weight: 850; font-size: 40px; line-height: 1.05; }
-.play .goals { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; font-size: 15px; }
+.play .goals { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; font-size: 16px; }
 .play .goals li { display: grid; grid-template-columns: 3em minmax(0, 1fr); }
 .play .goals .m { color: var(--muted); font-variant-numeric: tabular-nums; }
-.play .pts { display: grid; gap: 2px; font-size: 15px; }
+.play .pts { display: grid; gap: 2px; font-size: 16px; }
 .play .pts div { display: flex; justify-content: space-between; }
-.play .pts .total { font-weight: 850; font-size: 20px; border-top: 1px solid var(--ring); padding-top: 4px; margin-top: 2px; }
+.play .pts .total { font-weight: 850; font-size: 22px; border-top: 1px solid var(--ring); padding-top: 4px; margin-top: 2px; }
 .play details.model summary { cursor: pointer; font-weight: 700; }
-.play .verdict { font-weight: 800; font-size: 18px; margin: 0; }
+.play .verdict { font-weight: 700; font-size: 18px; margin: 0; }
 .play .verdict.good { color: var(--good); } .play .verdict.bad { color: var(--bad); }
 /* The end: the recap and the share sheet */
 .play .final { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 380px); gap: 28px; padding: 20px 0; align-items: start; }
-.play .final h2 { font-size: clamp(40px, 6vw, 60px); margin: 0; }
+.play .final h2 { font-size: clamp(40px, 7vw, 72px); margin: 0; }
 .play .recap { list-style: none; padding: 0; margin: 12px 0; display: grid; gap: 6px; }
 .play .recap li { display: grid; grid-template-columns: 28px minmax(0, 1fr) auto; gap: 10px; align-items: center; font-size: 16px; }
 .play .sq { width: 22px; height: 22px; border-radius: 2px; }
@@ -961,10 +960,10 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 .play .copied { color: var(--good); font-weight: 700; }
 .play .sheet { gap: 14px; }
 .play .card-img { width: 100%; aspect-ratio: 1080 / 1350; display: block; border-radius: 2px; box-shadow: 0 0 0 1px var(--ring); background: #17191c; }
-.play .btn.wide { width: 100%; justify-content: center; font-size: 19px; padding: 14px 18px; }
+.play .btn.wide { width: 100%; justify-content: center; font-size: 18px; padding: 14px 18px; }
 .play .btn svg { width: 20px; height: 20px; }
 .play .nets { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px 6px; }
-.play .net { display: grid; justify-items: center; gap: 6px; font: inherit; font-size: 13px; font-weight: 600; color: var(--ink-2);
+.play .net { display: grid; justify-items: center; gap: 6px; font: inherit; font-size: 14px; font-weight: 600; color: var(--ink-2);
   background: none; border: 0; padding: 0; cursor: pointer; text-decoration: none; text-align: center; }
 .play .net:hover { color: var(--ink); }
 .play .net .ic { width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; color: #fff; }
@@ -974,13 +973,13 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 .play .net:focus-visible { outline: none; } .play .net:focus-visible .ic { box-shadow: 0 0 0 3px var(--amber); }
 @media (max-width: 860px) {
   .play .round-body, .play .final { grid-template-columns: minmax(0, 1fr); }
-  .play .p i { width: 22px; height: 22px; font-size: 11px; }
+  .play .p i { width: 22px; height: 22px; font-size: 12px; }
   .play .p b { font-size: 10.5px; }
 }
 /* «Jornadas» (D-184): each round with its days. */
 .round-dates { font-size: 0.5em; font-weight: 600; font-stretch: 100%; color: var(--muted); margin-left: 10px; letter-spacing: 0; }
 /* The predictions game under «Jogar»: the way back up, and two matches a row from 1000 px (D-184). */
-.back-up { margin: 0 0 6px; font-size: 15px; font-weight: 700; }
+.back-up { margin: 0 0 6px; font-size: 16px; font-weight: 700; }
 .back-up a { color: var(--ink-2); text-decoration: none; } .back-up a:hover { color: var(--amber-text); }
 @media (min-width: 1000px) {
   main.wrap .game { max-width: none; }
@@ -995,7 +994,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
   :is(.bar, footer) > .wrap, main.wrap { max-width: 1560px; }
   main.wrap .game { max-width: none; }
   main.wrap .game .picks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 40px; }
-  .zone-rows summary { grid-template-columns: 28px 230px 112px minmax(0, 1fr); padding: 9px 0; font-size: 17px; }
+  .zone-rows summary { grid-template-columns: 28px 230px 112px minmax(0, 1fr); padding: 9px 0; font-size: 16px; }
   .match-context { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .zone-rows .zone-bar { height: 30px; }
   .club-grid { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
@@ -1032,9 +1031,8 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
   .hello { grid-template-columns: 1fr; gap: 10px; padding-bottom: 22px; }
   .trio-big { grid-template-columns: repeat(3, 1fr); gap: 8px; }
   .trio-big div:nth-child(2) { text-align: center; } .trio-big div:nth-child(3) { text-align: right; }
-  .cta { display: flex; justify-content: space-between; font-size: 18px; }
+  .cta { display: flex; font-size: 18px; }
 }
-@media (prefers-reduced-motion: reduce) { .cta svg { transition: none; } }
 
 /* The run-in (D-158): FPL-style levels; hard is red and easy green, as fans read them */
 .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
@@ -1046,10 +1044,10 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 .runin-how > summary { width: fit-content; }
 .runin-how p { color: var(--ink-2); max-width: 70ch; }
 .runin abbr { text-decoration: none; }
-.runin td small { display: block; font-weight: 500; font-size: 11px; }
+.runin td small { display: block; font-weight: 400; font-size: 12px; }
 .lv4 { background: var(--lv4); color: var(--lv4-ink); } .lv3 { background: var(--lv3); color: var(--lv3-ink); }
 .lv2 { background: var(--lv2); color: var(--lv2-ink); } .lv1 { background: var(--lv1); color: var(--lv1-ink); }
-.runin-key { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 12px 0 8px; padding: 0; list-style: none; font-size: 13px; color: var(--ink-2); }
+.runin-key { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 12px 0 8px; padding: 0; list-style: none; font-size: 14px; color: var(--ink-2); }
 .runin-key i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
 /* Form and head to head on the match page (D-159) */
 .match-context { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 24px 48px; padding-top: 32px; align-items: start; }
@@ -1059,22 +1057,21 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 .form-row .who { font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .form-row .pts { color: var(--muted); font-size: 14px; }
 .form-chips { display: flex; gap: 5px; margin: 0; padding: 0; list-style: none; }
-.form-chips li { min-width: 48px; padding: 5px 0; text-align: center; border-radius: 2px; font-weight: 800; }
-.form-chips small { display: block; font-weight: 500; font-size: 11px; line-height: 1.2; }
+.form-chips li { min-width: 48px; padding: 5px 0; text-align: center; border-radius: 2px; font-weight: 700; }
+.form-chips small { display: block; font-weight: 400; font-size: 12px; line-height: 1.2; }
 .form-chips .rW { background: var(--good); color: var(--good-ink); }
 .form-chips .rD { background: var(--draw); color: #1b1d21; }
 .form-chips .rL { background: var(--bad); color: var(--bad-ink); }
-.h2h-sum { display: flex; gap: 20px; font-size: 15px; color: var(--ink-2); }
-.h2h-sum b { display: block; font-stretch: 72%; font-weight: 850; font-size: 32px; line-height: 1; color: var(--ink); }
+.h2h-sum { display: flex; gap: 20px; font-size: 16px; color: var(--ink-2); }
+.h2h-sum b { display: block; font-stretch: 72%; font-weight: 850; font-size: 28px; line-height: 1; color: var(--ink); }
 .h2h { margin: 0; padding: 0; list-style: none; }
-.h2h li { display: grid; grid-template-columns: 96px 1fr; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--grid); font-size: 15px; }
+.h2h li { display: grid; grid-template-columns: 96px 1fr; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--grid); font-size: 16px; }
 .h2h .d { color: var(--muted); font-size: 14px; }
 .h2h .won { font-weight: 700; }
 @media (max-width: 400px) { .form-row { grid-template-columns: 1fr auto; } .form-row .form-chips { grid-column: 1 / -1; grid-row: 2; } .form-chips li { min-width: 0; flex: 1; } }
 /* Provisional forecasts (D-160): a label, never a different look for the numbers */
-.pill { display: inline-block; font-size: 12px; font-weight: 750; letter-spacing: 0.05em; text-transform: uppercase; padding: 3px 8px; border: 1.5px solid var(--amber); color: var(--amber-text); border-radius: 2px; margin-right: 8px; vertical-align: 1px; line-height: 1.2; }
-.pill.sm { font-size: 11px; padding: 1px 5px; margin: 0 0 0 6px; border-width: 1px; }
-.prov { color: var(--ink-2); font-size: 15px; margin: 10px 0 0; max-width: 46ch; }
+.prov { color: var(--ink-2); font-size: 16px; margin: 10px 0 0; max-width: 46ch; }
+.prov strong { color: var(--ink); }
 /* Predictions game (D-156) */
 .nojs { margin-top: 12px; } .js .nojs { display: none; }
 .game { padding-top: 32px; display: grid; gap: 14px; max-width: 760px; }
@@ -1090,9 +1087,9 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 .game .opts { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 6px; }
 /* The buttons name the clubs, so the line above them keeps only the date; their content sits in the middle (#167). */
 .game .opt { display: grid; grid-template-columns: auto minmax(0, auto); justify-content: center; align-content: center; column-gap: 7px; align-items: center; text-align: left; min-height: 48px; padding: 7px 10px;
-  font: inherit; font-size: 15px; color: var(--ink); background: var(--surface); border: 1px solid var(--ring); border-radius: 2px; cursor: pointer; }
+  font: inherit; font-size: 16px; color: var(--ink); background: var(--surface); border: 1px solid var(--ring); border-radius: 2px; cursor: pointer; }
 .game .opt span { font-weight: 600; line-height: 1.2; overflow-wrap: anywhere; }  /* the only place the clubs are named: wrap, never cut */
-.game .opt small { grid-column: 2; color: var(--muted); font-size: 13px; }
+.game .opt small { grid-column: 2; color: var(--muted); font-size: 14px; }
 .game .opt small:empty { display: none; }
 .game .opt.is-model small { color: var(--ink-2); font-weight: 700; }
 .game .opt .swatch-draw { display: inline-block; width: 9px; height: 16px; border-radius: 1px; background: var(--draw); }
@@ -1128,19 +1125,19 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 /* Accounts and rankings (D-195, D-197): the Jogar page's parts, plus forms and the clock */
 .acc .account { display: grid; gap: 20px; max-width: 640px; padding: 16px 0 8px; }
 .acc .acc-panel { display: grid; gap: 12px; padding: 16px 18px; background: var(--surface); border: 1px solid var(--ring); border-radius: 2px; }
-.acc .acc-panel h2 { margin: 0; font-size: 24px; }
+.acc .acc-panel h2 { margin: 0; font-size: 22px; }
 .acc .acc-panel p { margin: 0; }
 .acc .acc-form { display: grid; gap: 10px; }
 .acc .acc-form.inline { grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
-.acc label { display: grid; gap: 4px; font-weight: 700; font-size: 15px; }
+.acc label { display: grid; gap: 4px; font-weight: 700; font-size: 16px; }
 .acc label.check { display: flex; gap: 8px; align-items: center; font-weight: 600; }
-.acc input:not([type="checkbox"]), .acc select { font: inherit; font-size: 17px; padding: 9px 10px; border: 1px solid var(--axis); border-radius: 2px; background: var(--raised); color: var(--ink); min-height: 44px; }
+.acc input:not([type="checkbox"]), .acc select { font: inherit; font-size: 16px; padding: 9px 10px; border: 1px solid var(--axis); border-radius: 2px; background: var(--raised); color: var(--ink); min-height: 44px; }
 .acc input[type="checkbox"] { width: 22px; height: 22px; accent-color: var(--amber); }
 .acc .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .acc .tabs, .ranking-view .tabs { display: flex; flex-wrap: wrap; gap: 8px; }
 .acc .chip[aria-selected="true"] { background: var(--ink); color: var(--page); border-color: var(--ink); }
 /* Google's sign-in button: white with a grey edge in light, near-black in dark, the four-colour G (brand guidelines) */
-.acc .btn.google { justify-content: center; gap: 12px; background: #ffffff; color: #1f1f1f; border: 1px solid #747775; font-family: Roboto, Arial, sans-serif; font-weight: 500; font-size: 16px; min-height: 44px; }
+.acc .btn.google { justify-content: center; gap: 12px; background: #ffffff; color: #1f1f1f; border: 1px solid #747775; font-family: Roboto, Arial, sans-serif; font-weight: 400; font-size: 16px; min-height: 44px; }
 .acc .btn.google:hover { background: #f2f2f2; color: #1f1f1f; }
 .acc .btn.google .g { width: 20px; height: 20px; flex: none; }
 :root[data-theme="dark"] .acc .btn.google { background: #131314; color: #e3e3e3; border-color: #8e918f; }
@@ -1163,12 +1160,12 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 .ranking-view .filters { gap: 16px; }
 .ranking-view .filters label { display: flex; gap: 8px; align-items: center; }
 .ranking-view .tbl.ranking { max-width: 640px; }
-.ranking-view .tbl th { text-align: left; font-size: 13px; color: var(--muted); padding: 4px 6px; border-bottom: 1px solid var(--axis); }
+.ranking-view .tbl th { text-align: left; font-size: 14px; color: var(--muted); padding: 4px 6px; border-bottom: 1px solid var(--axis); }
 .ranking-view .tbl th.n { text-align: right; }
 .ranking-view tr.mine td { background: var(--good-wash); font-weight: 700; }
 .ranking-view tr.model td { color: var(--muted); font-style: italic; }
 .ranking-view tr.gap td { text-align: center; color: var(--muted); }
-.play .clock { margin: 0 0 10px; font-size: 18px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.play .clock { margin: 0 0 10px; font-size: 18px; font-weight: 700; font-variant-numeric: tabular-nums; }
 .play .clock.low { color: var(--bad); }
 .play .warn { color: var(--bad); }
 .play .invite { border: 2px solid var(--amber); }
@@ -1218,7 +1215,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 <meta property="og:site_name" content="Contas da Bola">
 <meta property="og:locale" content="en_GB">
 <meta property="og:title" content="Play · Contas da Bola">
-<meta property="og:description" content="Games for fans: guess past league scores from the starting elevens, pick the next round against our model, and climb the rankings.">
+<meta property="og:description" content="Games for fans: guess past league scores from the starting line-ups, pick the next round against our model, and climb the rankings.">
 <meta property="og:url" content="https://contasdabola.pt/en/jogar">
 <meta property="og:image" content="https://contasdabola.pt/og/en-jogar-401965823f.png">
 <meta property="og:image:width" content="1200">
@@ -1227,10 +1224,10 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
-<a class="skip" href="#top">Skip to the content</a>
+<a class="skip" href="#top">Skip to content</a>
 <header class="bar"><div class="wrap">
   <a class="brand" href="./"><svg viewBox="0 0 19 12" aria-hidden="true"><rect x="0" y="0" width="5" height="5" rx="1"/><rect class="lit" x="7" y="0" width="5" height="5" rx="1"/><rect x="14" y="0" width="5" height="5" rx="1"/><rect class="lit" x="0" y="7" width="5" height="5" rx="1"/><rect x="7" y="7" width="5" height="5" rx="1"/><rect x="14" y="7" width="5" height="5" rx="1"/></svg><span>Contas da Bola</span></a>
-  <nav aria-label="Sections"><a href="./">Front page</a>
+  <nav aria-label="Sections"><a href="./">Home</a>
 <a href="jogar" aria-current="page">Play</a>
 <a href="ranking">Ranking</a><a href="jornadas">Matchdays</a>
 <a href="epoca">Season</a>
@@ -1241,44 +1238,40 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
   <a class="lang" href="../jogar" hreflang="pt" lang="pt">PT<span class="visually-hidden"> · Ler esta página em português</span></a>
 </div></header>
 <main id="top" class="wrap">
-<p class="stale" role="status" hidden data-after="2026-12-05T08:15:00Z">These numbers may be out of date: the site has not been updated since Thu 2026-12-03 20:25.</p><div class="play">
+<p class="stale" role="status" hidden data-after="2026-12-05T08:15:00Z">These numbers may be out of date: the site hasn't been updated since Fri 4 Dec 2026 03:24.</p><div class="play">
 <section class="play-hub" id="hub">
   <div class="hub-head">
     <h1>Play</h1>
-    <p class="lede">Games for fans: remember past games from the starting elevens, and pick the next round against the model. Each one has its ranking.</p>
+    <p class="lede">Games for fans: remember past games from the starting line-ups, and pick the next round against the model. Each one has its own ranking.</p>
     <p class="empty nojs">The games need JavaScript.</p>
   </div>
-  <div class="cards">
-    <div class="mode today" id="tripla">
-      <p class="kicker">Daily Three · <span data-tripla-day></span></p>
-      <h2>Do you remember these games?</h2>
-      <p>Three league games since 2013/14, drawn for you each day. You see the elevens and the managers and guess the score: 3 points for the winner, 2 more for the exact score, 60 seconds per game. One go a day and one hint, and it counts for the ranking.</p>
+  <div class="modes">
+    <div class="mode" id="tripla">
+      <h2>Daily Three <span class="sub">· Remember these games?</span></h2>
+      <p>Three league games since 2013/14, drawn for you each day. You see the line-ups and the managers and guess the score: 3 points for the winner, 2 more for the exact score, 60 seconds per game. One go a day and one hint, and it counts for the ranking.</p>
       <div class="row" data-tripla-row><button class="btn" type="button" data-start-today>Play the Daily Three</button><span class="done" data-done></span></div>
       <p class="meta" data-tripla-msg aria-live="polite"></p>
     </div>
     <div class="mode">
-      <p class="kicker">Daily Challenge</p>
-      <h2>Ten games against the clock</h2>
+      <h2>Daily Challenge <span class="sub">· Ten games against the clock</span></h2>
       <p>Ten past games drawn for you each day, 60 seconds each and 3 hints. One go a day, for the ranking.</p>
       <div class="row" data-desafio-row><button class="btn" type="button" data-start-desafio>Play the Daily Challenge</button><span class="done" data-done></span></div>
       <p class="meta" data-desafio-msg aria-live="polite"></p>
       <p class="meta"><a href="ranking">See the ranking</a></p>
     </div>
     <div class="mode">
-      <p class="kicker">Predictions · Round 11</p>
-      <h2>You against the model</h2>
-      <p>Pick who wins each match of the round until kick-off. Once the results are in, we count who got more right.</p>
+      <h2>Predictions <span class="sub">· You against the model</span></h2>
+<p class="meta">Round 11</p>      <p>Pick who wins each match of the round until kick-off. Once the results are in, we count who got more right.</p>
       <p class="pal-status" data-pal-status></p>
       <p class="pal-season" data-pal-season hidden></p>
       <div class="row"><a class="btn" href="jogar/palpites">Make your picks</a></div>
     </div>
     <div class="mode">
-      <p class="kicker">Free mode</p>
-      <h2>Ten games in a row</h2>
+      <h2>Free mode <span class="sub">· Ten games in a row</span></h2>
       <p>Ten past games, with 3 hints to spend when you like.</p>
       <div class="row" role="group" aria-label="Which games">
         <button class="chip" type="button" aria-pressed="true" data-mode="todos">All</button>
-        <button class="chip" type="button" aria-pressed="false" data-mode="classicos">Big three</button>
+        <button class="chip" type="button" aria-pressed="false" data-mode="classicos">Big Three</button>
         <button class="chip" type="button" aria-pressed="false" data-mode="clube">My club</button>
       </div>
       <p class="meta" data-mode-note></p>
@@ -1290,14 +1283,14 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 <section class="round" id="round" hidden></section>
 <section class="final" id="final" hidden></section>
 </div>
-<script type="application/json" id="play-data">{"t":{"desafio":"Daily Challenge","seconds_left":"{n} s left","time_up":"Time is up: the answer is worth 0 points.","too_late":"Too late","share_desafio":"I scored {n}/{of} in the Daily Challenge on Contas da Bola {squares}\nCan you do better?","server_error":"That did not go through. Try again.","leave_clock":"The clock keeps running on the server: if you leave now, this game is worth 0. Leave?","server_down":"This game is unavailable right now. Try the free mode.","play_tripla":"Play the Daily Three","play_desafio":"Play the Daily Challenge","go_on":"Go on","see_ranking":"See the ranking","invite":"Keep your progress and enter the ranking","invite_note":"With an account your games and picks are on every device, and you can make leagues with friends.","invite_go":"Create an account","invite_later":"Not now","tripla":"Daily Three","free":"Free mode","months":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"game_of":"game {n} of {of}","season":"season {season}","manager":"Manager: {name}","pitch_label":"Starting elevens: {home} at the top, {away} at the bottom","pitch_note":"The places are approximate: they come from the game\u0027s formation and each player\u0027s usual position.","no_formation":"No formation in the data for this game: the elevens by shirt number.","your_guess":"Your guess","confirm":"Confirm your guess","less":"One goal fewer","more":"One goal more","hints":"Hints","hints_one":"You have 1 hint for the 3 games.","hints_n":"You have {n} hints left.","hints_none":"No hints left.","hint_cost":"Each one takes 1 point off this game.","minus":"\u22121 point","used":"used","h_table":"League position","h_form":"Last 5 games","h_model":"Who was the favourite?","ordinal":".","pts":"{n} pts","played":"{n} played","no_games":"no games yet","table_note":"Before the game, with the games already played.","letter":{"W":"W","D":"D","L":"L"},"result":{"W":"Win","D":"Draw","L":"Defeat"},"no_form":"no league games this season or the last","form_note":"Last 5 league games, the latest on the right.","draw":"Draw","no_model":"No forecast for this game.","model_note":"What our model gave the day before, from the results up to then only.","exact":"Exact score!","winner":"You got the winner.","miss":"Not this time.","your_pick":"Your guess: {score}","no_goals":"No goals.","no_scorers":"No scorers in the data for this game.","pen":"(pen.)","og":"(o.g.)","right_winner":"Right winner","exact_row":"Exact score","hint_row":"Hint","this_game":"This game","points":"{n} points","points_word":"points","what_model":"What did the model say?","next":"Next game","see_result":"See your result","final_title":"{n} of {of} points","recap_pick":"guess {score}","recap_note":"Green: exact score. Yellow: the winner only. Dark: missed.","tomorrow":"Tomorrow there are three more.","card_alt":"Image of the result: {n} of {of} points","card_cta":"Can you do better?","share_tripla":"I scored {n}/{of} in the Daily Three on Contas da Bola {squares}\nCan you do better?","share_free":"I scored {n}/{of} in the free mode on Contas da Bola {squares}\nCan you do better?","share_image":"Share the image","copy_text":"Copy text","save":"Save","copied":"Copied. Paste it in a chat with your friends.","saved":"Image saved.","saved_app":"Image saved. Open {app} and post it, as a story for example.","no_file_share":"This browser does not share images directly: we saved the image for you to post.","back":"Back to Play","exit":"Leave the game","done_today":"Played today: {n}/{of}.","see_again":"See your result","no_tripla":"Today\u0027s Daily Three is not in yet: come back in a while.","loading":"Loading the games\u2026","load_error":"The games did not load. Try again in a moment.","pick_club":"Pick your club on the \u003ca href=\"./\"\u003efront page\u003c/a\u003e first.","mode_notes":{"todos":"","classicos":"Only games between FC Porto, SL Benfica and Sporting CP.","clube":"Only your club\u0027s games. It has to be in this season\u0027s league."},"picked":"You have picked {n} of {of}.","first":"First match: {when}.","round_closed":"The round\u0027s matches have all kicked off.","season_score":"Season: you {you}, model {model}"},"clubs":{"academica":["Acad\u00e9mica","#1b1b1b","#ffffff",true,true],"academico-viseu":["Acad\u00e9mico","#1b1b1b","#ffffff",true,true],"alverca":["FC Alverca","#1f4fa3","#d6202f",true,true],"arouca":["FC Arouca","#f2c200","#1d3d8f",true,true],"aves":["CD Aves","#d6202f","#ffffff",true,true],"avs":["AVS Futebol","#d6202f","#ffffff",true,true],"belenenses":["CF Os Belenenses","#2f7fd1","#ffffff",true,true],"benfica":["SL Benfica","#d6202f","#ffffff",true,true],"boavista":["Boavista FC","#1b1b1b","#ffffff",true,true],"casa-pia":["Casa Pia AC","#1b1b1b","#ffffff",true,true],"chaves":["GD Chaves","#d6202f","#1f4fa3",true,true],"estoril":["Estoril Praia","#f2c200","#1d5fbf",true,true],"estrela-amadora":["Estrela Amadora","#d6202f","#138a4a",true,true],"famalicao":["FC Famalic\u00e3o","#1d3f8f","#ffffff",true,true],"farense":["SC Farense","#ffffff","#1b1b1b",true,true],"feirense":["CD Feirense","#1d3f8f","#ffffff",true,true],"gil-vicente":["Gil Vicente FC","#d6202f","#1f4fa3",true,true],"guimaraes":["Vit\u00f3ria SC","#ffffff","#1b1b1b",true,true],"maritimo":["CS Mar\u00edtimo","#138a4a","#d6202f",true,true],"moreirense":["Moreirense FC","#138a4a","#ffffff",true,true],"nacional":["CD Nacional","#1b1b1b","#ffffff",true,true],"olhanense":["SC Olhanense","#d6202f","#1b1b1b",true,true],"pacos-ferreira":["FC Pa\u00e7os de Ferreira","#f2c200","#138a4a",true,true],"penafiel":["FC Penafiel","#d6202f","#1b1b1b",true,true],"portimonense":["Portimonense SC","#1b1b1b","#ffffff",true,true],"porto":["FC Porto","#1f4fa3","#ffffff",true,true],"rio-ave":["Rio Ave FC","#138a4a","#ffffff",true,true],"santa-clara":["Santa Clara","#d6202f","#ffffff",true,true],"setubal":["Vit\u00f3ria FC","#138a4a","#ffffff",true,true],"sp-braga":["SC Braga","#d22630","#ffffff",true,true],"sporting":["Sporting CP","#0b8a52","#ffffff",true,true],"tondela":["CD Tondela","#138a4a","#f2c200",true,true],"uniao-madeira":["Uni\u00e3o da Madeira","#f2c200","#1f4fa3",true,true],"vizela":["FC Vizela","#1f6fc4","#ffffff",true,true]},"current":["porto","benfica","sporting","sp-braga","santa-clara","gil-vicente","arouca","academico-viseu","famalicao","guimaraes","alverca","estrela-amadora","moreirense","nacional","maritimo","casa-pia","rio-ave","estoril"],"root":"../","tripla":{},"server":true,"buckets":128,"icons":{"facebook":"M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z","instagram":"M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077","telegram":"M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z","tiktok":"M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z","whatsapp":"M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z","x":"M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z","share":"M18 16a3 3 0 0 0-2.4 1.2l-6.7-3.4a3 3 0 0 0 0-1.6l6.7-3.4A3 3 0 1 0 15 7l-6.7 3.4a3 3 0 1 0 0 3.2L15 17a3 3 0 1 0 3-1z","copy":"M8 8h11v13H8zM5 3h11v3H7v11H5z","save":"M11 3h2v10l4-4 1.4 1.4L12 16.8 5.6 10.4 7 9l4 4zM4 19h16v2H4z"},"url":"https://contasdabola.pt/en/jogar","address":"contasdabola.pt/jogar"}</script>
-<script type="application/json" id="palpites-round">{"round":11,"matches":[["P1-2627-famalicao-arouca","2026-11-06T20:45:00Z","Fri 2026-11-06 20:45"],["P1-2627-nacional-academico-viseu","2026-11-07T15:30:00Z","Sat 2026-11-07 15:30"],["P1-2627-alverca-casa-pia","2026-11-07T18:00:00Z","Sat 2026-11-07 18:00"],["P1-2627-sporting-moreirense","2026-11-07T20:30:00Z","Sat 2026-11-07 20:30"],["P1-2627-santa-clara-gil-vicente","2026-11-08T15:30:00Z","Sun 2026-11-08 15:30"],["P1-2627-guimaraes-porto","2026-11-08T18:00:00Z","Sun 2026-11-08 18:00"],["P1-2627-estrela-amadora-benfica","2026-11-08T20:30:00Z","Sun 2026-11-08 20:30"],["P1-2627-rio-ave-sp-braga","2026-11-08T20:30:00Z","Sun 2026-11-08 20:30"],["P1-2627-estoril-maritimo","2027-01-04T20:15:00Z","Mon 2027-01-04 20:15"]]}</script>
+<script type="application/json" id="play-data">{"t":{"desafio":"Daily Challenge","seconds_left":"{n} s left","time_up":"Time is up: the answer is worth 0 points.","too_late":"Too late","share_desafio":"I scored {n}/{of} in the Daily Challenge on Contas da Bola {squares}\nCan you do better?","server_error":"That didn\u0027t go through. Try again.","leave_clock":"The clock keeps running on the server: if you leave now, this game is worth 0. Leave?","server_down":"This game is unavailable right now. Try the free mode.","play_tripla":"Play the Daily Three","play_desafio":"Play the Daily Challenge","go_on":"Continue","see_ranking":"See the ranking","invite":"Keep your progress and enter the ranking","invite_note":"With an account your games and picks are on every device, and you can make leagues with friends.","invite_go":"Create an account","invite_later":"Not now","tripla":"Daily Three","free":"Free mode","months":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"game_of":"game {n} of {of}","season":"season {season}","manager":"Manager: {name}","pitch_label":"Starting line-ups: {home} at the top, {away} at the bottom","pitch_note":"Positions are approximate, based on the formation and each player\u0027s usual position.","no_formation":"We have no formation for this game, so the line-ups are listed by shirt number.","your_guess":"Your guess","confirm":"Confirm your guess","less":"One goal fewer","more":"One goal more","hints":"Hints","hints_one":"You have 1 hint for the 3 games.","hints_n":"You have {n} hints left.","hints_none":"No hints left.","hint_cost":"Each one costs a point in this game.","minus":"\u22121 point","used":"used","h_table":"League position","h_form":"Last 5 games","h_model":"Who was the favourite?","ordinal":".","pts":"{n} pts","played":"{n} played","no_games":"no games yet","table_note":"Before kick-off, counting only the games already played.","letter":{"W":"W","D":"D","L":"L"},"result":{"W":"Win","D":"Draw","L":"Loss"},"no_form":"no league games this season or the last","form_note":"Last 5 league games, the latest on the right.","draw":"Draw","no_model":"No forecast for this game.","model_note":"What our model said the day before, using only results up to then.","exact":"Exact score!","winner":"You got the winner.","miss":"Not this time.","your_pick":"Your guess: {score}","no_goals":"No goals.","no_scorers":"No scorers in the data for this game.","pen":"(pen.)","og":"(o.g.)","right_winner":"Right winner","exact_row":"Exact score","hint_row":"Hint","this_game":"This game","points":"{n} points","points_word":"points","what_model":"What did the model say?","next":"Next game","see_result":"See your result","final_title":"{n} of {of} points","recap_pick":"guess {score}","recap_note":"Green: exact score. Yellow: the winner only. Dark: missed.","tomorrow":"Three more tomorrow.","card_alt":"Image of the result: {n} of {of} points","card_cta":"Can you do better?","share_tripla":"I scored {n}/{of} in the Daily Three on Contas da Bola {squares}\nCan you do better?","share_free":"I scored {n}/{of} in the free mode on Contas da Bola {squares}\nCan you do better?","share_image":"Share the image","copy_text":"Copy text","save":"Save","copied":"Copied. Paste it into your group chat.","saved":"Image saved.","saved_app":"Image saved. Open {app} and post it, as a story for example.","no_file_share":"This browser can\u0027t share images directly, so we saved it for you to post.","back":"Back to Play","exit":"Leave the game","done_today":"Played today: {n}/{of}.","see_again":"See your result","no_tripla":"Today\u0027s Daily Three isn\u0027t ready yet. Check back soon.","loading":"Loading the games\u2026","load_error":"The games didn\u0027t load. Try again in a moment.","pick_club":"Pick your club on the \u003ca href=\"./\"\u003efront page\u003c/a\u003e first.","mode_notes":{"todos":"","classicos":"Only games between FC Porto, SL Benfica and Sporting CP.","clube":"Only your club\u0027s games. It has to be in this season\u0027s league."},"picked":"You have picked {n} of {of}.","first":"First match: {when}.","round_closed":"The round\u0027s matches have all kicked off.","season_score":"Season: you {you}, model {model}"},"clubs":{"academica":["Acad\u00e9mica","#1b1b1b","#ffffff",true,true],"academico-viseu":["Acad\u00e9mico","#1b1b1b","#ffffff",true,true],"alverca":["FC Alverca","#1f4fa3","#d6202f",true,true],"arouca":["FC Arouca","#f2c200","#1d3d8f",true,true],"aves":["CD Aves","#d6202f","#ffffff",true,true],"avs":["AVS Futebol","#d6202f","#ffffff",true,true],"belenenses":["CF Os Belenenses","#2f7fd1","#ffffff",true,true],"benfica":["SL Benfica","#d6202f","#ffffff",true,true],"boavista":["Boavista FC","#1b1b1b","#ffffff",true,true],"casa-pia":["Casa Pia AC","#1b1b1b","#ffffff",true,true],"chaves":["GD Chaves","#d6202f","#1f4fa3",true,true],"estoril":["Estoril Praia","#f2c200","#1d5fbf",true,true],"estrela-amadora":["Estrela Amadora","#d6202f","#138a4a",true,true],"famalicao":["FC Famalic\u00e3o","#1d3f8f","#ffffff",true,true],"farense":["SC Farense","#ffffff","#1b1b1b",true,true],"feirense":["CD Feirense","#1d3f8f","#ffffff",true,true],"gil-vicente":["Gil Vicente FC","#d6202f","#1f4fa3",true,true],"guimaraes":["Vit\u00f3ria SC","#ffffff","#1b1b1b",true,true],"maritimo":["CS Mar\u00edtimo","#138a4a","#d6202f",true,true],"moreirense":["Moreirense FC","#138a4a","#ffffff",true,true],"nacional":["CD Nacional","#1b1b1b","#ffffff",true,true],"olhanense":["SC Olhanense","#d6202f","#1b1b1b",true,true],"pacos-ferreira":["FC Pa\u00e7os de Ferreira","#f2c200","#138a4a",true,true],"penafiel":["FC Penafiel","#d6202f","#1b1b1b",true,true],"portimonense":["Portimonense SC","#1b1b1b","#ffffff",true,true],"porto":["FC Porto","#1f4fa3","#ffffff",true,true],"rio-ave":["Rio Ave FC","#138a4a","#ffffff",true,true],"santa-clara":["Santa Clara","#d6202f","#ffffff",true,true],"setubal":["Vit\u00f3ria FC","#138a4a","#ffffff",true,true],"sp-braga":["SC Braga","#d22630","#ffffff",true,true],"sporting":["Sporting CP","#0b8a52","#ffffff",true,true],"tondela":["CD Tondela","#138a4a","#f2c200",true,true],"uniao-madeira":["Uni\u00e3o da Madeira","#f2c200","#1f4fa3",true,true],"vizela":["FC Vizela","#1f6fc4","#ffffff",true,true]},"current":["porto","benfica","sporting","sp-braga","santa-clara","gil-vicente","arouca","academico-viseu","famalicao","guimaraes","alverca","estrela-amadora","moreirense","nacional","maritimo","casa-pia","rio-ave","estoril"],"root":"../","tripla":{},"server":true,"buckets":128,"icons":{"facebook":"M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z","instagram":"M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077","telegram":"M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z","tiktok":"M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z","whatsapp":"M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z","x":"M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z","share":"M18 16a3 3 0 0 0-2.4 1.2l-6.7-3.4a3 3 0 0 0 0-1.6l6.7-3.4A3 3 0 1 0 15 7l-6.7 3.4a3 3 0 1 0 0 3.2L15 17a3 3 0 1 0 3-1z","copy":"M8 8h11v13H8zM5 3h11v3H7v11H5z","save":"M11 3h2v10l4-4 1.4 1.4L12 16.8 5.6 10.4 7 9l4 4zM4 19h16v2H4z"},"url":"https://contasdabola.pt/en/jogar","address":"contasdabola.pt/jogar"}</script>
+<script type="application/json" id="palpites-round">{"round":11,"matches":[["P1-2627-famalicao-arouca","2026-11-06T20:45:00Z","Fri 6 Nov 2026 20:45"],["P1-2627-nacional-academico-viseu","2026-11-07T15:30:00Z","Sat 7 Nov 2026 15:30"],["P1-2627-alverca-casa-pia","2026-11-07T18:00:00Z","Sat 7 Nov 2026 18:00"],["P1-2627-sporting-moreirense","2026-11-07T20:30:00Z","Sat 7 Nov 2026 20:30"],["P1-2627-santa-clara-gil-vicente","2026-11-08T15:30:00Z","Sun 8 Nov 2026 15:30"],["P1-2627-guimaraes-porto","2026-11-08T18:00:00Z","Sun 8 Nov 2026 18:00"],["P1-2627-estrela-amadora-benfica","2026-11-08T20:30:00Z","Sun 8 Nov 2026 20:30"],["P1-2627-rio-ave-sp-braga","2026-11-08T20:30:00Z","Sun 8 Nov 2026 20:30"],["P1-2627-estoril-maritimo","2027-01-04T20:15:00Z","Mon 4 Jan 2027 20:15"]]}</script>
 <script type="application/json" id="game-data">{"P1-2627-estoril-famalicao":[1,1,null],"P1-2627-maritimo-casa-pia":[1,0,null],"P1-2627-guimaraes-arouca":[1,2,null],"P1-2627-estrela-amadora-sporting":[1,1,null],"P1-2627-porto-alverca":[1,0,null],"P1-2627-gil-vicente-rio-ave":[1,0,null],"P1-2627-moreirense-sp-braga":[1,1,null],"P1-2627-benfica-academico-viseu":[1,1,null],"P1-2627-santa-clara-nacional":[1,1,null],"P1-2627-sporting-guimaraes":[2,0,null],"P1-2627-alverca-estrela-amadora":[2,1,null],"P1-2627-academico-viseu-santa-clara":[2,2,null],"P1-2627-rio-ave-porto":[2,2,null],"P1-2627-nacional-estoril":[2,0,null],"P1-2627-arouca-moreirense":[2,0,null],"P1-2627-famalicao-maritimo":[2,2,null],"P1-2627-casa-pia-benfica":[2,2,null],"P1-2627-sp-braga-gil-vicente":[2,2,null],"P1-2627-maritimo-academico-viseu":[3,1,null],"P1-2627-estoril-rio-ave":[3,2,null],"P1-2627-sporting-alverca":[3,0,null],"P1-2627-guimaraes-nacional":[3,0,null],"P1-2627-santa-clara-famalicao":[3,0,null],"P1-2627-porto-arouca":[3,0,null],"P1-2627-gil-vicente-casa-pia":[3,0,null],"P1-2627-moreirense-benfica":[3,2,null],"P1-2627-estrela-amadora-sp-braga":[3,0,null],"P1-2627-rio-ave-sporting":[4,2,null],"P1-2627-alverca-santa-clara":[4,1,null],"P1-2627-arouca-maritimo":[4,0,null],"P1-2627-academico-viseu-porto":[4,2,null],"P1-2627-nacional-estrela-amadora":[4,2,null],"P1-2627-casa-pia-moreirense":[4,2,null],"P1-2627-famalicao-gil-vicente":[4,1,null],"P1-2627-sp-braga-guimaraes":[4,0,null],"P1-2627-benfica-estoril":[4,0,null],"P1-2627-porto-moreirense":[5,0,null],"P1-2627-estrela-amadora-famalicao":[5,1,null],"P1-2627-maritimo-benfica":[5,2,null],"P1-2627-alverca-sp-braga":[5,2,null],"P1-2627-sporting-nacional":[5,0,null],"P1-2627-santa-clara-rio-ave":[5,0,null],"P1-2627-guimaraes-casa-pia":[5,1,null],"P1-2627-gil-vicente-academico-viseu":[5,2,null],"P1-2627-estoril-arouca":[5,1,null],"P1-2627-nacional-alverca":[6,2,null],"P1-2627-casa-pia-porto":[6,2,null],"P1-2627-academico-viseu-guimaraes":[6,0,null],"P1-2627-arouca-santa-clara":[6,2,null],"P1-2627-benfica-gil-vicente":[6,0,null],"P1-2627-famalicao-sporting":[6,1,null],"P1-2627-rio-ave-estrela-amadora":[6,1,null],"P1-2627-moreirense-maritimo":[6,0,null],"P1-2627-sp-braga-estoril":[6,0,null],"P1-2627-nacional-famalicao":[7,2,null],"P1-2627-gil-vicente-maritimo":[7,1,null],"P1-2627-alverca-rio-ave":[7,0,null],"P1-2627-sporting-arouca":[7,1,null],"P1-2627-estrela-amadora-academico-viseu":[7,2,null],"P1-2627-guimaraes-moreirense":[7,1,null],"P1-2627-estoril-casa-pia":[7,2,null],"P1-2627-santa-clara-sp-braga":[7,1,null],"P1-2627-porto-benfica":[7,0,null],"P1-2627-moreirense-gil-vicente":[8,2,null],"P1-2627-sp-braga-sporting":[8,2,null],"P1-2627-maritimo-porto":[8,2,null],"P1-2627-academico-viseu-estoril":[8,0,null],"P1-2627-casa-pia-santa-clara":[8,2,null],"P1-2627-rio-ave-nacional":[8,0,null],"P1-2627-benfica-guimaraes":[8,0,null],"P1-2627-arouca-estrela-amadora":[8,0,null],"P1-2627-famalicao-alverca":[8,2,null],"P1-2627-guimaraes-maritimo":[9,0,null],"P1-2627-estrela-amadora-casa-pia":[9,2,null],"P1-2627-alverca-arouca":[9,2,null],"P1-2627-gil-vicente-porto":[9,2,null],"P1-2627-estoril-moreirense":[9,2,null],"P1-2627-nacional-sp-braga":[9,0,null],"P1-2627-rio-ave-famalicao":[9,2,null],"P1-2627-sporting-academico-viseu":[9,2,null],"P1-2627-santa-clara-benfica":[9,2,2],"P1-2627-casa-pia-sporting":[10,2,2],"P1-2627-moreirense-estrela-amadora":[10,0,2],"P1-2627-porto-estoril":[10,0,0],"P1-2627-arouca-nacional":[10,0,0],"P1-2627-academico-viseu-rio-ave":[10,0,0],"P1-2627-maritimo-santa-clara":[10,2,2],"P1-2627-sp-braga-famalicao":[10,0,0],"P1-2627-gil-vicente-guimaraes":[10,1,2],"P1-2627-benfica-alverca":[10,0,0],"P1-2627-famalicao-arouca":[11,0,0],"P1-2627-nacional-academico-viseu":[11,0,2],"P1-2627-alverca-casa-pia":[11,1,0],"P1-2627-sporting-moreirense":[11,0,0],"P1-2627-santa-clara-gil-vicente":[11,2,0],"P1-2627-guimaraes-porto":[11,2,2],"P1-2627-estrela-amadora-benfica":[11,2,2],"P1-2627-rio-ave-sp-braga":[11,2,2],"P1-2627-estoril-maritimo":[11,null,0],"P1-2627-maritimo-nacional":[12,2,0],"P1-2627-arouca-rio-ave":[12,1,0],"P1-2627-moreirense-santa-clara":[12,2,2],"P1-2627-academico-viseu-alverca":[12,2,0],"P1-2627-guimaraes-estrela-amadora":[12,1,0],"P1-2627-gil-vicente-estoril":[12,0,0],"P1-2627-porto-sporting":[12,0,0],"P1-2627-casa-pia-sp-braga":[12,1,null],"P1-2627-benfica-famalicao":[12,0,null],"P1-2627-sporting-maritimo":[13,null,0],"P1-2627-nacional-benfica":[13,null,null],"P1-2627-santa-clara-porto":[13,null,null],"P1-2627-sp-braga-arouca":[13,null,null],"P1-2627-estrela-amadora-gil-vicente":[13,null,null],"P1-2627-rio-ave-casa-pia":[13,null,null],"P1-2627-estoril-guimaraes":[13,null,null],"P1-2627-famalicao-academico-viseu":[13,null,null],"P1-2627-alverca-moreirense":[13,null,null],"P1-2627-academico-viseu-arouca":[14,null,null],"P1-2627-estoril-santa-clara":[14,null,null],"P1-2627-maritimo-rio-ave":[14,null,null],"P1-2627-gil-vicente-sporting":[14,null,null],"P1-2627-casa-pia-nacional":[14,null,null],"P1-2627-moreirense-famalicao":[14,null,null],"P1-2627-guimaraes-alverca":[14,null,null],"P1-2627-porto-estrela-amadora":[14,null,null],"P1-2627-benfica-sp-braga":[14,null,null],"P1-2627-alverca-gil-vicente":[15,null,null],"P1-2627-arouca-casa-pia":[15,null,null],"P1-2627-nacional-moreirense":[15,null,null],"P1-2627-estrela-amadora-maritimo":[15,null,null],"P1-2627-santa-clara-guimaraes":[15,null,null],"P1-2627-rio-ave-benfica":[15,null,null],"P1-2627-famalicao-porto":[15,null,null],"P1-2627-sp-braga-academico-viseu":[15,null,null],"P1-2627-sporting-estoril":[15,null,null],"P1-2627-santa-clara-estrela-amadora":[16,null,null],"P1-2627-maritimo-sp-braga":[16,null,null],"P1-2627-gil-vicente-arouca":[16,null,null],"P1-2627-porto-nacional":[16,null,null],"P1-2627-casa-pia-famalicao":[16,null,null],"P1-2627-benfica-sporting":[16,null,null],"P1-2627-estoril-alverca":[16,null,null],"P1-2627-moreirense-academico-viseu":[16,null,null],"P1-2627-guimaraes-rio-ave":[16,null,null],"P1-2627-sporting-santa-clara":[17,null,null],"P1-2627-nacional-gil-vicente":[17,null,null],"P1-2627-alverca-maritimo":[17,null,null],"P1-2627-academico-viseu-casa-pia":[17,null,null],"P1-2627-arouca-benfica":[17,null,null],"P1-2627-rio-ave-moreirense":[17,null,null],"P1-2627-sp-braga-porto":[17,null,null],"P1-2627-famalicao-guimaraes":[17,null,null],"P1-2627-estrela-amadora-estoril":[17,null,null],"P1-2627-alverca-porto":[18,null,null],"P1-2627-nacional-santa-clara":[18,null,null],"P1-2627-sp-braga-moreirense":[18,null,null],"P1-2627-sporting-estrela-amadora":[18,null,null],"P1-2627-casa-pia-maritimo":[18,null,null],"P1-2627-academico-viseu-benfica":[18,null,null],"P1-2627-rio-ave-gil-vicente":[18,null,null],"P1-2627-famalicao-estoril":[18,null,null],"P1-2627-arouca-guimaraes":[18,null,null],"P1-2627-maritimo-famalicao":[19,null,null],"P1-2627-estoril-nacional":[19,null,null],"P1-2627-estrela-amadora-alverca":[19,null,null],"P1-2627-porto-rio-ave":[19,null,null],"P1-2627-gil-vicente-sp-braga":[19,null,null],"P1-2627-moreirense-arouca":[19,null,null],"P1-2627-benfica-casa-pia":[19,null,null],"P1-2627-santa-clara-academico-viseu":[19,null,null],"P1-2627-guimaraes-sporting":[19,null,null],"P1-2627-academico-viseu-maritimo":[20,null,null],"P1-2627-nacional-guimaraes":[20,null,null],"P1-2627-casa-pia-gil-vicente":[20,null,null],"P1-2627-alverca-sporting":[20,null,null],"P1-2627-arouca-porto":[20,null,null],"P1-2627-famalicao-santa-clara":[20,null,null],"P1-2627-rio-ave-estoril":[20,null,null],"P1-2627-sp-braga-estrela-amadora":[20,null,null],"P1-2627-benfica-moreirense":[20,null,null],"P1-2627-maritimo-arouca":[21,null,null],"P1-2627-estoril-benfica":[21,null,null],"P1-2627-estrela-amadora-nacional":[21,null,null],"P1-2627-porto-academico-viseu":[21,null,null],"P1-2627-gil-vicente-famalicao":[21,null,null],"P1-2627-moreirense-casa-pia":[21,null,null],"P1-2627-santa-clara-alverca":[21,null,null],"P1-2627-sporting-rio-ave":[21,null,null],"P1-2627-guimaraes-sp-braga":[21,null,null],"P1-2627-academico-viseu-gil-vicente":[22,null,null],"P1-2627-nacional-sporting":[22,null,null],"P1-2627-casa-pia-guimaraes":[22,null,null],"P1-2627-arouca-estoril":[22,null,null],"P1-2627-famalicao-estrela-amadora":[22,null,null],"P1-2627-moreirense-porto":[22,null,null],"P1-2627-rio-ave-santa-clara":[22,null,null],"P1-2627-sp-braga-alverca":[22,null,null],"P1-2627-benfica-maritimo":[22,null,null],"P1-2627-maritimo-moreirense":[23,null,null],"P1-2627-estoril-sp-braga":[23,null,null],"P1-2627-estrela-amadora-rio-ave":[23,null,null],"P1-2627-alverca-nacional":[23,null,null],"P1-2627-porto-casa-pia":[23,null,null],"P1-2627-gil-vicente-benfica":[23,null,null],"P1-2627-santa-clara-arouca":[23,null,null],"P1-2627-sporting-famalicao":[23,null,null],"P1-2627-guimaraes-academico-viseu":[23,null,null],"P1-2627-academico-viseu-estrela-amadora":[24,null,null],"P1-2627-maritimo-gil-vicente":[24,null,null],"P1-2627-casa-pia-estoril":[24,null,null],"P1-2627-arouca-sporting":[24,null,null],"P1-2627-famalicao-nacional":[24,null,null],"P1-2627-moreirense-guimaraes":[24,null,null],"P1-2627-rio-ave-alverca":[24,null,null],"P1-2627-sp-braga-santa-clara":[24,null,null],"P1-2627-benfica-porto":[24,null,null],"P1-2627-nacional-rio-ave":[25,null,null],"P1-2627-estoril-academico-viseu":[25,null,null],"P1-2627-estrela-amadora-arouca":[25,null,null],"P1-2627-alverca-famalicao":[25,null,null],"P1-2627-porto-maritimo":[25,null,null],"P1-2627-gil-vicente-moreirense":[25,null,null],"P1-2627-santa-clara-casa-pia":[25,null,null],"P1-2627-sporting-sp-braga":[25,null,null],"P1-2627-guimaraes-benfica":[25,null,null],"P1-2627-academico-viseu-sporting":[26,null,null],"P1-2627-maritimo-guimaraes":[26,null,null],"P1-2627-casa-pia-estrela-amadora":[26,null,null],"P1-2627-arouca-alverca":[26,null,null],"P1-2627-famalicao-rio-ave":[26,null,null],"P1-2627-porto-gil-vicente":[26,null,null],"P1-2627-moreirense-estoril":[26,null,null],"P1-2627-sp-braga-nacional":[26,null,null],"P1-2627-benfica-santa-clara":[26,null,null],"P1-2627-nacional-arouca":[27,null,null],"P1-2627-estoril-porto":[27,null,null],"P1-2627-estrela-amadora-moreirense":[27,null,null],"P1-2627-alverca-benfica":[27,null,null],"P1-2627-famalicao-sp-braga":[27,null,null],"P1-2627-rio-ave-academico-viseu":[27,null,null],"P1-2627-santa-clara-maritimo":[27,null,null],"P1-2627-sporting-casa-pia":[27,null,null],"P1-2627-guimaraes-gil-vicente":[27,null,null],"P1-2627-academico-viseu-nacional":[28,null,null],"P1-2627-maritimo-estoril":[28,null,null],"P1-2627-casa-pia-alverca":[28,null,null],"P1-2627-arouca-famalicao":[28,null,null],"P1-2627-porto-guimaraes":[28,null,null],"P1-2627-gil-vicente-santa-clara":[28,null,null],"P1-2627-moreirense-sporting":[28,null,null],"P1-2627-sp-braga-rio-ave":[28,null,null],"P1-2627-benfica-estrela-amadora":[28,null,null],"P1-2627-nacional-maritimo":[29,null,null],"P1-2627-estoril-gil-vicente":[29,null,null],"P1-2627-estrela-amadora-guimaraes":[29,null,null],"P1-2627-alverca-academico-viseu":[29,null,null],"P1-2627-famalicao-benfica":[29,null,null],"P1-2627-rio-ave-arouca":[29,null,null],"P1-2627-sp-braga-casa-pia":[29,null,null],"P1-2627-santa-clara-moreirense":[29,null,null],"P1-2627-sporting-porto":[29,null,null],"P1-2627-academico-viseu-famalicao":[30,null,null],"P1-2627-maritimo-sporting":[30,null,null],"P1-2627-casa-pia-rio-ave":[30,null,null],"P1-2627-arouca-sp-braga":[30,null,null],"P1-2627-porto-santa-clara":[30,null,null],"P1-2627-gil-vicente-estrela-amadora":[30,null,null],"P1-2627-moreirense-alverca":[30,null,null],"P1-2627-benfica-nacional":[30,null,null],"P1-2627-guimaraes-estoril":[30,null,null],"P1-2627-nacional-casa-pia":[31,null,null],"P1-2627-estrela-amadora-porto":[31,null,null],"P1-2627-alverca-guimaraes":[31,null,null],"P1-2627-arouca-academico-viseu":[31,null,null],"P1-2627-famalicao-moreirense":[31,null,null],"P1-2627-rio-ave-maritimo":[31,null,null],"P1-2627-sp-braga-benfica":[31,null,null],"P1-2627-santa-clara-estoril":[31,null,null],"P1-2627-sporting-gil-vicente":[31,null,null],"P1-2627-academico-viseu-sp-braga":[32,null,null],"P1-2627-maritimo-estrela-amadora":[32,null,null],"P1-2627-casa-pia-arouca":[32,null,null],"P1-2627-estoril-sporting":[32,null,null],"P1-2627-porto-famalicao":[32,null,null],"P1-2627-gil-vicente-alverca":[32,null,null],"P1-2627-moreirense-nacional":[32,null,null],"P1-2627-benfica-rio-ave":[32,null,null],"P1-2627-guimaraes-santa-clara":[32,null,null],"P1-2627-academico-viseu-moreirense":[33,null,null],"P1-2627-nacional-porto":[33,null,null],"P1-2627-estrela-amadora-santa-clara":[33,null,null],"P1-2627-alverca-estoril":[33,null,null],"P1-2627-arouca-gil-vicente":[33,null,null],"P1-2627-famalicao-casa-pia":[33,null,null],"P1-2627-rio-ave-guimaraes":[33,null,null],"P1-2627-sp-braga-maritimo":[33,null,null],"P1-2627-sporting-benfica":[33,null,null],"P1-2627-maritimo-alverca":[34,null,null],"P1-2627-casa-pia-academico-viseu":[34,null,null],"P1-2627-estoril-estrela-amadora":[34,null,null],"P1-2627-porto-sp-braga":[34,null,null],"P1-2627-gil-vicente-nacional":[34,null,null],"P1-2627-moreirense-rio-ave":[34,null,null],"P1-2627-benfica-arouca":[34,null,null],"P1-2627-santa-clara-sporting":[34,null,null],"P1-2627-guimaraes-famalicao":[34,null,null]}</script>
 </main>
 <footer><div class="wrap">
-<p>Personal project, with no link to Liga Portugal, the clubs or any bookmaker. The forecasts are not betting advice, and the data are unofficial. The crests belong to the clubs.</p>
+<p>A personal project, not affiliated with Liga Portugal, the clubs or any bookmaker. The forecasts aren't betting advice, and the data is unofficial. The crests belong to the clubs.</p>
 <p><b>18+</b> · Gambling can be addictive. <a href="https://www.srij.turismodeportugal.pt/pt/sos-jogadores/servicos-de-apoio-ao-jogador">Helpline 1414 (free and anonymous)</a></p>
-<p class="links">Updated: <time datetime="2026-12-03T20:25:00Z">Thu 2026-12-03 20:25</time> · <a href="../en/como-funciona">How it works</a> · <a href="../en/registo">The full record</a> · <a href="../en/termos">Terms</a> · <a href="../en/privacidade">Privacy</a> · <a href="../en/fontes-e-licencas">Sources and licences</a> · <a href="mailto:contasdabola@gmail.com">contasdabola@gmail.com</a></p>
+<p class="links">Updated: <time datetime="2026-12-04T03:24:00Z">Fri 4 Dec 2026 03:24</time> · <a href="../en/como-funciona">How it works</a> · <a href="../en/registo">The full record</a> · <a href="../en/termos">Terms</a> · <a href="../en/privacidade">Privacy</a> · <a href="../en/fontes-e-licencas">Sources and licences</a> · <a href="mailto:contasdabola@gmail.com">contasdabola@gmail.com</a></p>
 </div></footer>
 <script>
 (function () {
@@ -1362,7 +1355,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
   apply();
 })();
 </script>
-<script type="application/json" id="account-config">{"url":"https://jcsusyrgqhhdqrjqtinf.supabase.co","key":"sb_publishable_ijxoFtISarNf0vTop-K0wA_ty5YG7Ba","root":"../","site":"https://contasdabola.pt/en/","callback":"https://contasdabola.pt/en/conta","captcha":"0x4AAAAAAGSlEe5IvzBFjGx3","google":"256484529500-s6r714hjvul4vkop0oj6apedes4243u1.apps.googleusercontent.com","lang":"en","t":{"account":"Account","sign_in":"Sign in","why":"Keep your picks and games on every device and enter the rankings. Free, and you can delete everything at any time.","google":"Continue with Google","tab_code":"Code by email","tab_password":"Email and password","email":"Email","send_code":"Send me a code","code_note":"No password: we email you a 6-digit code to type here.","password":"Password","create":"Create account","forgot":"Forgot the password?","forgot_mail":"Write your email first.","password_note":"At least 8 characters, with letters and digits.","terms_note":"By creating an account you accept the \u003ca href=\"termos\"\u003eTerms\u003c/a\u003e; the \u003ca href=\"privacidade\"\u003ePrivacy\u003c/a\u003e page says what we keep.","code_sent":"We sent a code to {email}.","code":"Code","code_spam":"It takes a minute at most. Not there? Look in spam.","new_password":"New password","confirm":"Confirm","back":"Back","choose_name":"Choose your name for the rankings","change_name":"Change the name","name_note":"3 to 20 letters (accents allowed), digits, _ or ., no spaces \u2014 it is public in the rankings, and you can change it once every 30 days.","username":"Name","age":"I am 16 or older.","save":"Save","leagues":"Leagues with friends","loading":"Loading\u2026","league_name":"League name","create_league":"Create league","league_code":"Invite code","join":"Join","joined":"You are in the league.","no_leagues":"No leagues yet: create one and send the code to your friends.","members":"{n} members","member_one":"1 member","share_invite":"Join my league \u00ab{name}\u00bb on Contas da Bola:","join_ready":"Invite code filled in: press Join to enter the league.","unfinished":"unfinished","inapp":"To sign in with Google, open this page in your browser (\u22ee or \u22ef \u2192 Open in browser). Or use a code by email below.","e_google":"The sign-in with Google did not finish. Try again or use a code by email.","see_ranking":"See the ranking","code_label":"Code:","copy_invite":"Copy the invite link","copied":"Copied.","new_code":"New code","remove_member":"Remove a member","remove":"Remove","remove_sure":"Remove {name} from the league?","no_members":"Nobody else in this league yet.","delete_league":"Delete the league","delete_league_sure":"Delete this league for everyone?","leave":"Leave the league","leave_sure":"Leave this league?","history":"Your games","no_history":"No games yet. Play the Daily Three or the Daily Challenge.","tripla":"Daily Three","desafio":"Daily Challenge","your_data":"Your account","signed_as":"Signed in as {email}. Name in the rankings: {name}.","imported":"{n} picks reached the account after kick-off: they are in your history and do not count for the ranking.","export":"Download my data","sign_out":"Sign out","delete_account":"Delete my account","delete_note":"Deletes the account, your picks, your games and the leagues you created, at once and for good.","delete_confirm":"Delete everything","delete_sure":"Delete the account and everything in it? This cannot be undone.","deleted":"Account deleted.","off":"Accounts are unavailable right now. Everything else works as usual.","retry":"Try again","season":"Season","week":"This week","round":"Round {n}","everyone":"Everyone","model":"The model","name":"Name","points":"Points","matches":"Matches","games":"Games","palpites_note":"1 point per right pick, made before kick-off. Ties: more picks first, then whoever got there first. The model\u0027s line uses its forecast locked 24 h before kick-off.","games_note":"Each fan gets their own games each day, with 60 seconds per game: 3 points for the winner, 2 more for the exact score, 1 less per hint.","empty":"Nobody here yet.","join_note":"\u003ca href=\"conta\"\u003eCreate an account\u003c/a\u003e to enter the rankings.","unavailable":"The ranking is unavailable right now. Try again in a moment.","e_taken":"That name is taken.","e_username":"3 to 20 letters, digits, _ or ., with no spaces (_ and . not at the start or the end).","e_blocked":"That name is not allowed.","e_30days":"You changed the name less than 30 days ago.","e_age":"Confirm that you are 16 or older.","e_no_league":"No league has that code.","e_full":"That league is full (50 members).","e_ten":"You are already in 10 leagues.","e_tries":"Too many wrong codes. Try again in an hour.","e_league_name":"The league needs a name of 3 to 40 characters.","e_login":"Wrong email or password.","e_confirm":"Confirm your email first, with the code we sent.","e_code":"That code is wrong or expired. Ask for a new one.","e_password":"The password needs at least 8 characters, with letters and digits.","e_rate":"Too many tries. Wait a few minutes.","e_exists":"There is already an account with that email: sign in.","e_network":"No connection. Try again.","e_captcha":"The check that you are not a robot did not pass. Try again.","e_generic":"Something went wrong. Try again."},"months":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]}</script>
+<script type="application/json" id="account-config">{"url":"https://jcsusyrgqhhdqrjqtinf.supabase.co","key":"sb_publishable_ijxoFtISarNf0vTop-K0wA_ty5YG7Ba","root":"../","site":"https://contasdabola.pt/en/","callback":"https://contasdabola.pt/en/conta","captcha":"0x4AAAAAAGSlEe5IvzBFjGx3","google":"256484529500-s6r714hjvul4vkop0oj6apedes4243u1.apps.googleusercontent.com","lang":"en","t":{"account":"Account","sign_in":"Sign in","why":"Keep your picks and games on every device and enter the rankings. Free, and you can delete everything at any time.","google":"Continue with Google","tab_code":"Code by email","tab_password":"Email and password","email":"Email","send_code":"Send me a code","code_note":"No password: we email you a 6-digit code to type here.","password":"Password","create":"Create account","forgot":"Forgot the password?","forgot_mail":"Enter your email first.","password_note":"At least 8 characters, with letters and digits.","terms_note":"By creating an account you accept the \u003ca href=\"termos\"\u003eTerms\u003c/a\u003e; the \u003ca href=\"privacidade\"\u003ePrivacy\u003c/a\u003e page says what we keep.","code_sent":"We sent a code to {email}.","code":"Code","code_spam":"It should arrive within a minute. Not there? Check your spam folder.","new_password":"New password","confirm":"Confirm","back":"Back","choose_name":"Choose your name for the rankings","change_name":"Change the name","name_note":"3 to 20 letters (accents allowed), digits, _ or ., no spaces. It\u0027s shown in the rankings, and you can change it once every 30 days.","username":"Name","age":"I am 16 or older.","save":"Save","leagues":"Leagues with friends","loading":"Loading\u2026","league_name":"League name","create_league":"Create league","league_code":"Invite code","join":"Join","joined":"You are in the league.","no_leagues":"No leagues yet: create one and send the code to your friends.","members":"{n} members","member_one":"1 member","share_invite":"Join my league \u00ab{name}\u00bb on Contas da Bola:","join_ready":"Invite code filled in: press Join to enter the league.","unfinished":"unfinished","inapp":"To sign in with Google, open this page in your browser (\u22ee or \u22ef \u2192 Open in browser). Or use a code by email below.","e_google":"Google sign-in didn\u0027t finish. Try again, or use a code by email.","see_ranking":"See the ranking","code_label":"Code:","copy_invite":"Copy the invite link","copied":"Copied.","new_code":"New code","remove_member":"Remove a member","remove":"Remove","remove_sure":"Remove {name} from the league?","no_members":"Nobody else in this league yet.","delete_league":"Delete the league","delete_league_sure":"Delete this league for everyone?","leave":"Leave the league","leave_sure":"Leave this league?","history":"Your games","no_history":"No games yet. Play the Daily Three or the Daily Challenge.","tripla":"Daily Three","desafio":"Daily Challenge","your_data":"Your account","signed_as":"Signed in as {email}. Name in the rankings: {name}.","imported":"{n} picks reached the account after kick-off: they\u0027re in your history but don\u0027t count for the ranking.","export":"Download my data","sign_out":"Sign out","delete_account":"Delete my account","delete_note":"Deletes your account, picks, games and the leagues you created, straight away and for good.","delete_confirm":"Delete everything","delete_sure":"Delete the account and everything in it? This can\u0027t be undone.","deleted":"Account deleted.","off":"Accounts are unavailable right now. Everything else works as usual.","retry":"Try again","season":"Season","week":"This week","round":"Round {n}","everyone":"Everyone","model":"The model","name":"Name","points":"Points","matches":"Matches","games":"Games","palpites_note":"1 point per right pick, made before kick-off. Ties: more picks first, then whoever got there first. The model\u0027s line uses its forecast locked 24 hours before kick-off.","games_note":"Each fan gets their own games each day, with 60 seconds per game: 3 points for the winner, 2 more for the exact score, 1 less per hint.","empty":"Nobody here yet.","join_note":"\u003ca href=\"conta\"\u003eCreate an account\u003c/a\u003e to enter the rankings.","unavailable":"The ranking is unavailable right now. Try again in a moment.","e_taken":"That name is taken.","e_username":"3 to 20 letters, digits, _ or ., with no spaces (_ and . not at the start or the end).","e_blocked":"That name isn\u0027t allowed.","e_30days":"You changed the name less than 30 days ago.","e_age":"Confirm that you are 16 or older.","e_no_league":"No league has that code.","e_full":"That league is full (50 members).","e_ten":"You are already in 10 leagues.","e_tries":"Too many wrong codes. Try again in an hour.","e_league_name":"The league needs a name of 3 to 40 characters.","e_login":"Wrong email or password.","e_confirm":"Confirm your email first, with the code we sent.","e_code":"That code is wrong or expired. Ask for a new one.","e_password":"The password needs at least 8 characters, with letters and digits.","e_rate":"Too many tries. Wait a few minutes.","e_exists":"There is already an account with that email: sign in.","e_network":"No connection. Try again.","e_captcha":"The robot check failed. Try again.","e_generic":"Something went wrong. Try again."},"months":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]}</script>
 <script>
 (function () {
   // Accounts (D-195 to D-200): a small client for the Supabase Auth and REST APIs, with no
@@ -2202,7 +2195,6 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
   }
   function showTripla() {
     var rows = document.querySelectorAll("[data-today-row]"), done = read(KEY_TRIPLA);
-    document.querySelectorAll("[data-tripla-day]").forEach(function (e) { e.textContent = dayLabel(day); });
     if (ACC) { serverStatus(); return; }
     rows.forEach(function (r) {
       if (!games) { r.innerHTML = '<span class="meta">' + T.no_tripla + "</span>"; return; }
