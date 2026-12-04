@@ -4657,6 +4657,48 @@
    "match_id": "P1-2627-santa-clara-porto",
    "model_version": "e13-bsd-xg",
    "sha256": "c490491c606b6d95e3461fa4e4afc181d13c01b5c7ed79435d90acf03b540cf8"
+  },
+  {
+   "created_at": "2026-12-04T21:15:47Z",
+   "line": 666,
+   "match_id": "P1-2627-sp-braga-arouca",
+   "model_version": "phase2-v1",
+   "sha256": "ecdb581b07f68de447be414c9f9514b3b05a1f9834ddb44454b4ec3b781437f6"
+  },
+  {
+   "created_at": "2026-12-04T21:15:47Z",
+   "line": 667,
+   "match_id": "P1-2627-sp-braga-arouca",
+   "model_version": "phase4-v1",
+   "sha256": "f14e9d448cf23d9ec7205f3fe32e87bc954d8d60880b8847699dd4e2a488c9eb"
+  },
+  {
+   "created_at": "2026-12-04T21:15:47Z",
+   "line": 668,
+   "match_id": "P1-2627-sp-braga-arouca",
+   "model_version": "phase4-v2",
+   "sha256": "4348a4fda3540fa6126cef29055bb35a3b065641adfbef783e76afa44ef959b8"
+  },
+  {
+   "created_at": "2026-12-04T21:15:47Z",
+   "line": 669,
+   "match_id": "P1-2627-sp-braga-arouca",
+   "model_version": "e7-xg",
+   "sha256": "2b292a48ed38ecae372572baec8d6b3eec38c87ab50654a98649493219997ebd"
+  },
+  {
+   "created_at": "2026-12-04T21:15:47Z",
+   "line": 670,
+   "match_id": "P1-2627-sp-braga-arouca",
+   "model_version": "e10-dynamic",
+   "sha256": "1fdac1cc4bcbdca629cdc72772735b1854a6d4f40f919658c4041deee2126379"
+  },
+  {
+   "created_at": "2026-12-04T21:15:47Z",
+   "line": 671,
+   "match_id": "P1-2627-sp-braga-arouca",
+   "model_version": "e13-bsd-xg",
+   "sha256": "2cdbda84e89758bb26ad9d3be4f6dc7e233d005ba2e8907a5698aaf60340e919"
   }
  ]
 }
