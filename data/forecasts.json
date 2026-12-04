@@ -2699,6 +2699,28 @@
    "x12_source": "odds_ratings"
   },
   {
+   "away": "SL Benfica",
+   "corrected": false,
+   "forecast": {
+    "away": 0.8665,
+    "both_score": 0.5207,
+    "draw": 0.0895,
+    "home": 0.044,
+    "over_2_5": 0.6097
+   },
+   "home": "CD Nacional",
+   "kickoff_utc": "2026-12-05T15:30:00Z",
+   "kind": "prospective",
+   "match_id": "P1-2627-nacional-benfica",
+   "model_version": "phase4-v2",
+   "rps": null,
+   "score": null,
+   "season": "2026/27",
+   "state": "upcoming",
+   "timing": "pending",
+   "x12_source": "odds_ratings"
+  },
+  {
    "away": "CS Marítimo",
    "corrected": false,
    "forecast": {

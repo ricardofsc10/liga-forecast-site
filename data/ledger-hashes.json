@@ -4573,6 +4573,48 @@
    "match_id": "P1-2627-sporting-maritimo",
    "model_version": "e13-bsd-xg",
    "sha256": "59ecf3fa3b454f6395224fb838fe615767d020903f9afef2550b550b4141b681"
+  },
+  {
+   "created_at": "2026-12-04T16:23:55Z",
+   "line": 654,
+   "match_id": "P1-2627-nacional-benfica",
+   "model_version": "phase2-v1",
+   "sha256": "136c3d3de8962cd227128a231bb4e2fa8d2c35150001a2582f96a39cf3f15906"
+  },
+  {
+   "created_at": "2026-12-04T16:23:55Z",
+   "line": 655,
+   "match_id": "P1-2627-nacional-benfica",
+   "model_version": "phase4-v1",
+   "sha256": "bb2ac03e7dc1768a88363583c54be722702cd3cb237d1c311aee46fbf3cc4b24"
+  },
+  {
+   "created_at": "2026-12-04T16:23:55Z",
+   "line": 656,
+   "match_id": "P1-2627-nacional-benfica",
+   "model_version": "phase4-v2",
+   "sha256": "8a201c0041b977a77558dfe0c478541f837636de0982521df0d977a9a781c53c"
+  },
+  {
+   "created_at": "2026-12-04T16:23:55Z",
+   "line": 657,
+   "match_id": "P1-2627-nacional-benfica",
+   "model_version": "e7-xg",
+   "sha256": "492edbed039bfdad9238e3bc4705c2ffaafa4ddc1ec422f1f2fd29a7a0eda3d4"
+  },
+  {
+   "created_at": "2026-12-04T16:23:55Z",
+   "line": 658,
+   "match_id": "P1-2627-nacional-benfica",
+   "model_version": "e10-dynamic",
+   "sha256": "11fabe765dc01602960f4fa0442ccd7cd64a72c38edffcec12840758e9ea419f"
+  },
+  {
+   "created_at": "2026-12-04T16:23:55Z",
+   "line": 659,
+   "match_id": "P1-2627-nacional-benfica",
+   "model_version": "e13-bsd-xg",
+   "sha256": "57f338f8d6c85357c74730dcba71eb543f2a698a12bd76c134a55290efb0308e"
   }
  ]
 }
