@@ -4783,6 +4783,48 @@
    "match_id": "P1-2627-rio-ave-casa-pia",
    "model_version": "e13-bsd-xg",
    "sha256": "d3b5f4ee99d29fe0bd8e09778542501f4e1ba9231fd49461346c6ccf7beb54ed"
+  },
+  {
+   "created_at": "2026-12-05T18:23:59Z",
+   "line": 684,
+   "match_id": "P1-2627-estoril-guimaraes",
+   "model_version": "phase2-v1",
+   "sha256": "2b8f20384b139a335560d99bdd1eee493059d42a06353e66638d4eca62c96e3e"
+  },
+  {
+   "created_at": "2026-12-05T18:23:59Z",
+   "line": 685,
+   "match_id": "P1-2627-estoril-guimaraes",
+   "model_version": "phase4-v1",
+   "sha256": "623f6e91fc2272d15100d76446712a6d7a3d3a4bcce0cd1b10e9027026007cd3"
+  },
+  {
+   "created_at": "2026-12-05T18:23:59Z",
+   "line": 686,
+   "match_id": "P1-2627-estoril-guimaraes",
+   "model_version": "phase4-v2",
+   "sha256": "427787279c2fef25f1a7fd154b0f8912b04264381b373974b5ee53de4b3b6cc2"
+  },
+  {
+   "created_at": "2026-12-05T18:23:59Z",
+   "line": 687,
+   "match_id": "P1-2627-estoril-guimaraes",
+   "model_version": "e7-xg",
+   "sha256": "b2aaffe10f043043193be1d38b41197fef41776bc5260962a935ebf859a3cadf"
+  },
+  {
+   "created_at": "2026-12-05T18:23:59Z",
+   "line": 688,
+   "match_id": "P1-2627-estoril-guimaraes",
+   "model_version": "e10-dynamic",
+   "sha256": "ab60e5a632c1268f4bd28aef1622e75a38fe7dcca0433bdb8707fcedcf996ff3"
+  },
+  {
+   "created_at": "2026-12-05T18:23:59Z",
+   "line": 689,
+   "match_id": "P1-2627-estoril-guimaraes",
+   "model_version": "e13-bsd-xg",
+   "sha256": "210e450952b39f4ca58d3bea8b15ab355cecf622e7e9fcdb2730c0fa14ac3443"
   }
  ]
 }
