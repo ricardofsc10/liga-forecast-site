@@ -2767,10 +2767,13 @@
    "match_id": "P1-2627-sp-braga-arouca",
    "model_version": "phase4-v2",
    "rps": null,
-   "score": null,
+   "score": [
+    3,
+    2
+   ],
    "season": "2026/27",
-   "state": "awaiting",
-   "timing": "pending",
+   "state": "played",
+   "timing": "valid",
    "x12_source": "pre_closing"
   },
   {
