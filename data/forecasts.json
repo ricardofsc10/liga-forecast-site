@@ -2769,7 +2769,7 @@
    "rps": null,
    "score": null,
    "season": "2026/27",
-   "state": "upcoming",
+   "state": "awaiting",
    "timing": "pending",
    "x12_source": "pre_closing"
   },
@@ -2831,6 +2831,28 @@
    "kickoff_utc": "2026-12-06T18:00:00Z",
    "kind": "prospective",
    "match_id": "P1-2627-estoril-guimaraes",
+   "model_version": "phase4-v2",
+   "rps": null,
+   "score": null,
+   "season": "2026/27",
+   "state": "upcoming",
+   "timing": "pending",
+   "x12_source": "pre_closing"
+  },
+  {
+   "away": "Académico",
+   "corrected": false,
+   "forecast": {
+    "away": null,
+    "both_score": 0.4937,
+    "draw": null,
+    "home": null,
+    "over_2_5": 0.4805
+   },
+   "home": "FC Famalicão",
+   "kickoff_utc": "2026-12-06T20:30:00Z",
+   "kind": "prospective",
+   "match_id": "P1-2627-famalicao-academico-viseu",
    "model_version": "phase4-v2",
    "rps": null,
    "score": null,

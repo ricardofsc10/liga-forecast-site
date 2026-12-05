@@ -4825,6 +4825,48 @@
    "match_id": "P1-2627-estoril-guimaraes",
    "model_version": "e13-bsd-xg",
    "sha256": "210e450952b39f4ca58d3bea8b15ab355cecf622e7e9fcdb2730c0fa14ac3443"
+  },
+  {
+   "created_at": "2026-12-05T20:57:50Z",
+   "line": 690,
+   "match_id": "P1-2627-famalicao-academico-viseu",
+   "model_version": "phase2-v1",
+   "sha256": "559c547541baa444553ce040c0c0f801144773b0635d1fdeb1f511fa7239faa7"
+  },
+  {
+   "created_at": "2026-12-05T20:57:50Z",
+   "line": 691,
+   "match_id": "P1-2627-famalicao-academico-viseu",
+   "model_version": "phase4-v1",
+   "sha256": "390182f712078492fe5eb46b58d92da44ec743969ba985c779f26207cad8b1a8"
+  },
+  {
+   "created_at": "2026-12-05T20:57:50Z",
+   "line": 692,
+   "match_id": "P1-2627-famalicao-academico-viseu",
+   "model_version": "phase4-v2",
+   "sha256": "0417f8b84f31af8c8416f0b109de22b4a4b6785a31d7c6d1354fa6f354994801"
+  },
+  {
+   "created_at": "2026-12-05T20:57:50Z",
+   "line": 693,
+   "match_id": "P1-2627-famalicao-academico-viseu",
+   "model_version": "e7-xg",
+   "sha256": "7a1110909a9e74237db369778ea3e105b485c418d0581b4e84ebab8669ade14f"
+  },
+  {
+   "created_at": "2026-12-05T20:57:50Z",
+   "line": 694,
+   "match_id": "P1-2627-famalicao-academico-viseu",
+   "model_version": "e10-dynamic",
+   "sha256": "efdf7893b055fbe3ccae487e4df18f762b0df2839a27c9cced4099f1a82d355b"
+  },
+  {
+   "created_at": "2026-12-05T20:57:50Z",
+   "line": 695,
+   "match_id": "P1-2627-famalicao-academico-viseu",
+   "model_version": "e13-bsd-xg",
+   "sha256": "5832c246712a50e4a8c0bff4c2273d442befddf5e7d729c3c291fc069594065e"
   }
  ]
 }
