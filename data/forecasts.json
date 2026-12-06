@@ -2842,10 +2842,13 @@
    "match_id": "P1-2627-estoril-guimaraes",
    "model_version": "phase4-v2",
    "rps": null,
-   "score": null,
+   "score": [
+    0,
+    0
+   ],
    "season": "2026/27",
-   "state": "awaiting",
-   "timing": "pending",
+   "state": "played",
+   "timing": "valid",
    "x12_source": "pre_closing"
   },
   {
@@ -2862,6 +2865,28 @@
    "kickoff_utc": "2026-12-06T20:30:00Z",
    "kind": "prospective",
    "match_id": "P1-2627-famalicao-academico-viseu",
+   "model_version": "phase4-v2",
+   "rps": null,
+   "score": null,
+   "season": "2026/27",
+   "state": "upcoming",
+   "timing": "pending",
+   "x12_source": "pre_closing"
+  },
+  {
+   "away": "Moreirense FC",
+   "corrected": false,
+   "forecast": {
+    "away": null,
+    "both_score": 0.4699,
+    "draw": null,
+    "home": null,
+    "over_2_5": 0.4692
+   },
+   "home": "FC Alverca",
+   "kickoff_utc": "2026-12-07T20:15:00Z",
+   "kind": "prospective",
+   "match_id": "P1-2627-alverca-moreirense",
    "model_version": "phase4-v2",
    "rps": null,
    "score": null,
