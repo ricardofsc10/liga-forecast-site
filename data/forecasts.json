@@ -2902,6 +2902,28 @@
    "x12_source": "pre_closing"
   },
   {
+   "away": "FC Arouca",
+   "corrected": false,
+   "forecast": {
+    "away": 0.3335,
+    "both_score": 0.5447,
+    "draw": 0.2936,
+    "home": 0.373,
+    "over_2_5": 0.4889
+   },
+   "home": "Académico",
+   "kickoff_utc": "2026-12-11T20:15:00Z",
+   "kind": "prospective",
+   "match_id": "P1-2627-academico-viseu-arouca",
+   "model_version": "phase4-v2",
+   "rps": null,
+   "score": null,
+   "season": "2026/27",
+   "state": "upcoming",
+   "timing": "pending",
+   "x12_source": "odds_ratings"
+  },
+  {
    "away": "CS Marítimo",
    "corrected": false,
    "forecast": {

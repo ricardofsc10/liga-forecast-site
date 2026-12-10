@@ -4909,6 +4909,48 @@
    "match_id": "P1-2627-alverca-moreirense",
    "model_version": "e13-bsd-xg",
    "sha256": "0f4d81da61c946c044eafd805c2f36845f3f727f908691ec3a97b094a1426b42"
+  },
+  {
+   "created_at": "2026-12-10T20:24:09Z",
+   "line": 702,
+   "match_id": "P1-2627-academico-viseu-arouca",
+   "model_version": "phase2-v1",
+   "sha256": "d186172d702c15f928c66631f88d1b83e11597bce72eccb0a8ec1e2a1f2ee2a8"
+  },
+  {
+   "created_at": "2026-12-10T20:24:09Z",
+   "line": 703,
+   "match_id": "P1-2627-academico-viseu-arouca",
+   "model_version": "phase4-v1",
+   "sha256": "a400b51e393a8bbb42f21e4ea7df1f237bfe9bead8cb224f29cab70392922923"
+  },
+  {
+   "created_at": "2026-12-10T20:24:09Z",
+   "line": 704,
+   "match_id": "P1-2627-academico-viseu-arouca",
+   "model_version": "phase4-v2",
+   "sha256": "2ab8739ed5182e093a17695f6a661577fd6c176785b674eefd70df4ce6492ff1"
+  },
+  {
+   "created_at": "2026-12-10T20:24:09Z",
+   "line": 705,
+   "match_id": "P1-2627-academico-viseu-arouca",
+   "model_version": "e7-xg",
+   "sha256": "bab39264058419901f11e30fa4c3662b694c23b822c42d9ccccdd1e4f98ab7ba"
+  },
+  {
+   "created_at": "2026-12-10T20:24:09Z",
+   "line": 706,
+   "match_id": "P1-2627-academico-viseu-arouca",
+   "model_version": "e10-dynamic",
+   "sha256": "a5768c5c96d1afc0c1ff81c39bb8c516dd00c74f427ea0efba1fae0b2be6b506"
+  },
+  {
+   "created_at": "2026-12-10T20:24:09Z",
+   "line": 707,
+   "match_id": "P1-2627-academico-viseu-arouca",
+   "model_version": "e13-bsd-xg",
+   "sha256": "20bbad601c90a5282b0f852d48051c3845f4935274c94bcca9031565159bd312"
   }
  ]
 }
