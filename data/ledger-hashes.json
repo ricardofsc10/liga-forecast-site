@@ -4951,6 +4951,48 @@
    "match_id": "P1-2627-academico-viseu-arouca",
    "model_version": "e13-bsd-xg",
    "sha256": "20bbad601c90a5282b0f852d48051c3845f4935274c94bcca9031565159bd312"
+  },
+  {
+   "created_at": "2026-12-11T15:54:14Z",
+   "line": 708,
+   "match_id": "P1-2627-estoril-santa-clara",
+   "model_version": "phase2-v1",
+   "sha256": "5a1ba1e300d3cea2367318f1b7933ef9f726efca5aae23c50f0c261ae68e8a33"
+  },
+  {
+   "created_at": "2026-12-11T15:54:14Z",
+   "line": 709,
+   "match_id": "P1-2627-estoril-santa-clara",
+   "model_version": "phase4-v1",
+   "sha256": "1e54ef63da80ab87edc7cb6751d182cf4147503aea217942835cbafca5f008ba"
+  },
+  {
+   "created_at": "2026-12-11T15:54:14Z",
+   "line": 710,
+   "match_id": "P1-2627-estoril-santa-clara",
+   "model_version": "phase4-v2",
+   "sha256": "dd10271d5474440b570d6ee9e6bef5d010e1564b7f74c2b8e88795f5b5c0afa3"
+  },
+  {
+   "created_at": "2026-12-11T15:54:14Z",
+   "line": 711,
+   "match_id": "P1-2627-estoril-santa-clara",
+   "model_version": "e7-xg",
+   "sha256": "567352dd27d46d1609a7724b38934e72121dd9836204bfa099c826fc06c738eb"
+  },
+  {
+   "created_at": "2026-12-11T15:54:14Z",
+   "line": 712,
+   "match_id": "P1-2627-estoril-santa-clara",
+   "model_version": "e10-dynamic",
+   "sha256": "ef5d17e348caa6c811b2e23cacb28e7e4c7e9dc8259dafdbd2fac62bea015ad4"
+  },
+  {
+   "created_at": "2026-12-11T15:54:14Z",
+   "line": 713,
+   "match_id": "P1-2627-estoril-santa-clara",
+   "model_version": "e13-bsd-xg",
+   "sha256": "3ddae2b2a52be67fc1959e3258c326a9487a28536080fe395df964517f0b10d8"
   }
  ]
 }

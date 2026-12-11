@@ -2924,6 +2924,28 @@
    "x12_source": "odds_ratings"
   },
   {
+   "away": "Santa Clara",
+   "corrected": false,
+   "forecast": {
+    "away": 0.3551,
+    "both_score": 0.4766,
+    "draw": 0.2941,
+    "home": 0.3508,
+    "over_2_5": 0.4326
+   },
+   "home": "Estoril Praia",
+   "kickoff_utc": "2026-12-12T15:30:00Z",
+   "kind": "prospective",
+   "match_id": "P1-2627-estoril-santa-clara",
+   "model_version": "phase4-v2",
+   "rps": null,
+   "score": null,
+   "season": "2026/27",
+   "state": "upcoming",
+   "timing": "pending",
+   "x12_source": "odds_ratings"
+  },
+  {
    "away": "CS Marítimo",
    "corrected": false,
    "forecast": {
