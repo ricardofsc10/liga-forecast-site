@@ -2916,11 +2916,14 @@
    "kind": "prospective",
    "match_id": "P1-2627-academico-viseu-arouca",
    "model_version": "phase4-v2",
-   "rps": null,
-   "score": null,
+   "rps": 0.1252,
+   "score": [
+    1,
+    1
+   ],
    "season": "2026/27",
-   "state": "awaiting",
-   "timing": "pending",
+   "state": "played",
+   "timing": "valid",
    "x12_source": "odds_ratings"
   },
   {
