@@ -4993,6 +4993,48 @@
    "match_id": "P1-2627-estoril-santa-clara",
    "model_version": "e13-bsd-xg",
    "sha256": "3ddae2b2a52be67fc1959e3258c326a9487a28536080fe395df964517f0b10d8"
+  },
+  {
+   "created_at": "2026-12-11T18:24:04Z",
+   "line": 714,
+   "match_id": "P1-2627-maritimo-rio-ave",
+   "model_version": "phase2-v1",
+   "sha256": "00fa6370173a08c460af78012e51cddfa46c502b92982b8ae472fc057cc6a323"
+  },
+  {
+   "created_at": "2026-12-11T18:24:04Z",
+   "line": 715,
+   "match_id": "P1-2627-maritimo-rio-ave",
+   "model_version": "phase4-v1",
+   "sha256": "e2846ef7cac19672942ddeed877fde5010771b1c0112ccfb89a44e0fd6a8aa71"
+  },
+  {
+   "created_at": "2026-12-11T18:24:04Z",
+   "line": 716,
+   "match_id": "P1-2627-maritimo-rio-ave",
+   "model_version": "phase4-v2",
+   "sha256": "90d1af153ad1084f28fa85c89b14baaf86fc14d4a62b6b4aa7ce7d7d39f1cc31"
+  },
+  {
+   "created_at": "2026-12-11T18:24:04Z",
+   "line": 717,
+   "match_id": "P1-2627-maritimo-rio-ave",
+   "model_version": "e7-xg",
+   "sha256": "4d28c90c2283689be515ac182fa2333e6f0aa5f31b4b97cc62a682adb655685c"
+  },
+  {
+   "created_at": "2026-12-11T18:24:04Z",
+   "line": 718,
+   "match_id": "P1-2627-maritimo-rio-ave",
+   "model_version": "e10-dynamic",
+   "sha256": "5ead94316f3254d4f99d2ac5056070d2d6e0cf60ccbb424cca3c6155829cc62b"
+  },
+  {
+   "created_at": "2026-12-11T18:24:04Z",
+   "line": 719,
+   "match_id": "P1-2627-maritimo-rio-ave",
+   "model_version": "e13-bsd-xg",
+   "sha256": "ead40403d192d7c272a4696af181ce813ca8755fedcbbf03563e3811bbed160d"
   }
  ]
 }

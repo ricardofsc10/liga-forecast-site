@@ -2946,6 +2946,28 @@
    "x12_source": "odds_ratings"
   },
   {
+   "away": "Rio Ave FC",
+   "corrected": false,
+   "forecast": {
+    "away": 0.2528,
+    "both_score": 0.5675,
+    "draw": 0.2792,
+    "home": 0.4679,
+    "over_2_5": 0.5541
+   },
+   "home": "CS Marítimo",
+   "kickoff_utc": "2026-12-12T18:00:00Z",
+   "kind": "prospective",
+   "match_id": "P1-2627-maritimo-rio-ave",
+   "model_version": "phase4-v2",
+   "rps": null,
+   "score": null,
+   "season": "2026/27",
+   "state": "upcoming",
+   "timing": "pending",
+   "x12_source": "odds_ratings"
+  },
+  {
    "away": "CS Marítimo",
    "corrected": false,
    "forecast": {
