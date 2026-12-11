@@ -5035,6 +5035,48 @@
    "match_id": "P1-2627-maritimo-rio-ave",
    "model_version": "e13-bsd-xg",
    "sha256": "ead40403d192d7c272a4696af181ce813ca8755fedcbbf03563e3811bbed160d"
+  },
+  {
+   "created_at": "2026-12-11T21:23:55Z",
+   "line": 720,
+   "match_id": "P1-2627-gil-vicente-sporting",
+   "model_version": "phase2-v1",
+   "sha256": "75b3ee212ac89df206d9e445599af36e039c9efcff6ba705b9f30bc03238bfe9"
+  },
+  {
+   "created_at": "2026-12-11T21:23:55Z",
+   "line": 721,
+   "match_id": "P1-2627-gil-vicente-sporting",
+   "model_version": "phase4-v1",
+   "sha256": "eba9a32ce135366867b8dd9101ef67869d59d15029a4800c94c50984f8399777"
+  },
+  {
+   "created_at": "2026-12-11T21:23:55Z",
+   "line": 722,
+   "match_id": "P1-2627-gil-vicente-sporting",
+   "model_version": "phase4-v2",
+   "sha256": "a867e6e0a0dacb809a266f56ecf624864d45f8dca9eeb15f77a15faea2159e82"
+  },
+  {
+   "created_at": "2026-12-11T21:23:55Z",
+   "line": 723,
+   "match_id": "P1-2627-gil-vicente-sporting",
+   "model_version": "e7-xg",
+   "sha256": "adf08ffa25c990cd84c0fa59a5ce6b7f1c142b15634bd5f5e5b595ff50ff2041"
+  },
+  {
+   "created_at": "2026-12-11T21:23:55Z",
+   "line": 724,
+   "match_id": "P1-2627-gil-vicente-sporting",
+   "model_version": "e10-dynamic",
+   "sha256": "6e3d9b936086185c33a82341a4448e8faf55e1017605f315e9aec2ae4f62e9fb"
+  },
+  {
+   "created_at": "2026-12-11T21:23:55Z",
+   "line": 725,
+   "match_id": "P1-2627-gil-vicente-sporting",
+   "model_version": "e13-bsd-xg",
+   "sha256": "cc17c212689e093257e5d0319e47f43f4d266538f6e229f26c784e82abc5dbfc"
   }
  ]
 }

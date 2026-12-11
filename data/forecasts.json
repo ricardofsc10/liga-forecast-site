@@ -2919,7 +2919,7 @@
    "rps": null,
    "score": null,
    "season": "2026/27",
-   "state": "upcoming",
+   "state": "awaiting",
    "timing": "pending",
    "x12_source": "odds_ratings"
   },
@@ -2966,6 +2966,28 @@
    "state": "upcoming",
    "timing": "pending",
    "x12_source": "odds_ratings"
+  },
+  {
+   "away": "Sporting CP",
+   "corrected": false,
+   "forecast": {
+    "away": null,
+    "both_score": 0.5093,
+    "draw": null,
+    "home": null,
+    "over_2_5": 0.5456
+   },
+   "home": "Gil Vicente FC",
+   "kickoff_utc": "2026-12-12T20:30:00Z",
+   "kind": "prospective",
+   "match_id": "P1-2627-gil-vicente-sporting",
+   "model_version": "phase4-v2",
+   "rps": null,
+   "score": null,
+   "season": "2026/27",
+   "state": "upcoming",
+   "timing": "pending",
+   "x12_source": "pre_closing"
   },
   {
    "away": "CS Marítimo",
