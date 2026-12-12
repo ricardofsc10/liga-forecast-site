@@ -2994,7 +2994,7 @@
    "rps": null,
    "score": null,
    "season": "2026/27",
-   "state": "upcoming",
+   "state": "awaiting",
    "timing": "pending",
    "x12_source": "pre_closing"
   },
@@ -3056,6 +3056,28 @@
    "kickoff_utc": "2026-12-13T18:00:00Z",
    "kind": "prospective",
    "match_id": "P1-2627-guimaraes-alverca",
+   "model_version": "phase4-v2",
+   "rps": null,
+   "score": null,
+   "season": "2026/27",
+   "state": "upcoming",
+   "timing": "pending",
+   "x12_source": "pre_closing"
+  },
+  {
+   "away": "Estrela Amadora",
+   "corrected": false,
+   "forecast": {
+    "away": null,
+    "both_score": 0.4656,
+    "draw": null,
+    "home": null,
+    "over_2_5": 0.6422
+   },
+   "home": "FC Porto",
+   "kickoff_utc": "2026-12-13T20:30:00Z",
+   "kind": "prospective",
+   "match_id": "P1-2627-porto-estrela-amadora",
    "model_version": "phase4-v2",
    "rps": null,
    "score": null,

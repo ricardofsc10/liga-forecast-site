@@ -5203,6 +5203,48 @@
    "match_id": "P1-2627-guimaraes-alverca",
    "model_version": "e13-bsd-xg",
    "sha256": "28f945f04cea0df0e02da3852ec9ebaeb44809b292ae2593ca815d41bfe9d1d6"
+  },
+  {
+   "created_at": "2026-12-12T21:23:55Z",
+   "line": 744,
+   "match_id": "P1-2627-porto-estrela-amadora",
+   "model_version": "phase2-v1",
+   "sha256": "67167cd5707f528e2be776351e74d3622f2039dad2b5ae83bebf6ff091f913a3"
+  },
+  {
+   "created_at": "2026-12-12T21:23:55Z",
+   "line": 745,
+   "match_id": "P1-2627-porto-estrela-amadora",
+   "model_version": "phase4-v1",
+   "sha256": "ca0879ed33dd768fd1ada3460f68fb09e703b07c450ad35a3a0a1dc29d8ccc3a"
+  },
+  {
+   "created_at": "2026-12-12T21:23:55Z",
+   "line": 746,
+   "match_id": "P1-2627-porto-estrela-amadora",
+   "model_version": "phase4-v2",
+   "sha256": "bcfbcff0d4d32f8394360e10c746da8da6ca9e04c05f6d4b934e75a4fc7b37de"
+  },
+  {
+   "created_at": "2026-12-12T21:23:55Z",
+   "line": 747,
+   "match_id": "P1-2627-porto-estrela-amadora",
+   "model_version": "e7-xg",
+   "sha256": "60d4e1ad58bfafb7a77cf214943025616b464c6588e15165411c52e0457ce1c2"
+  },
+  {
+   "created_at": "2026-12-12T21:23:55Z",
+   "line": 748,
+   "match_id": "P1-2627-porto-estrela-amadora",
+   "model_version": "e10-dynamic",
+   "sha256": "4822462c6b4b962a1e655f3a89ad42c7a1afd094db7a779dfacca5870776aaf4"
+  },
+  {
+   "created_at": "2026-12-12T21:23:55Z",
+   "line": 749,
+   "match_id": "P1-2627-porto-estrela-amadora",
+   "model_version": "e13-bsd-xg",
+   "sha256": "6cf7d20ebc8366cecc1a13d3e99cea83300007daab1c11452575c1768b91e71b"
   }
  ]
 }
