@@ -5077,6 +5077,90 @@
    "match_id": "P1-2627-gil-vicente-sporting",
    "model_version": "e13-bsd-xg",
    "sha256": "cc17c212689e093257e5d0319e47f43f4d266538f6e229f26c784e82abc5dbfc"
+  },
+  {
+   "created_at": "2026-12-12T16:23:54Z",
+   "line": 726,
+   "match_id": "P1-2627-casa-pia-nacional",
+   "model_version": "phase2-v1",
+   "sha256": "16f2bb2ae1f081368a46948e47812aacae049c1fa072e76ca0ad093638f0afc7"
+  },
+  {
+   "created_at": "2026-12-12T16:23:54Z",
+   "line": 727,
+   "match_id": "P1-2627-moreirense-famalicao",
+   "model_version": "phase2-v1",
+   "sha256": "7ff40f733e589a42c4e1f5eb3ff4b3b35ff94a7142c41f4005ff9fd37759b954"
+  },
+  {
+   "created_at": "2026-12-12T16:23:54Z",
+   "line": 728,
+   "match_id": "P1-2627-casa-pia-nacional",
+   "model_version": "phase4-v1",
+   "sha256": "4eada662f23b2a0f62ca9efdedb8821fe6bf37ce0c8eb1645951e43376ec8c26"
+  },
+  {
+   "created_at": "2026-12-12T16:23:54Z",
+   "line": 729,
+   "match_id": "P1-2627-moreirense-famalicao",
+   "model_version": "phase4-v1",
+   "sha256": "5ec95787ff5a279002d406ea5e5ac3a633e210abb0c9f07b21ca65c3e3ca45aa"
+  },
+  {
+   "created_at": "2026-12-12T16:23:54Z",
+   "line": 730,
+   "match_id": "P1-2627-casa-pia-nacional",
+   "model_version": "phase4-v2",
+   "sha256": "9cdf97ce464bb4039d49c256c36ebf53d537b83751d211e1393b51c9230a977c"
+  },
+  {
+   "created_at": "2026-12-12T16:23:54Z",
+   "line": 731,
+   "match_id": "P1-2627-moreirense-famalicao",
+   "model_version": "phase4-v2",
+   "sha256": "520e5dc57578f1bb87969fc51119463ff54f3fc797b325782a9326425dce233e"
+  },
+  {
+   "created_at": "2026-12-12T16:23:54Z",
+   "line": 732,
+   "match_id": "P1-2627-casa-pia-nacional",
+   "model_version": "e7-xg",
+   "sha256": "3c221a06a8d1950a3f940998a079067fcc51084770b55288e2d8c75948c698fc"
+  },
+  {
+   "created_at": "2026-12-12T16:23:54Z",
+   "line": 733,
+   "match_id": "P1-2627-moreirense-famalicao",
+   "model_version": "e7-xg",
+   "sha256": "9cbdaf5a903a68c745808919c5584f32b1ad33a2cb8e9d604079067788c4a844"
+  },
+  {
+   "created_at": "2026-12-12T16:23:54Z",
+   "line": 734,
+   "match_id": "P1-2627-casa-pia-nacional",
+   "model_version": "e10-dynamic",
+   "sha256": "4a2ffe47b2a23b9718051096321befbe880616fa30af4d161b2dcfd8f1961b3a"
+  },
+  {
+   "created_at": "2026-12-12T16:23:54Z",
+   "line": 735,
+   "match_id": "P1-2627-moreirense-famalicao",
+   "model_version": "e10-dynamic",
+   "sha256": "1d4cf98d26efcba6a4e32b3cb7073fc21e64ced9f89154a287a7b2fe92f6c66e"
+  },
+  {
+   "created_at": "2026-12-12T16:23:54Z",
+   "line": 736,
+   "match_id": "P1-2627-casa-pia-nacional",
+   "model_version": "e13-bsd-xg",
+   "sha256": "1cf0bf7e58d07e15120456c769c209fb12f567b26017dc606009abac83439b91"
+  },
+  {
+   "created_at": "2026-12-12T16:23:54Z",
+   "line": 737,
+   "match_id": "P1-2627-moreirense-famalicao",
+   "model_version": "e13-bsd-xg",
+   "sha256": "bfe9f15f3881ec688c3cb9245c83e4e7dfd51bea644440da2350e7d550ef5b5b"
   }
  ]
 }
