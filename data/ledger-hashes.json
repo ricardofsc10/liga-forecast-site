@@ -5161,6 +5161,48 @@
    "match_id": "P1-2627-moreirense-famalicao",
    "model_version": "e13-bsd-xg",
    "sha256": "bfe9f15f3881ec688c3cb9245c83e4e7dfd51bea644440da2350e7d550ef5b5b"
+  },
+  {
+   "created_at": "2026-12-12T18:24:09Z",
+   "line": 738,
+   "match_id": "P1-2627-guimaraes-alverca",
+   "model_version": "phase2-v1",
+   "sha256": "7b134201c37b9a8ce7003b0316cf8cbc3d021b18677fd47fc0e5828c879891f0"
+  },
+  {
+   "created_at": "2026-12-12T18:24:09Z",
+   "line": 739,
+   "match_id": "P1-2627-guimaraes-alverca",
+   "model_version": "phase4-v1",
+   "sha256": "fbf17499575e4cc31a399c0d2bb69ec5b93cf132382ab887bb47fd69cc600e47"
+  },
+  {
+   "created_at": "2026-12-12T18:24:09Z",
+   "line": 740,
+   "match_id": "P1-2627-guimaraes-alverca",
+   "model_version": "phase4-v2",
+   "sha256": "73350df25cff4880442b8920beddde98078bd6b4e501f376fbf14e1a35e80796"
+  },
+  {
+   "created_at": "2026-12-12T18:24:09Z",
+   "line": 741,
+   "match_id": "P1-2627-guimaraes-alverca",
+   "model_version": "e7-xg",
+   "sha256": "f51410ff1e4bbc2fc2468167a0c7ac91710c6ed058ba69b6cf37dedfc5b15fab"
+  },
+  {
+   "created_at": "2026-12-12T18:24:09Z",
+   "line": 742,
+   "match_id": "P1-2627-guimaraes-alverca",
+   "model_version": "e10-dynamic",
+   "sha256": "c57a72e3a92ce86367addb7ded530919d1e1d2bc0934dcd8b744fbb43740456e"
+  },
+  {
+   "created_at": "2026-12-12T18:24:09Z",
+   "line": 743,
+   "match_id": "P1-2627-guimaraes-alverca",
+   "model_version": "e13-bsd-xg",
+   "sha256": "28f945f04cea0df0e02da3852ec9ebaeb44809b292ae2593ca815d41bfe9d1d6"
   }
  ]
 }
