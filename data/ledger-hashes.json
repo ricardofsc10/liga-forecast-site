@@ -5245,6 +5245,48 @@
    "match_id": "P1-2627-porto-estrela-amadora",
    "model_version": "e13-bsd-xg",
    "sha256": "6cf7d20ebc8366cecc1a13d3e99cea83300007daab1c11452575c1768b91e71b"
+  },
+  {
+   "created_at": "2026-12-13T20:23:52Z",
+   "line": 750,
+   "match_id": "P1-2627-benfica-sp-braga",
+   "model_version": "phase2-v1",
+   "sha256": "2655909cc4b98b6b7ea5caf12a7ee78a0c43fd45aafb91ef58560d9dcc58df41"
+  },
+  {
+   "created_at": "2026-12-13T20:23:52Z",
+   "line": 751,
+   "match_id": "P1-2627-benfica-sp-braga",
+   "model_version": "phase4-v1",
+   "sha256": "02f22a9058757121c1c80a8a12c86336baebc479c12db131f22ba7b61f8c0c96"
+  },
+  {
+   "created_at": "2026-12-13T20:23:52Z",
+   "line": 752,
+   "match_id": "P1-2627-benfica-sp-braga",
+   "model_version": "phase4-v2",
+   "sha256": "e129adcc8fe8fa5a51d4b9c69d49b1ca3b7f12b71e4f3e97bd9b297785e18321"
+  },
+  {
+   "created_at": "2026-12-13T20:23:52Z",
+   "line": 753,
+   "match_id": "P1-2627-benfica-sp-braga",
+   "model_version": "e7-xg",
+   "sha256": "c9fa2797d8881fdb8e24b334ba066d75373c354d2243be12188490d5e3a313ea"
+  },
+  {
+   "created_at": "2026-12-13T20:23:52Z",
+   "line": 754,
+   "match_id": "P1-2627-benfica-sp-braga",
+   "model_version": "e10-dynamic",
+   "sha256": "80d27416e5243877d7896d0b51aab8c0e75e1a0b7db5d99a1005eed5c61bb616"
+  },
+  {
+   "created_at": "2026-12-13T20:23:52Z",
+   "line": 755,
+   "match_id": "P1-2627-benfica-sp-braga",
+   "model_version": "e13-bsd-xg",
+   "sha256": "4eec08e8c4871d72dc5a7e72830d8079b666c0fd816461cc83e37733c60540cc"
   }
  ]
 }
