@@ -3017,10 +3017,13 @@
    "match_id": "P1-2627-casa-pia-nacional",
    "model_version": "phase4-v2",
    "rps": null,
-   "score": null,
+   "score": [
+    0,
+    1
+   ],
    "season": "2026/27",
-   "state": "upcoming",
-   "timing": "pending",
+   "state": "played",
+   "timing": "valid",
    "x12_source": "pre_closing"
   },
   {
@@ -3039,10 +3042,13 @@
    "match_id": "P1-2627-moreirense-famalicao",
    "model_version": "phase4-v2",
    "rps": null,
-   "score": null,
+   "score": [
+    2,
+    2
+   ],
    "season": "2026/27",
-   "state": "upcoming",
-   "timing": "pending",
+   "state": "played",
+   "timing": "valid",
    "x12_source": "pre_closing"
   },
   {
@@ -3063,7 +3069,7 @@
    "rps": null,
    "score": null,
    "season": "2026/27",
-   "state": "upcoming",
+   "state": "awaiting",
    "timing": "pending",
    "x12_source": "pre_closing"
   },
