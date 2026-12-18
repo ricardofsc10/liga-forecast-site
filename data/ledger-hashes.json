@@ -5287,6 +5287,48 @@
    "match_id": "P1-2627-benfica-sp-braga",
    "model_version": "e13-bsd-xg",
    "sha256": "4eec08e8c4871d72dc5a7e72830d8079b666c0fd816461cc83e37733c60540cc"
+  },
+  {
+   "created_at": "2026-12-18T18:24:04Z",
+   "line": 756,
+   "match_id": "P1-2627-alverca-gil-vicente",
+   "model_version": "phase2-v1",
+   "sha256": "3e0527fabc8538cdd6e9afdeb276b597708c78eff6a5a04b471e59ab5c64fe4b"
+  },
+  {
+   "created_at": "2026-12-18T18:24:04Z",
+   "line": 757,
+   "match_id": "P1-2627-alverca-gil-vicente",
+   "model_version": "phase4-v1",
+   "sha256": "41de45cff60bf41da775821a5f14c29a6f504797b88ef41d1d21f9bc82aa9cf3"
+  },
+  {
+   "created_at": "2026-12-18T18:24:04Z",
+   "line": 758,
+   "match_id": "P1-2627-alverca-gil-vicente",
+   "model_version": "phase4-v2",
+   "sha256": "ef4c088c2128047d42019dddc5e1b719da853cfd8372384f4d8a6847c6c2ddf2"
+  },
+  {
+   "created_at": "2026-12-18T18:24:04Z",
+   "line": 759,
+   "match_id": "P1-2627-alverca-gil-vicente",
+   "model_version": "e7-xg",
+   "sha256": "95f833332a038731a880e2a4eed6bb862b0bd38b8fed993680f60a7ab12dda01"
+  },
+  {
+   "created_at": "2026-12-18T18:24:04Z",
+   "line": 760,
+   "match_id": "P1-2627-alverca-gil-vicente",
+   "model_version": "e10-dynamic",
+   "sha256": "5a735513b6e8998cb3cf57971ea6443e53bc5e4a14be5a3cba32adb5aae553d9"
+  },
+  {
+   "created_at": "2026-12-18T18:24:04Z",
+   "line": 761,
+   "match_id": "P1-2627-alverca-gil-vicente",
+   "model_version": "e13-bsd-xg",
+   "sha256": "1ff04dfaeb13fbd8c3084b910f04205b1ac698c1615d36ba27077159b18101d2"
   }
  ]
 }

@@ -3127,6 +3127,28 @@
    "x12_source": "pre_closing"
   },
   {
+   "away": "Gil Vicente FC",
+   "corrected": false,
+   "forecast": {
+    "away": 0.3597,
+    "both_score": 0.4604,
+    "draw": 0.2939,
+    "home": 0.3464,
+    "over_2_5": 0.4062
+   },
+   "home": "FC Alverca",
+   "kickoff_utc": "2026-12-19T18:00:00Z",
+   "kind": "prospective",
+   "match_id": "P1-2627-alverca-gil-vicente",
+   "model_version": "phase4-v2",
+   "rps": null,
+   "score": null,
+   "season": "2026/27",
+   "state": "upcoming",
+   "timing": "pending",
+   "x12_source": "odds_ratings"
+  },
+  {
    "away": "CS Marítimo",
    "corrected": false,
    "forecast": {
