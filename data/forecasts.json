@@ -3149,6 +3149,28 @@
    "x12_source": "odds_ratings"
   },
   {
+   "away": "Casa Pia AC",
+   "corrected": false,
+   "forecast": {
+    "away": null,
+    "both_score": 0.4633,
+    "draw": null,
+    "home": null,
+    "over_2_5": 0.4601
+   },
+   "home": "FC Arouca",
+   "kickoff_utc": "2026-12-19T20:30:00Z",
+   "kind": "prospective",
+   "match_id": "P1-2627-arouca-casa-pia",
+   "model_version": "phase4-v2",
+   "rps": null,
+   "score": null,
+   "season": "2026/27",
+   "state": "upcoming",
+   "timing": "pending",
+   "x12_source": "pre_closing"
+  },
+  {
    "away": "CS Marítimo",
    "corrected": false,
    "forecast": {
