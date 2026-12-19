@@ -3169,7 +3169,7 @@
    "rps": null,
    "score": null,
    "season": "2026/27",
-   "state": "upcoming",
+   "state": "awaiting",
    "timing": "pending",
    "x12_source": "pre_closing"
   },
@@ -3209,6 +3209,28 @@
    "kickoff_utc": "2026-12-20T18:00:00Z",
    "kind": "prospective",
    "match_id": "P1-2627-estrela-amadora-maritimo",
+   "model_version": "phase4-v2",
+   "rps": null,
+   "score": null,
+   "season": "2026/27",
+   "state": "upcoming",
+   "timing": "pending",
+   "x12_source": "pre_closing"
+  },
+  {
+   "away": "Vitória SC",
+   "corrected": false,
+   "forecast": {
+    "away": null,
+    "both_score": 0.418,
+    "draw": null,
+    "home": null,
+    "over_2_5": 0.4464
+   },
+   "home": "Santa Clara",
+   "kickoff_utc": "2026-12-20T20:30:00Z",
+   "kind": "prospective",
+   "match_id": "P1-2627-santa-clara-guimaraes",
    "model_version": "phase4-v2",
    "rps": null,
    "score": null,
