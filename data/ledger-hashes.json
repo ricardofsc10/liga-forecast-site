@@ -5371,6 +5371,48 @@
    "match_id": "P1-2627-arouca-casa-pia",
    "model_version": "e13-bsd-xg",
    "sha256": "2e78bfc787607dc7808f99bbfe87a96989c309faaece1fcf56d340ebf7099736"
+  },
+  {
+   "created_at": "2026-12-19T16:23:53Z",
+   "line": 768,
+   "match_id": "P1-2627-nacional-moreirense",
+   "model_version": "phase2-v1",
+   "sha256": "b379e085d45d0805a38f4dc2d746c7441954824d6916b6e5ba8feec61494f036"
+  },
+  {
+   "created_at": "2026-12-19T16:23:53Z",
+   "line": 769,
+   "match_id": "P1-2627-nacional-moreirense",
+   "model_version": "phase4-v1",
+   "sha256": "e59d6169929561ae7181874f538a20d8f3ceb8e7bf275f95fa16ab4f54e5333b"
+  },
+  {
+   "created_at": "2026-12-19T16:23:53Z",
+   "line": 770,
+   "match_id": "P1-2627-nacional-moreirense",
+   "model_version": "phase4-v2",
+   "sha256": "0764c297eb66547fd66be0d7b42b10a724ce96c6f0d6d981b2eb7e359a3d0220"
+  },
+  {
+   "created_at": "2026-12-19T16:23:53Z",
+   "line": 771,
+   "match_id": "P1-2627-nacional-moreirense",
+   "model_version": "e7-xg",
+   "sha256": "aea9f722bd908acd919f6fd66f89a36800bd5a98f4f2fb2695e98e1a91b8628d"
+  },
+  {
+   "created_at": "2026-12-19T16:23:53Z",
+   "line": 772,
+   "match_id": "P1-2627-nacional-moreirense",
+   "model_version": "e10-dynamic",
+   "sha256": "31d1d914dd3b401a27b0cca725903b9c307f360bcbed37aed495b02b191660bb"
+  },
+  {
+   "created_at": "2026-12-19T16:23:53Z",
+   "line": 773,
+   "match_id": "P1-2627-nacional-moreirense",
+   "model_version": "e13-bsd-xg",
+   "sha256": "a2fc780099d8de50189f5abc48b24116a888f1ca143f10bee599bb5bf51caf45"
   }
  ]
 }
