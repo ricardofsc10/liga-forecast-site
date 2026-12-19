@@ -3144,7 +3144,7 @@
    "rps": null,
    "score": null,
    "season": "2026/27",
-   "state": "upcoming",
+   "state": "awaiting",
    "timing": "pending",
    "x12_source": "odds_ratings"
   },
@@ -3184,6 +3184,28 @@
    "kickoff_utc": "2026-12-20T15:30:00Z",
    "kind": "prospective",
    "match_id": "P1-2627-nacional-moreirense",
+   "model_version": "phase4-v2",
+   "rps": null,
+   "score": null,
+   "season": "2026/27",
+   "state": "upcoming",
+   "timing": "pending",
+   "x12_source": "pre_closing"
+  },
+  {
+   "away": "CS Marítimo",
+   "corrected": false,
+   "forecast": {
+    "away": null,
+    "both_score": 0.5591,
+    "draw": null,
+    "home": null,
+    "over_2_5": 0.4988
+   },
+   "home": "Estrela Amadora",
+   "kickoff_utc": "2026-12-20T18:00:00Z",
+   "kind": "prospective",
+   "match_id": "P1-2627-estrela-amadora-maritimo",
    "model_version": "phase4-v2",
    "rps": null,
    "score": null,
