@@ -3192,10 +3192,13 @@
    "match_id": "P1-2627-nacional-moreirense",
    "model_version": "phase4-v2",
    "rps": null,
-   "score": null,
+   "score": [
+    1,
+    1
+   ],
    "season": "2026/27",
-   "state": "upcoming",
-   "timing": "pending",
+   "state": "played",
+   "timing": "valid",
    "x12_source": "pre_closing"
   },
   {
@@ -3216,7 +3219,7 @@
    "rps": null,
    "score": null,
    "season": "2026/27",
-   "state": "upcoming",
+   "state": "awaiting",
    "timing": "pending",
    "x12_source": "pre_closing"
   },
