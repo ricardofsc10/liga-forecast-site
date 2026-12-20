@@ -5497,6 +5497,48 @@
    "match_id": "P1-2627-santa-clara-guimaraes",
    "model_version": "e13-bsd-xg",
    "sha256": "60e5e77144499de82d5400ab83a9932bcc996f1d4a49095b2db6b56d258aff00"
+  },
+  {
+   "created_at": "2026-12-20T19:23:54Z",
+   "line": 786,
+   "match_id": "P1-2627-rio-ave-benfica",
+   "model_version": "phase2-v1",
+   "sha256": "cf7f7b57f8ac67eaedd71fd966664270308fc2ca489a3d65b171794a3dfde590"
+  },
+  {
+   "created_at": "2026-12-20T19:23:54Z",
+   "line": 787,
+   "match_id": "P1-2627-rio-ave-benfica",
+   "model_version": "phase4-v1",
+   "sha256": "8b5f80dd13a37cc9a1957220fe4132cf9e2d0a5e85bb3835ed1223c3b8f0e330"
+  },
+  {
+   "created_at": "2026-12-20T19:23:54Z",
+   "line": 788,
+   "match_id": "P1-2627-rio-ave-benfica",
+   "model_version": "phase4-v2",
+   "sha256": "e63beb095781e48a6855cd5bdb902d1fe8d16d73cbe032e95de163db52cefc62"
+  },
+  {
+   "created_at": "2026-12-20T19:23:54Z",
+   "line": 789,
+   "match_id": "P1-2627-rio-ave-benfica",
+   "model_version": "e7-xg",
+   "sha256": "53b598b64c2eb8f775fb4fdb12a41d7f3d9ebcbc881be6dc6c46ced89d705957"
+  },
+  {
+   "created_at": "2026-12-20T19:23:54Z",
+   "line": 790,
+   "match_id": "P1-2627-rio-ave-benfica",
+   "model_version": "e10-dynamic",
+   "sha256": "85bc4a3b62312ad7407e6708fbdcf65b4879046d5623856c39a548daeeb64677"
+  },
+  {
+   "created_at": "2026-12-20T19:23:54Z",
+   "line": 791,
+   "match_id": "P1-2627-rio-ave-benfica",
+   "model_version": "e13-bsd-xg",
+   "sha256": "a958a2967693c4b853edcb3bb89455ef10e376c91486a55225a95945c982b981"
   }
  ]
 }
