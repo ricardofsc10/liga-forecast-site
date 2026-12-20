@@ -5539,6 +5539,48 @@
    "match_id": "P1-2627-rio-ave-benfica",
    "model_version": "e13-bsd-xg",
    "sha256": "a958a2967693c4b853edcb3bb89455ef10e376c91486a55225a95945c982b981"
+  },
+  {
+   "created_at": "2026-12-20T21:24:12Z",
+   "line": 792,
+   "match_id": "P1-2627-famalicao-porto",
+   "model_version": "phase2-v1",
+   "sha256": "42bfd6d015754fb4c3d932ac1ca77a982c2b6e88eb2e7681e6c969080314fcd8"
+  },
+  {
+   "created_at": "2026-12-20T21:24:12Z",
+   "line": 793,
+   "match_id": "P1-2627-famalicao-porto",
+   "model_version": "phase4-v1",
+   "sha256": "a0ad0e15fa28ec41eacb80f104ef1a0909586d4d5e8e2d424b84a7f4d7b37b02"
+  },
+  {
+   "created_at": "2026-12-20T21:24:12Z",
+   "line": 794,
+   "match_id": "P1-2627-famalicao-porto",
+   "model_version": "phase4-v2",
+   "sha256": "3d726539650c0bee5122b5df79ab7cf14623d739ad1844d8cb60c81a66fe00cc"
+  },
+  {
+   "created_at": "2026-12-20T21:24:12Z",
+   "line": 795,
+   "match_id": "P1-2627-famalicao-porto",
+   "model_version": "e7-xg",
+   "sha256": "660d7e0f0f2327d31ebc3d83f3b9de8b864680f5c7659fdb1c5b9d67bfd42302"
+  },
+  {
+   "created_at": "2026-12-20T21:24:12Z",
+   "line": 796,
+   "match_id": "P1-2627-famalicao-porto",
+   "model_version": "e10-dynamic",
+   "sha256": "8a6c3004c5144750e64af6e0577511dc7098c77479f6cd770da20e22725e6ee4"
+  },
+  {
+   "created_at": "2026-12-20T21:24:12Z",
+   "line": 797,
+   "match_id": "P1-2627-famalicao-porto",
+   "model_version": "e13-bsd-xg",
+   "sha256": "55b97a0194471a590521bcabea0121a419146118062e345476d80d32096914a9"
   }
  ]
 }
