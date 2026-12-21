@@ -3267,10 +3267,13 @@
    "match_id": "P1-2627-rio-ave-benfica",
    "model_version": "phase4-v2",
    "rps": null,
-   "score": null,
+   "score": [
+    2,
+    5
+   ],
    "season": "2026/27",
-   "state": "awaiting",
-   "timing": "pending",
+   "state": "played",
+   "timing": "valid",
    "x12_source": "pre_closing"
   },
   {
@@ -3291,7 +3294,7 @@
    "rps": null,
    "score": null,
    "season": "2026/27",
-   "state": "upcoming",
+   "state": "awaiting",
    "timing": "pending",
    "x12_source": "pre_closing"
   },
@@ -3309,6 +3312,28 @@
    "kickoff_utc": "2026-12-22T18:45:00Z",
    "kind": "prospective",
    "match_id": "P1-2627-sp-braga-academico-viseu",
+   "model_version": "phase4-v2",
+   "rps": null,
+   "score": null,
+   "season": "2026/27",
+   "state": "upcoming",
+   "timing": "pending",
+   "x12_source": "odds_ratings"
+  },
+  {
+   "away": "Estoril Praia",
+   "corrected": false,
+   "forecast": {
+    "away": 0.0748,
+    "both_score": 0.5308,
+    "draw": 0.1397,
+    "home": 0.7854,
+    "over_2_5": 0.7608
+   },
+   "home": "Sporting CP",
+   "kickoff_utc": "2026-12-22T20:45:00Z",
+   "kind": "prospective",
+   "match_id": "P1-2627-sporting-estoril",
    "model_version": "phase4-v2",
    "rps": null,
    "score": null,

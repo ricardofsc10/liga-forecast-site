@@ -5623,6 +5623,48 @@
    "match_id": "P1-2627-sp-braga-academico-viseu",
    "model_version": "e13-bsd-xg",
    "sha256": "da2c53d3233aa2647e8c44b61410d73d2cf0779bd540bc1163100b862f93425e"
+  },
+  {
+   "created_at": "2026-12-21T21:24:08Z",
+   "line": 804,
+   "match_id": "P1-2627-sporting-estoril",
+   "model_version": "phase2-v1",
+   "sha256": "cff0763ae2a17f0c76aac7b42d1fa3f59ce2003ee43c6a32674d38020d4a5292"
+  },
+  {
+   "created_at": "2026-12-21T21:24:08Z",
+   "line": 805,
+   "match_id": "P1-2627-sporting-estoril",
+   "model_version": "phase4-v1",
+   "sha256": "6abcc669a06002c312e7714ddd812bd6ff39c74923376aeb6a0e75e0a9c1faaf"
+  },
+  {
+   "created_at": "2026-12-21T21:24:08Z",
+   "line": 806,
+   "match_id": "P1-2627-sporting-estoril",
+   "model_version": "phase4-v2",
+   "sha256": "aa9aa2b1a5dc6efea453a309642d0356c959bb1af7d8e05731cf719c06522d84"
+  },
+  {
+   "created_at": "2026-12-21T21:24:08Z",
+   "line": 807,
+   "match_id": "P1-2627-sporting-estoril",
+   "model_version": "e7-xg",
+   "sha256": "16b1cb475992271b170790aa51542eec39ecb6361c050aab7ba6e985c69c98bb"
+  },
+  {
+   "created_at": "2026-12-21T21:24:08Z",
+   "line": 808,
+   "match_id": "P1-2627-sporting-estoril",
+   "model_version": "e10-dynamic",
+   "sha256": "44bd303a917ed3c9a022f773702554b9bd4133ad3137f6d412e7ce55b410db09"
+  },
+  {
+   "created_at": "2026-12-21T21:24:08Z",
+   "line": 809,
+   "match_id": "P1-2627-sporting-estoril",
+   "model_version": "e13-bsd-xg",
+   "sha256": "4b3736bbbe918f8ca37bc21a0efee0b0f2e8722b8310285296e66c65ce935bae"
   }
  ]
 }
