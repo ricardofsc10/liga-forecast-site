@@ -3269,7 +3269,7 @@
    "rps": null,
    "score": null,
    "season": "2026/27",
-   "state": "upcoming",
+   "state": "awaiting",
    "timing": "pending",
    "x12_source": "pre_closing"
   },
@@ -3294,6 +3294,28 @@
    "state": "upcoming",
    "timing": "pending",
    "x12_source": "pre_closing"
+  },
+  {
+   "away": "Académico",
+   "corrected": false,
+   "forecast": {
+    "away": 0.1173,
+    "both_score": 0.5188,
+    "draw": 0.1925,
+    "home": 0.6901,
+    "over_2_5": 0.5169
+   },
+   "home": "SC Braga",
+   "kickoff_utc": "2026-12-22T18:45:00Z",
+   "kind": "prospective",
+   "match_id": "P1-2627-sp-braga-academico-viseu",
+   "model_version": "phase4-v2",
+   "rps": null,
+   "score": null,
+   "season": "2026/27",
+   "state": "upcoming",
+   "timing": "pending",
+   "x12_source": "odds_ratings"
   },
   {
    "away": "CS Marítimo",

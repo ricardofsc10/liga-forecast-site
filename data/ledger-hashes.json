@@ -5581,6 +5581,48 @@
    "match_id": "P1-2627-famalicao-porto",
    "model_version": "e13-bsd-xg",
    "sha256": "55b97a0194471a590521bcabea0121a419146118062e345476d80d32096914a9"
+  },
+  {
+   "created_at": "2026-12-21T19:24:03Z",
+   "line": 798,
+   "match_id": "P1-2627-sp-braga-academico-viseu",
+   "model_version": "phase2-v1",
+   "sha256": "7f658e1289399b65985ca36440f964c304bf8db6d729219c7d8c3cd871df9dcd"
+  },
+  {
+   "created_at": "2026-12-21T19:24:03Z",
+   "line": 799,
+   "match_id": "P1-2627-sp-braga-academico-viseu",
+   "model_version": "phase4-v1",
+   "sha256": "4ba90b1d0e4d1650a64aef9ec56eb70c91725ffbbdb2cbd43663a834a20ea5dd"
+  },
+  {
+   "created_at": "2026-12-21T19:24:03Z",
+   "line": 800,
+   "match_id": "P1-2627-sp-braga-academico-viseu",
+   "model_version": "phase4-v2",
+   "sha256": "7348d53be65f54a44d3aaedfc9d0ca64a4c48445451f1706db3200b932d01586"
+  },
+  {
+   "created_at": "2026-12-21T19:24:03Z",
+   "line": 801,
+   "match_id": "P1-2627-sp-braga-academico-viseu",
+   "model_version": "e7-xg",
+   "sha256": "1f17122947bf699d8b437d603f516d8288758461a0a97357d69fe240817c526e"
+  },
+  {
+   "created_at": "2026-12-21T19:24:03Z",
+   "line": 802,
+   "match_id": "P1-2627-sp-braga-academico-viseu",
+   "model_version": "e10-dynamic",
+   "sha256": "3f9e5b9888c9a65a47a86d49c50d149a401ee5e8c9b70d09c85fa14aa7ee84a6"
+  },
+  {
+   "created_at": "2026-12-21T19:24:03Z",
+   "line": 803,
+   "match_id": "P1-2627-sp-braga-academico-viseu",
+   "model_version": "e13-bsd-xg",
+   "sha256": "da2c53d3233aa2647e8c44b61410d73d2cf0779bd540bc1163100b862f93425e"
   }
  ]
 }
