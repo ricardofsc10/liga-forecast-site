@@ -3316,11 +3316,14 @@
    "kind": "prospective",
    "match_id": "P1-2627-sp-braga-academico-viseu",
    "model_version": "phase4-v2",
-   "rps": null,
-   "score": null,
+   "rps": 0.0549,
+   "score": [
+    3,
+    2
+   ],
    "season": "2026/27",
-   "state": "awaiting",
-   "timing": "pending",
+   "state": "played",
+   "timing": "valid",
    "x12_source": "odds_ratings"
   },
   {
@@ -3341,7 +3344,7 @@
    "rps": null,
    "score": null,
    "season": "2026/27",
-   "state": "upcoming",
+   "state": "awaiting",
    "timing": "pending",
    "x12_source": "odds_ratings"
   },
