@@ -16,7 +16,8 @@ Excluded from the licence
   statistics and expected goals. None of it is in data/.
 - Club names, trademarks and crests (static/crests/), which belong to their owners and are
   used only to identify the clubs.
-- The Archivo font (static/fonts/), under the SIL Open Font License 1.1 (static/fonts/OFL.txt).
+- The font (static/fonts/, a subset of Mona Sans), under the SIL Open Font License 1.1
+  (static/fonts/OFL.txt).
 
 Everything else
 ---------------
