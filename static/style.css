@@ -151,7 +151,8 @@ a:hover { text-decoration-color: currentColor; }
 
 /* Top bar */
 .bar { position: sticky; top: 0; z-index: 30; background: color-mix(in srgb, var(--page) 86%, transparent); backdrop-filter: blur(18px) saturate(1.4); }
-.bar .wrap { display: flex; align-items: center; gap: 28px; height: 76px; }
+:root { --bar-h: 76px; }  /* what sticks below the bar reads its height here */
+.bar .wrap { display: flex; align-items: center; gap: 28px; height: var(--bar-h); }
 .brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; white-space: nowrap; font-weight: 800; font-stretch: 108%; font-size: 1.1875rem; letter-spacing: -.03em; }
 .mark { width: 32px; height: 32px; flex: none; }
 .mark .m0 { fill: var(--brand); } .mark .m1 { fill: #101218; }
@@ -298,7 +299,7 @@ li.mine > .fixture { box-shadow: 0 0 0 2.5px var(--line), var(--lift); }
 }
 @media (max-width: 51.25em) {
   .wrap { padding-inline: 18px; } main { padding-bottom: 56px; }
-  .bar .wrap { height: 64px; gap: 8px; } .main-nav { display: none; } .brand { font-size: 1.0625rem; gap: 9px; } .mark { width: 30px; height: 30px; }
+  :root { --bar-h: 64px; } .bar .wrap { gap: 8px; } .main-nav { display: none; } .brand { font-size: 1.0625rem; gap: 9px; } .mark { width: 30px; height: 30px; }
   .tools { gap: 0; } .acct .t { display: none; } .mine-btn { width: 46px; height: 46px; padding: 0; justify-content: center; margin-left: 4px; } .mine-btn span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .tabbar { position: fixed; z-index: 29; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); padding-bottom: env(safe-area-inset-bottom); background: color-mix(in srgb, var(--surface) 92%, transparent); backdrop-filter: blur(18px); box-shadow: 0 -1px var(--grid); }
   .tabbar a { display: grid; justify-items: center; align-content: center; gap: 3px; height: 60px; font-size: .7812rem; font-weight: 620; color: var(--muted); text-decoration: none; }
@@ -1002,7 +1003,7 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 .play .vrow .club-card { justify-self: center; }
 .play .step { display: grid; grid-template-columns: 44px 56px 44px; align-items: center; }
 .play .step button { font: inherit; font-size: 1.375rem; font-weight: 700; height: 44px; border: 1px solid var(--axis); background: var(--raised); color: var(--ink); cursor: pointer; }
-.play .step button:first-child { border-radius: var(--r-s) 0 0 2px; } .play .step button:last-child { border-radius: 0 2px 2px 0; }
+.play .step button:first-child { border-radius: var(--r-s) 0 0 var(--r-s); } .play .step button:last-child { border-radius: 0 var(--r-s) var(--r-s) 0; }
 .play .step output { height: 44px; display: grid; place-items: center; font-size: 1.75rem; font-weight: 780; border-block: 1px solid var(--axis); background: var(--raised); }
 .play .hints { display: grid; gap: 8px; }
 .play .hint { display: grid; gap: 8px; }
@@ -1230,8 +1231,10 @@ table.heat { border-collapse: separate; border-spacing: 3px; width: auto; }
 @media (max-width: 32.5em) { .acc .acc-form.inline { grid-template-columns: 1fr; } }
 /* On a phone the account link is an icon, so the brand, it, the theme and EN share one row */
 
-.play .clock { position: sticky; top: 57px; z-index: 5; background: var(--page); padding: 6px 0; }
-@media (max-width: 40em) { .play .clock { top: 104px; } }
+/* Stuck, the clock is one more row of the top bar: edge to edge and right under it, so no strip of
+   the pitch shows between the two (D-249). It tucks 1px under the bar, which hides a hairline. */
+.play .clock { position: sticky; top: calc(var(--bar-h) - 1px); z-index: 5; padding: 5px 0 9px; line-height: 1.35; font-variant-numeric: tabular-nums; }
+.play .clock::before { content: ""; position: absolute; z-index: -1; inset: 0 -100vw; background: color-mix(in srgb, var(--page) 86%, transparent); backdrop-filter: blur(18px) saturate(1.4); }
 .ranking-view .filters label { flex-wrap: wrap; max-width: 100%; }
 .ranking-view select { max-width: 100%; min-width: 0; flex: 1 1 10em; min-height: 44px; }
 .ranking-view .tbl td:not(.n) { text-align: left; }
