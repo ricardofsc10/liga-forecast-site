@@ -1015,6 +1015,7 @@
  "format": 2,
  "model_version": "season-s2-v1",
  "played": 134,
+ "played_since_cutoff": 0,
  "remaining": 172,
  "season": "2026/27",
  "simulations": 50000
