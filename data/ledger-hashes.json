@@ -5665,6 +5665,48 @@
    "match_id": "P1-2627-sporting-estoril",
    "model_version": "e13-bsd-xg",
    "sha256": "4b3736bbbe918f8ca37bc21a0efee0b0f2e8722b8310285296e66c65ce935bae"
+  },
+  {
+   "created_at": "2026-12-26T16:24:02Z",
+   "line": 810,
+   "match_id": "P1-2627-santa-clara-estrela-amadora",
+   "model_version": "phase2-v1",
+   "sha256": "4c53b0d7b1033931fc26e9061b8585e4485a46ca035523e98769cf618003fb3b"
+  },
+  {
+   "created_at": "2026-12-26T16:24:02Z",
+   "line": 811,
+   "match_id": "P1-2627-santa-clara-estrela-amadora",
+   "model_version": "phase4-v1",
+   "sha256": "02667f2633cd8738ce51636af4528c08f8e6bc4a5099f8d86c655379b29aa97a"
+  },
+  {
+   "created_at": "2026-12-26T16:24:02Z",
+   "line": 812,
+   "match_id": "P1-2627-santa-clara-estrela-amadora",
+   "model_version": "phase4-v2",
+   "sha256": "8834e3dc03c7685ed71bad549e165a508de7a19611d2afb9bb62f2918cbc7b6a"
+  },
+  {
+   "created_at": "2026-12-26T16:24:02Z",
+   "line": 813,
+   "match_id": "P1-2627-santa-clara-estrela-amadora",
+   "model_version": "e7-xg",
+   "sha256": "7fc673755eb1604418e2d02c799c929b2ed61eada6851ae9d831b791902513d7"
+  },
+  {
+   "created_at": "2026-12-26T16:24:02Z",
+   "line": 814,
+   "match_id": "P1-2627-santa-clara-estrela-amadora",
+   "model_version": "e10-dynamic",
+   "sha256": "e765611c465e7c1475f59035a2a5580ffe8e841152dcd596dba17ccf25a699bc"
+  },
+  {
+   "created_at": "2026-12-26T16:24:02Z",
+   "line": 815,
+   "match_id": "P1-2627-santa-clara-estrela-amadora",
+   "model_version": "e13-bsd-xg",
+   "sha256": "539477246b3cd1c7c61394b191c3f806fbe93d3a9fac00f3507a3a9d7ce4a218"
   }
  ]
 }
