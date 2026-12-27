@@ -3399,6 +3399,28 @@
    "x12_source": "pre_closing"
   },
   {
+   "away": "FC Arouca",
+   "corrected": false,
+   "forecast": {
+    "away": null,
+    "both_score": 0.4526,
+    "draw": null,
+    "home": null,
+    "over_2_5": 0.4599
+   },
+   "home": "Gil Vicente FC",
+   "kickoff_utc": "2026-12-28T18:45:00Z",
+   "kind": "prospective",
+   "match_id": "P1-2627-gil-vicente-arouca",
+   "model_version": "phase4-v2",
+   "rps": null,
+   "score": null,
+   "season": "2026/27",
+   "state": "upcoming",
+   "timing": "pending",
+   "x12_source": "pre_closing"
+  },
+  {
    "away": "CS Marítimo",
    "corrected": false,
    "forecast": {
