@@ -5707,6 +5707,48 @@
    "match_id": "P1-2627-santa-clara-estrela-amadora",
    "model_version": "e13-bsd-xg",
    "sha256": "539477246b3cd1c7c61394b191c3f806fbe93d3a9fac00f3507a3a9d7ce4a218"
+  },
+  {
+   "created_at": "2026-12-27T18:24:06Z",
+   "line": 816,
+   "match_id": "P1-2627-maritimo-sp-braga",
+   "model_version": "phase2-v1",
+   "sha256": "00c8781e0d2efcc0440daeaa71d6446b661e055b950ba19e34dcd095a78ed2d3"
+  },
+  {
+   "created_at": "2026-12-27T18:24:06Z",
+   "line": 817,
+   "match_id": "P1-2627-maritimo-sp-braga",
+   "model_version": "phase4-v1",
+   "sha256": "c4143f8410511149993f86ca191b4a481958a668c6335a57a93837f2a160d959"
+  },
+  {
+   "created_at": "2026-12-27T18:24:06Z",
+   "line": 818,
+   "match_id": "P1-2627-maritimo-sp-braga",
+   "model_version": "phase4-v2",
+   "sha256": "09fcfeacf0ddeb92d328880f94ef3bc5811c96541f1946712bc1e72665036e7a"
+  },
+  {
+   "created_at": "2026-12-27T18:24:06Z",
+   "line": 819,
+   "match_id": "P1-2627-maritimo-sp-braga",
+   "model_version": "e7-xg",
+   "sha256": "280e7023e233365322ba9241a2b1f6aea558f214ae583e54f6a7c4281dc51123"
+  },
+  {
+   "created_at": "2026-12-27T18:24:06Z",
+   "line": 820,
+   "match_id": "P1-2627-maritimo-sp-braga",
+   "model_version": "e10-dynamic",
+   "sha256": "36c720a3063be9b1404e2a438e85749d7ee9c78c8addc09fa5de22e5f3dcec01"
+  },
+  {
+   "created_at": "2026-12-27T18:24:06Z",
+   "line": 821,
+   "match_id": "P1-2627-maritimo-sp-braga",
+   "model_version": "e13-bsd-xg",
+   "sha256": "8a49146cb3c51a1fd18d41fee146c91ec3a1c0c56539c13ee2a75bf450cd2539"
   }
  ]
 }

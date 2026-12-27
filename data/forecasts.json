@@ -3367,9 +3367,34 @@
    "match_id": "P1-2627-santa-clara-estrela-amadora",
    "model_version": "phase4-v2",
    "rps": null,
+   "score": [
+    4,
+    0
+   ],
+   "season": "2026/27",
+   "state": "played",
+   "timing": "valid",
+   "x12_source": "pre_closing"
+  },
+  {
+   "away": "SC Braga",
+   "corrected": false,
+   "forecast": {
+    "away": null,
+    "both_score": 0.5675,
+    "draw": null,
+    "home": null,
+    "over_2_5": 0.5073
+   },
+   "home": "CS Marítimo",
+   "kickoff_utc": "2026-12-28T18:00:00Z",
+   "kind": "prospective",
+   "match_id": "P1-2627-maritimo-sp-braga",
+   "model_version": "phase4-v2",
+   "rps": null,
    "score": null,
    "season": "2026/27",
-   "state": "awaiting",
+   "state": "upcoming",
    "timing": "pending",
    "x12_source": "pre_closing"
   },
