@@ -5791,6 +5791,48 @@
    "match_id": "P1-2627-gil-vicente-arouca",
    "model_version": "e13-bsd-xg",
    "sha256": "58c0b27c098a974df8af23c76f400c7782d50d9c108184e32527b89646542b83"
+  },
+  {
+   "created_at": "2026-12-27T21:24:06Z",
+   "line": 828,
+   "match_id": "P1-2627-porto-nacional",
+   "model_version": "phase2-v1",
+   "sha256": "f72443f37467ef151b893e00653e9a1bce24c9f6a4e9d382d5aab4c907298f14"
+  },
+  {
+   "created_at": "2026-12-27T21:24:06Z",
+   "line": 829,
+   "match_id": "P1-2627-porto-nacional",
+   "model_version": "phase4-v1",
+   "sha256": "c5b44ee810563ab7dd4e85008970e7261476d38a3ede94f822c9d91235563ec8"
+  },
+  {
+   "created_at": "2026-12-27T21:24:06Z",
+   "line": 830,
+   "match_id": "P1-2627-porto-nacional",
+   "model_version": "phase4-v2",
+   "sha256": "261e88999a91b2f305b852bb0c824b6b3acdea4393d1872fa3ff18f005f7707a"
+  },
+  {
+   "created_at": "2026-12-27T21:24:06Z",
+   "line": 831,
+   "match_id": "P1-2627-porto-nacional",
+   "model_version": "e7-xg",
+   "sha256": "8a4ba628e56c4223c5ea1f81112c07b5adf2692f796d432297d4a4c76cce00bc"
+  },
+  {
+   "created_at": "2026-12-27T21:24:06Z",
+   "line": 832,
+   "match_id": "P1-2627-porto-nacional",
+   "model_version": "e10-dynamic",
+   "sha256": "29bfb2daf59c3786282c5994e2faf97d4bc60c6f488532dc25f84cebce053fe9"
+  },
+  {
+   "created_at": "2026-12-27T21:24:06Z",
+   "line": 833,
+   "match_id": "P1-2627-porto-nacional",
+   "model_version": "e13-bsd-xg",
+   "sha256": "2b32ca9ce054d57b20a50479fff2c261baa57b189d6b33986c1717fe4f16558b"
   }
  ]
 }
