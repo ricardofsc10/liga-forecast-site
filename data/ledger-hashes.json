@@ -5875,6 +5875,48 @@
    "match_id": "P1-2627-casa-pia-famalicao",
    "model_version": "e13-bsd-xg",
    "sha256": "cec13c08a1b71315f020390db7299968acc9e208c4ffb7ad02f94e15f2a3946f"
+  },
+  {
+   "created_at": "2026-12-28T21:24:07Z",
+   "line": 840,
+   "match_id": "P1-2627-benfica-sporting",
+   "model_version": "phase2-v1",
+   "sha256": "06e5e4a305a88c28e22def5a21315c97e87d3a79224c9c9685165d57baccdc7b"
+  },
+  {
+   "created_at": "2026-12-28T21:24:07Z",
+   "line": 841,
+   "match_id": "P1-2627-benfica-sporting",
+   "model_version": "phase4-v1",
+   "sha256": "7e999cef23ae2d41c0c8d5b0bd419e4f5c0e371850469fa6a351dffd97dc65d6"
+  },
+  {
+   "created_at": "2026-12-28T21:24:07Z",
+   "line": 842,
+   "match_id": "P1-2627-benfica-sporting",
+   "model_version": "phase4-v2",
+   "sha256": "18e6cba95424a0e02e3f0025c8ad2bd39c092071c97f736c51e8c981f03839de"
+  },
+  {
+   "created_at": "2026-12-28T21:24:07Z",
+   "line": 843,
+   "match_id": "P1-2627-benfica-sporting",
+   "model_version": "e7-xg",
+   "sha256": "1c830121fbfe0c6d3789da8e17c78f2fe4c0f3660d3fe425ee17ee00a8f3ee06"
+  },
+  {
+   "created_at": "2026-12-28T21:24:07Z",
+   "line": 844,
+   "match_id": "P1-2627-benfica-sporting",
+   "model_version": "e10-dynamic",
+   "sha256": "04c98a9f1b9a3478e1e2004b661c5bcc76172090a4b8d5475981f4e1a5f28915"
+  },
+  {
+   "created_at": "2026-12-28T21:24:07Z",
+   "line": 845,
+   "match_id": "P1-2627-benfica-sporting",
+   "model_version": "e13-bsd-xg",
+   "sha256": "1fa71c28fe46e7c83d8350e6bb41295ee7a44199358fd8f5e6a3dfcfec393d19"
   }
  ]
 }
