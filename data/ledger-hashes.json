@@ -5833,6 +5833,48 @@
    "match_id": "P1-2627-porto-nacional",
    "model_version": "e13-bsd-xg",
    "sha256": "2b32ca9ce054d57b20a50479fff2c261baa57b189d6b33986c1717fe4f16558b"
+  },
+  {
+   "created_at": "2026-12-28T19:24:11Z",
+   "line": 834,
+   "match_id": "P1-2627-casa-pia-famalicao",
+   "model_version": "phase2-v1",
+   "sha256": "8d29800a8626f35b9c0fc0116bd03172aa60f3e0458ce2c1591e62acb6500252"
+  },
+  {
+   "created_at": "2026-12-28T19:24:11Z",
+   "line": 835,
+   "match_id": "P1-2627-casa-pia-famalicao",
+   "model_version": "phase4-v1",
+   "sha256": "b5942026a324544de021547790ac1a0255f608137680a5a5dcfbcc5efae7405b"
+  },
+  {
+   "created_at": "2026-12-28T19:24:11Z",
+   "line": 836,
+   "match_id": "P1-2627-casa-pia-famalicao",
+   "model_version": "phase4-v2",
+   "sha256": "c82f88908cb412f9bf2bd4eb60570e9a35f0399d984e31c45fb97ab5e60b7d3f"
+  },
+  {
+   "created_at": "2026-12-28T19:24:11Z",
+   "line": 837,
+   "match_id": "P1-2627-casa-pia-famalicao",
+   "model_version": "e7-xg",
+   "sha256": "576ab8b87cf03193419cbb80c656dd676460026817691cc4b8dabd0eaf06c599"
+  },
+  {
+   "created_at": "2026-12-28T19:24:11Z",
+   "line": 838,
+   "match_id": "P1-2627-casa-pia-famalicao",
+   "model_version": "e10-dynamic",
+   "sha256": "ce924552bbb5e4e0836a4074d32546416883ea5399a2e027811ec2b271cece02"
+  },
+  {
+   "created_at": "2026-12-28T19:24:11Z",
+   "line": 839,
+   "match_id": "P1-2627-casa-pia-famalicao",
+   "model_version": "e13-bsd-xg",
+   "sha256": "cec13c08a1b71315f020390db7299968acc9e208c4ffb7ad02f94e15f2a3946f"
   }
  ]
 }
