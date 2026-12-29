@@ -5917,6 +5917,48 @@
    "match_id": "P1-2627-benfica-sporting",
    "model_version": "e13-bsd-xg",
    "sha256": "1fa71c28fe46e7c83d8350e6bb41295ee7a44199358fd8f5e6a3dfcfec393d19"
+  },
+  {
+   "created_at": "2026-12-29T20:23:56Z",
+   "line": 846,
+   "match_id": "P1-2627-estoril-alverca",
+   "model_version": "phase2-v1",
+   "sha256": "8008a3803d847326826085a21964f91088220e6f9a9afd98cfeb480afa22934f"
+  },
+  {
+   "created_at": "2026-12-29T20:23:56Z",
+   "line": 847,
+   "match_id": "P1-2627-estoril-alverca",
+   "model_version": "phase4-v1",
+   "sha256": "72ea9bcb8840a111d477393b65790021b21a924c583e763c739c6d8d5cc92689"
+  },
+  {
+   "created_at": "2026-12-29T20:23:56Z",
+   "line": 848,
+   "match_id": "P1-2627-estoril-alverca",
+   "model_version": "phase4-v2",
+   "sha256": "b5c9ad9f35eb733eaf2510fd8a1c836afff738b424c03dbc23981938f6378d23"
+  },
+  {
+   "created_at": "2026-12-29T20:23:56Z",
+   "line": 849,
+   "match_id": "P1-2627-estoril-alverca",
+   "model_version": "e7-xg",
+   "sha256": "c0df0ba3d1b5ccbe0268b98a355065ed2a0779f84aecef055a2fefe09ee5cc27"
+  },
+  {
+   "created_at": "2026-12-29T20:23:56Z",
+   "line": 850,
+   "match_id": "P1-2627-estoril-alverca",
+   "model_version": "e10-dynamic",
+   "sha256": "80a0f4ccf8be53d935bb523ef0edd4409938e416676f8dd5ef3d01b78c223f7d"
+  },
+  {
+   "created_at": "2026-12-29T20:23:56Z",
+   "line": 851,
+   "match_id": "P1-2627-estoril-alverca",
+   "model_version": "e13-bsd-xg",
+   "sha256": "8d5caf0a5802594531101d1f361b82ca834364f79f887bfb5038fd4779cfd409"
   }
  ]
 }

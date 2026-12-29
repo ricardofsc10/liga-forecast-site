@@ -3469,7 +3469,7 @@
    "rps": null,
    "score": null,
    "season": "2026/27",
-   "state": "upcoming",
+   "state": "awaiting",
    "timing": "pending",
    "x12_source": "odds_ratings"
   },
@@ -3487,6 +3487,28 @@
    "kickoff_utc": "2026-12-29T20:45:00Z",
    "kind": "prospective",
    "match_id": "P1-2627-benfica-sporting",
+   "model_version": "phase4-v2",
+   "rps": null,
+   "score": null,
+   "season": "2026/27",
+   "state": "upcoming",
+   "timing": "pending",
+   "x12_source": "odds_ratings"
+  },
+  {
+   "away": "FC Alverca",
+   "corrected": false,
+   "forecast": {
+    "away": 0.3583,
+    "both_score": 0.5179,
+    "draw": 0.2955,
+    "home": 0.3462,
+    "over_2_5": 0.5271
+   },
+   "home": "Estoril Praia",
+   "kickoff_utc": "2026-12-30T20:15:00Z",
+   "kind": "prospective",
+   "match_id": "P1-2627-estoril-alverca",
    "model_version": "phase4-v2",
    "rps": null,
    "score": null,
