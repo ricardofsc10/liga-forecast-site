@@ -3527,6 +3527,28 @@
    "x12_source": "odds_ratings"
   },
   {
+   "away": "Santa Clara",
+   "corrected": false,
+   "forecast": {
+    "away": 0.0916,
+    "both_score": 0.493,
+    "draw": 0.1617,
+    "home": 0.7467,
+    "over_2_5": 0.5195
+   },
+   "home": "Sporting CP",
+   "kickoff_utc": "2027-01-02T20:30:00Z",
+   "kind": "prospective",
+   "match_id": "P1-2627-sporting-santa-clara",
+   "model_version": "phase4-v2",
+   "rps": null,
+   "score": null,
+   "season": "2026/27",
+   "state": "upcoming",
+   "timing": "pending",
+   "x12_source": "odds_ratings"
+  },
+  {
    "away": "CS Marítimo",
    "corrected": false,
    "forecast": {

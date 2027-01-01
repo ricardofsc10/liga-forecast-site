@@ -5959,6 +5959,48 @@
    "match_id": "P1-2627-estoril-alverca",
    "model_version": "e13-bsd-xg",
    "sha256": "8d5caf0a5802594531101d1f361b82ca834364f79f887bfb5038fd4779cfd409"
+  },
+  {
+   "created_at": "2027-01-01T20:35:27Z",
+   "line": 852,
+   "match_id": "P1-2627-sporting-santa-clara",
+   "model_version": "phase2-v1",
+   "sha256": "b03f81ce2eb035fa3fe06cf49dc59791af67f2ccada80a78115d73f8d8e3fea3"
+  },
+  {
+   "created_at": "2027-01-01T20:35:27Z",
+   "line": 853,
+   "match_id": "P1-2627-sporting-santa-clara",
+   "model_version": "phase4-v1",
+   "sha256": "06543d0ca41580abf5c7d48f50d49f918155a1178c8edcec4193a6a184a036ef"
+  },
+  {
+   "created_at": "2027-01-01T20:35:27Z",
+   "line": 854,
+   "match_id": "P1-2627-sporting-santa-clara",
+   "model_version": "phase4-v2",
+   "sha256": "f8649c19ef9a667980b970720fae13447a2617e2e5dcd0114e430df7ca834e50"
+  },
+  {
+   "created_at": "2027-01-01T20:35:27Z",
+   "line": 855,
+   "match_id": "P1-2627-sporting-santa-clara",
+   "model_version": "e7-xg",
+   "sha256": "13bb08c0f8075e9242a0d58d23e354cde0b746bb7e475100ddb7d9fc1e471d1d"
+  },
+  {
+   "created_at": "2027-01-01T20:35:27Z",
+   "line": 856,
+   "match_id": "P1-2627-sporting-santa-clara",
+   "model_version": "e10-dynamic",
+   "sha256": "aa10159997f1f947f4fc537e2eb64293583282849ba6a43776af5a792ffb377c"
+  },
+  {
+   "created_at": "2027-01-01T20:35:27Z",
+   "line": 857,
+   "match_id": "P1-2627-sporting-santa-clara",
+   "model_version": "e13-bsd-xg",
+   "sha256": "807f479216b4f925d8b931114f7048f568184cfa15766bdd7838a8e26875954e"
   }
  ]
 }
