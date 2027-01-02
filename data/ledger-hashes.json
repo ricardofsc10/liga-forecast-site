@@ -6001,6 +6001,48 @@
    "match_id": "P1-2627-sporting-santa-clara",
    "model_version": "e13-bsd-xg",
    "sha256": "807f479216b4f925d8b931114f7048f568184cfa15766bdd7838a8e26875954e"
+  },
+  {
+   "created_at": "2027-01-02T16:24:01Z",
+   "line": 858,
+   "match_id": "P1-2627-moreirense-academico-viseu",
+   "model_version": "phase2-v1",
+   "sha256": "1c440370f64cb2a298c2fa1c067f4322ad8a73b8057f335ed24f008cfe6e96f3"
+  },
+  {
+   "created_at": "2027-01-02T16:24:01Z",
+   "line": 859,
+   "match_id": "P1-2627-moreirense-academico-viseu",
+   "model_version": "phase4-v1",
+   "sha256": "e4ac756fc04e2ce048412163b3278b93b0a46283fd5ea82e2a5faf37726ac7a1"
+  },
+  {
+   "created_at": "2027-01-02T16:24:01Z",
+   "line": 860,
+   "match_id": "P1-2627-moreirense-academico-viseu",
+   "model_version": "phase4-v2",
+   "sha256": "89578008069dede91cb20cab7f70f44ef622be85071b42795f2498bc8fc90584"
+  },
+  {
+   "created_at": "2027-01-02T16:24:01Z",
+   "line": 861,
+   "match_id": "P1-2627-moreirense-academico-viseu",
+   "model_version": "e7-xg",
+   "sha256": "8ec170a833826f297b76fc75490dc4e3cb54095ebce87d57682b2b1f691f7281"
+  },
+  {
+   "created_at": "2027-01-02T16:24:01Z",
+   "line": 862,
+   "match_id": "P1-2627-moreirense-academico-viseu",
+   "model_version": "e10-dynamic",
+   "sha256": "b0b34f51b4f69078f03120d8a249c3722e96c48aa0c365bb66f73ed2e1574aac"
+  },
+  {
+   "created_at": "2027-01-02T16:24:01Z",
+   "line": 863,
+   "match_id": "P1-2627-moreirense-academico-viseu",
+   "model_version": "e13-bsd-xg",
+   "sha256": "98607d2712ad4c88248fa12ba9d168eddb48650504a0340782fd5660545e3177"
   }
  ]
 }

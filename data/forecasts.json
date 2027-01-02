@@ -3549,6 +3549,28 @@
    "x12_source": "odds_ratings"
   },
   {
+   "away": "Académico",
+   "corrected": false,
+   "forecast": {
+    "away": 0.3353,
+    "both_score": 0.5364,
+    "draw": 0.2939,
+    "home": 0.3708,
+    "over_2_5": 0.497
+   },
+   "home": "Moreirense FC",
+   "kickoff_utc": "2027-01-03T15:30:00Z",
+   "kind": "prospective",
+   "match_id": "P1-2627-moreirense-academico-viseu",
+   "model_version": "phase4-v2",
+   "rps": null,
+   "score": null,
+   "season": "2026/27",
+   "state": "upcoming",
+   "timing": "pending",
+   "x12_source": "odds_ratings"
+  },
+  {
    "away": "CS Marítimo",
    "corrected": false,
    "forecast": {
